@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-13T22:35:19.019357+00:00",
+  "target": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/PCBCreator",
+  "status": "SYNCED_VERIFIED428_DEVELOPMENT_SOURCE",
+  "source-manifest.json": {
+    "inputs": 134,
+    "mismatches": []
+  },
+  "working-source-manifest.json": {
+    "inputs": 310,
+    "mismatches": []
+  },
+  "productionFileSetExact": true,
+  "evidenceFilesExact": 205
+}

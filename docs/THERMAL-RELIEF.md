@@ -1,0 +1,28 @@
+# Verified thermal reliefs
+
+`Zone.connectionMode` selects `SOLID` or `THERMAL`. Legacy version-1 JSON without thermal settings keeps `SOLID`. Source settings are copied, validated, retained in undo/redo, serialized when nondefault, and included in the fill fingerprint. Changing the minimum track rule also invalidates a thermal fill.
+
+| Setting | Unit / accepted range | Default |
+| --- | --- | --- |
+| `thermalGap` | millimetres, 0.01–10 | 0.25 |
+| `thermalSpokeWidth` | millimetres, 0.01–10; at least the project's minimum track rule during filling | 0.30 |
+| `thermalAngle` | degrees, −360–360; positive clockwise in board coordinates | 45 |
+| `thermalMinSpokes` | integer, 1–4 | 2 |
+
+Four candidate arms start at `thermalAngle` and continue in 90-degree increments. The angle uses board coordinates and is independent of the component's rotation. Each pad's actual rotated or mirrored rectangle, circle or obround defines its own moat; vias use their circular copper diameter. Only same-net pads physically present on the zone's copper layer receive a relief. Plated pads and vias exist on both layers. Foreign-net pad/track/via keepouts, NPTH walls, the source outline and the board margin stay authoritative.
+
+The filler first evaluates available copper after all foreign obstacles. It removes a blocked or clipped candidate arm completely unless its complete nominal width crosses the moat and reaches available copper. It requires `thermalMinSpokes` complete arms. A source edge can therefore leave three valid arms when the minimum is two or three; setting four explicitly rejects that geometry. A failed fill returns errors and no partially certified copper. `THERMAL_WIDTH`, `THERMAL_STARVED`, `THERMAL_OVERLAP`, normal geometry limits and cancellation are explicit failures; there is no automatic replacement with solid copper.
+
+JTS robust overlays use a fixed 1 µm grid. The rounded keepout envelope includes the existing 3 µm outward guard and conservative arc inflation. Candidate arms include a 6 µm width guard; containment verifies a narrower region that still exceeds the requested nominal width after snapping. This prevents a submicrometre overlay sliver from being mistaken for a disconnected arm and keeps manufacturing minimum width conservative. A final containment pass verifies every accepted connection after all moats have been subtracted.
+
+Reliefs use prepared available/final geometry and a spatial index for nearby moat comparisons. The existing bounds remain: 64 source zones, 1,024 points per source outline / 4,096 total, 120,000 expanded/result vertices, 250,000 candidate boundary intersections, 2,000,000 charged work units and a five-second worker deadline checked between noninterruptible JTS operations. One source zone permits at most 1,024 relief targets, subject to the shared geometry budget. Cancellation is checked before and after bounded operations.
+
+The initial implementation intentionally rejects same-net pad/via moats that overlap or approach within 0.025 mm. Dense pad-group relief merging is a remaining qualification item. Existing explicit same-net tracks are retained as design copper and may create extra heat paths; the zone setting does not remove or reroute a user's tracks. The engine does not certify current capacity, soldering performance, a global minimum pour-neck width or vendor fabrication tolerances.
+
+The canvas, 3D projection, physical connectivity, DRC, Gerber and SVG use the same immutable `FillResult`. Gerber first emits dark filled islands and clear voids, then restores actual pads/tracks/vias, so a thermal or foreign-net gap cannot erase the underlying component copper. SVG preserves voids with even-odd paths.
+
+Thermal KiCad export carries a native thermal `connect_pads` mode plus gap/bridge-width values and cached `filled_polygon` copper from the verified result. Bounded triangulation converts polygons with holes into simple filled regions. `filled_areas_thickness no` prevents a consumer from expanding triangle edges into gaps. The cached geometry preserves the actual PCBCreator angle and resolved arm count. External KiCad refill uses KiCad's own rules; the exported native zone does not independently encode PCBCreator's board-angle/minimum-arm policy or via-relief policy. Keep the `.pcbcreator` source when editing externally. Native zone import is currently rejected explicitly. The cached export rejects more than 4,096 points in one polygon, 16,777,216 estimated triangulation work units per source zone or 8,192 simple filled regions rather than silently dropping holes. Verified Gerbers remain the fabrication output.
+
+Validation includes circular four-arm gaps, arbitrary rotated and mirrored rectangular/obround pads, vias on both copper layers, NPTH preservation, clipped-arm counts, foreign-net clearances, explicit invalid widths/overlapping moats, exact source/copy/undo semantics, cache invalidation, manufacturing gates and KiCad cached-region equivalence. The independent Gerbonara fixture derives geometry from source pad dimensions, probes each of four arms and four moat sectors, samples both sides of the nominal spoke width, and compares the same samples to native KiCad cached triangles. Dated evidence and source checksums are in `thermal-core-validation.txt` and `manufacturing-parser-validation.txt`.
+
+Primary references: [KiCad PCB editor thermal-relief rules](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html), [KiCad board format](https://dev-docs.kicad.org/en/file-formats/sexpr-pcb/index.html), [KiCad source: filled polygons without outline thickness](https://gitlab.com/kicad/code/kicad/-/blob/84c7cc6c21455a9e6587571cfd43f1f579fd3e44/pcbnew/board_items_to_polygon_shape_transform.cpp).

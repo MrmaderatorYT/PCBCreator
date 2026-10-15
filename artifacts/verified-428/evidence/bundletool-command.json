@@ -1,0 +1,14 @@
+[
+  "/Users/dmitroparhomenko/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home/bin/java",
+  "-Xmx512m",
+  "-jar",
+  ".pcbcreator-recovery/tools/bundletool.jar",
+  "build-apks",
+  "--bundle=.pcbcreator-recovery/combined-428-qualification/PCBCreator-unsigned-release.aab",
+  "--output=.pcbcreator-recovery/combined-428-qualification/production-428.apks",
+  "--mode=universal",
+  "--ks=/Users/dmitroparhomenko/.android/debug.keystore",
+  "--ks-key-alias=androiddebugkey",
+  "--ks-pass=pass:android",
+  "--key-pass=pass:android"
+]

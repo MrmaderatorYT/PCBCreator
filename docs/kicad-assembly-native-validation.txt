@@ -1,0 +1,10 @@
+KiCad 10.0.6
+Manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/kicad-assembly-validation/checked-5uk52joq/source-manifest.json
+PASS flat/Base: exact 3 BOM rows, 2 fitted placements, 6 pins / 4 unchanged electrical partitions
+PASS flat/Budget: exact 3 BOM rows, 2 fitted placements, 6 pins / 4 unchanged electrical partitions
+PASS flat/Premium: exact 3 BOM rows, 2 fitted placements, 6 pins / 4 unchanged electrical partitions
+PASS flat/Inherited: exact 3 BOM rows, 2 fitted placements, 6 pins / 4 unchanged electrical partitions
+PASS tree/Base: exact 3 BOM rows, 2 fitted placements, 6 pins / 3 unchanged electrical partitions
+PASS tree/Budget: exact 3 BOM rows, 2 fitted placements, 6 pins / 3 unchanged electrical partitions
+PASS tree/Premium: exact 3 BOM rows, 2 fitted placements, 6 pins / 3 unchanged electrical partitions
+PASS tree/Inherited: exact 3 BOM rows, 2 fitted placements, 6 pins / 3 unchanged electrical partitions

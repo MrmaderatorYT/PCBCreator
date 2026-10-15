@@ -1,0 +1,10 @@
+Checked UTC: 2026-10-02T13:31:15.473412+00:00
+Java 23 javac --release 11, JTS 1.20.0, JUnit 4.13.2
+JUnit version 4.13.2
+...................Board outline exact-cache benchmark: 768 outer + 4 cutout vertices; cold validation=6.814459 ms; warm 2000 validations=359.547625 ms; mean=179.7738125 us; same JTS snapshot on every unchanged edit
+.........................................................................................................................................................................................................................Zone dense preflight rejection JVM elapsed=393.269959 ms
+...
+Time: 21,149
+
+OK (239 tests)
+

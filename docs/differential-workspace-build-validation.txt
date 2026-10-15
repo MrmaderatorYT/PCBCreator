@@ -1,0 +1,17 @@
+Checked UTC: 2026-10-02T18:08:48.174880+00:00
+Scope: detached root400-based pair/length UI source; full24 physical API30 debug tests.
+Build: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/differential-ui-native-repair2/.build/differential-workspace-build/checked-go6c2_cc/manifest.json
+Build manifest SHA256: 23a494c405e92444f1f8df6b95dfb1593cc8f463688ae0885e696495ed393189
+Source manifest SHA256: 318bec562d73f2520562659b1952003b127f068a80139b4d435bd8313637ad99
+Native proof: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/differential-ui-native-repair2/.build/differential-workspace-native/physical-api30-24/proof.json
+Native proof SHA256: 292118b2779107155f9393ca502ab9a5ba3c489aca81157c870fd5ea7483039c
+Production APK SHA256: d098bf71fe4e205da9b4ca3beabb1f8c2eb2bbb868778bbab1e6556951aa09a3
+Instrumentation APK SHA256: 1abc051347f21b5b161eeb54172863012924e5fc1a5fe342492d682f2c9c4bb3
+Device: SM-T720, SDK30, serial R52N60FM4ZK
+Footer: OK (24 tests)
+Compiled source unchanged: true
+Preferences restored exactly: true, SHA256 e1abef916df48c2d277fc9ee85132909247c2af8aaef143271c5cc43c0224ab4
+Unqualified by this proof: new root integration, minimum API24, API36, minified release, comprehensive system font scale2, renderer performance.
+Prior failures preserved:
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/differential-ui-expansion/.build/differential-workspace-native/physical-api30-24/proof.json
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/differential-ui-native-repair1/.build/differential-workspace-native/physical-api30-24/proof.json

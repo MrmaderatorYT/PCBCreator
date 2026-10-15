@@ -1,0 +1,11 @@
+Source manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/interactive-routing-expansion/build/interactive-routing-validation/checked-c0zh4uc2/source-manifest.json
+SHA256: b00dfc0279df1b7bf37d3b207f5e62c7a40cc1364c00ba2440c395626683cd70
+PASS core inner-through: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core material-detour: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core route-45: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core route-90: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core shove-45: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core shove-90: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS core walk-around: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+Checked UTC: 2026-10-02T14:48:59.379578+00:00
+PASS: 65 CAM files parsed without syntax warnings

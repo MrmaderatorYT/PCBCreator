@@ -1,0 +1,11 @@
+unsigned-release-aab: 712168 bytes SHA256 4b992e704edd2133ce7a71670af752ec56acea341748a2892891b5d1aebe1990
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-work/app/build/outputs/bundle/release/app-release.aab
+
+minified-qa-apk: 329121 bytes SHA256 ab54cc54664d90694611e8fa22a0dd511739a18a3fe777218e85e0b902c4085e
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/PCBCreator-minified-209-qa.apk
+
+androidtest-apk: 1598265 bytes SHA256 629709ddddee62cdc7c88d6fb8050e2b384889c7bb79714d293b0c87a213d9de
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-work/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+
+debug-app-apk: 1260308 bytes SHA256 bfff0edbcac80794c80363aa2c26408669f6a47075778348bb12925c24994fe2
+/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-work/app/build/outputs/apk/debug/app-debug.apk

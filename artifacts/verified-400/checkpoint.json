@@ -1,0 +1,25 @@
+{
+  "createdUtc": "2026-10-02T18:03:25.216388+00:00",
+  "status": "VERIFIED_DEVELOPMENT_CHECKPOINT_NOT_PLAY_RELEASE",
+  "coreTests": 400,
+  "nativeDebugTests": 126,
+  "minifiedReleaseTests": 9,
+  "separateDebugSeedTests": 1,
+  "physicalARTTests": 1,
+  "physicalFrameCaptureTests": 1,
+  "productionInputs": 131,
+  "knownReleaseBlockers": [
+    "three document-durability defects; isolated428+9 repair not yet integrated",
+    "remaining engineering parity and device/process-death qualification",
+    "owner signing, store identity/privacy and actual Play account gates"
+  ],
+  "excludedTranches": [
+    "differential pair native UI",
+    "durability process service",
+    "renderer chunk prototype",
+    "advanced symbol graphics"
+  ],
+  "qualificationManifestSha256": "01d045aa08fa3d47ad81ad085fe1ef77c1f57f022c144405626703719e6f50f8",
+  "original126TestApkSha256": "3d924424598618acad16cee0ea223ffa384955a5fd3f4bd57fc637f2fdf82bbd",
+  "releaseQATestApkSha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+}

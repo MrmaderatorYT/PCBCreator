@@ -1,0 +1,19 @@
+Checked UTC: 2026-10-02T15:31:55.417157+00:00
+PASS native DRC inner-through: no physical violations; all terminals connected
+PASS native DRC material-detour: no physical violations; all terminals connected
+PASS native DRC route-45: no physical violations; all terminals connected
+PASS native DRC route-90: no physical violations; all terminals connected
+PASS native DRC shove-45: no physical violations; all terminals connected
+PASS native DRC shove-90: no physical violations; all terminals connected
+PASS native DRC walk-around: no physical violations; all terminals connected
+PASS native inner-through: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native material-detour: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native route-45: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native route-90: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native shove-45: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native shove-90: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+PASS native walk-around: exact track strokes/width/posture, pair classes, terminal anchors, layer roles and board/cutout margins
+Checked UTC: 2026-10-02T15:31:55.358887+00:00
+PASS: 37 CAM files parsed without syntax warnings
+
+Native manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/interactive-routing-native/checked-daze0lsw/manifest.json

@@ -1,0 +1,44 @@
+{
+  "checkedUtc": "2026-10-02T13:22:07.574790+00:00",
+  "developmentVersion": "0.1.0-dev",
+  "coreTests": 209,
+  "nativeDistinctChecks": 61,
+  "nativeProof": "59 initial passes plus 7 repaired class reruns against unchanged production APK; two test-window focus races repaired",
+  "androidApi": 36,
+  "manufacturingParsedFiles": 81,
+  "nativeKiCad": {
+    "version": "10.0.6",
+    "fixtures": 7,
+    "pins": 86,
+    "pages": 20,
+    "partitions": 69
+  },
+  "minifiedReleaseChecks": {
+    "tests": 4,
+    "seconds": 110.341,
+    "productionApkUnchanged": true,
+    "installedBytesCompared": true,
+    "debugSeedTests": 1,
+    "scope": "API36 ARM64 phone emulator; native editors, numeric DC result, hierarchy/history, thermal editing, export lifecycle"
+  },
+  "releaseStatus": "unsigned development checkpoint; full feature and release gates remain open",
+  "artifacts": {
+    "PCBCreator-debug.apk": {
+      "bytes": 1260308,
+      "sha256": "bfff0edbcac80794c80363aa2c26408669f6a47075778348bb12925c24994fe2"
+    },
+    "PCBCreator-android-test.apk": {
+      "bytes": 1598265,
+      "sha256": "629709ddddee62cdc7c88d6fb8050e2b384889c7bb79714d293b0c87a213d9de"
+    },
+    "PCBCreator-unsigned-release.aab": {
+      "bytes": 712168,
+      "sha256": "4b992e704edd2133ce7a71670af752ec56acea341748a2892891b5d1aebe1990"
+    },
+    "PCBCreator-minified-qa.apk": {
+      "bytes": 329121,
+      "sha256": "ab54cc54664d90694611e8fa22a0dd511739a18a3fe777218e85e0b902c4085e"
+    }
+  },
+  "releaseQualificationUtc": "2026-10-02T13:50:42.559842+00:00"
+}

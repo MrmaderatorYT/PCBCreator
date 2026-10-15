@@ -1,0 +1,844 @@
+{
+  "status": "QUALIFIED_NINE_RELEASE_PASS_SEPARATE_SEED_ONE_PASS",
+  "startedUtc": "2026-10-02T17:48:34.936899+00:00",
+  "serial": "emulator-5560",
+  "leaseNote": "Root explicitly renewed emulator-5560-only lease for frozen400 and fixture-repair4 testAPK; debug seed1 then advanced5 and historical4 only; all prior failed attempts retained; no other device access",
+  "frozenInputs": {
+    "aab": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/PCBCreator-unsigned-release.aab",
+      "bytes": 912969,
+      "sha256": "946a4256e9922b2260705da26d856c78245a9fa1920dab37952d9ec530afae45"
+    },
+    "qaApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/PCBCreator-minified-400-qa.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "testApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug-androidTest-fixture-repair4.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    "seedDebugApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug.apk",
+      "bytes": 1281637,
+      "sha256": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711"
+    }
+  },
+  "runner": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/tools/qualify-minified-ui.py",
+    "bytes": 20975,
+    "sha256": "b15568c7769e52ee9114359e93c3530293af2d0d4591fa29b49bab6147bfcd77"
+  },
+  "phases": [
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.DebugReleaseFixtureSeed",
+      "tests": 1,
+      "status": "PASS",
+      "seconds": 0.023,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-debug-seed.log"
+    },
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.MinifiedAdvancedWorkflowTest",
+      "tests": 5,
+      "status": "PASS",
+      "seconds": 146.732,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-advanced-five.log"
+    },
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.MinifiedReleaseWorkflowTest",
+      "tests": 4,
+      "status": "PASS",
+      "seconds": 77.246,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-historical-four.log"
+    }
+  ],
+  "productionSourceArchive": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/production-source-snapshot.zip",
+    "bytes": 342386,
+    "sha256": "1b628b871e10d13679936b97feccd4c35c2c9962aad4cf567527ebbfbbc9a681"
+  },
+  "aabToQaCodeAssets": {
+    "status": "PASS",
+    "dexFiles": [
+      {
+        "name": "classes.dex",
+        "bytes": 791140,
+        "sha256": "e676f98a2f4051c51cca7a7cbc0b55b6325f0bbe36a96a75f20c16b5c6ba404b"
+      }
+    ]
+  },
+  "originalInstalled": {
+    "com.ccs.pcbcreator": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "com.ccs.pcbcreator.test": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "290a149e0620f3903f582f7a6d0c71a68727568652f8a89613bf5b7629d6857a"
+    }
+  },
+  "installedSeedBefore": {
+    "com.ccs.pcbcreator": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.apk",
+      "bytes": 1281637,
+      "sha256": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711"
+    },
+    "com.ccs.pcbcreator.test": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    }
+  },
+  "installedBefore": {
+    "com.ccs.pcbcreator": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "com.ccs.pcbcreator.test": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    }
+  },
+  "providerPair": {
+    "status": "HOST_PROVIDER_PAIR_PASS",
+    "comparisonExclusions": [
+      "id",
+      "modified"
+    ],
+    "scope": "Independent saved bytes/coherence/source identity comparison; no native KiCad graph claim",
+    "before": {
+      "artifact": {
+        "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-before.zip",
+        "bytes": 7623,
+        "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+      },
+      "documents": [
+        {
+          "name": "README.txt",
+          "bytes": 630,
+          "sha256": "ea129dc275bc588329e96e91344d9bb8eb96ef96fa09c170d1b5d28d6ef11148"
+        },
+        {
+          "name": "pcbcreator-manifest.json",
+          "bytes": 597,
+          "sha256": "f96f05cf1d0e9a847025318729f0bc6384729ff4b96a4388bdd0ada7b596827a"
+        },
+        {
+          "name": "project.kicad_dru",
+          "bytes": 980,
+          "sha256": "16f9752c55c49670e49e3e2044aea2e4a2d239300cd780759b4e14fd7fd8756e"
+        },
+        {
+          "name": "project.kicad_pcb",
+          "bytes": 7360,
+          "sha256": "a294c7ea2ca3e2fb93c886be003de96ccfe458f60bf1d5d7dcc5cfdfb6e38f75"
+        },
+        {
+          "name": "project.kicad_pro",
+          "bytes": 1551,
+          "sha256": "f1fd4a0c008aa2e944d3cc0530802e47348b1f8dd519f415739c14117dc8775c"
+        },
+        {
+          "name": "project.kicad_sch",
+          "bytes": 6678,
+          "sha256": "98a15094d4188dbd70b44a23123d25f7e90ba408bcc5be4c26df697c89d29dac"
+        },
+        {
+          "name": "project.pcbcreator",
+          "bytes": 3169,
+          "sha256": "90e379c2fc16da529e1dddfa0a2c7ad96515e69b1d1fd5391797ade30887348c"
+        }
+      ]
+    },
+    "after": {
+      "artifact": {
+        "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-after.zip",
+        "bytes": 7626,
+        "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+      },
+      "documents": [
+        {
+          "name": "README.txt",
+          "bytes": 630,
+          "sha256": "ea129dc275bc588329e96e91344d9bb8eb96ef96fa09c170d1b5d28d6ef11148"
+        },
+        {
+          "name": "pcbcreator-manifest.json",
+          "bytes": 597,
+          "sha256": "d237fd87aecc48f5c05e35e77c39ae9b88bb15a2bc00922f30d97296ae9e91d8"
+        },
+        {
+          "name": "project.kicad_dru",
+          "bytes": 980,
+          "sha256": "16f9752c55c49670e49e3e2044aea2e4a2d239300cd780759b4e14fd7fd8756e"
+        },
+        {
+          "name": "project.kicad_pcb",
+          "bytes": 7360,
+          "sha256": "28a8feed20958fadb980e317ca74a5fabc8c2c3204dc305fd9152d6f793368f6"
+        },
+        {
+          "name": "project.kicad_pro",
+          "bytes": 1551,
+          "sha256": "f1fd4a0c008aa2e944d3cc0530802e47348b1f8dd519f415739c14117dc8775c"
+        },
+        {
+          "name": "project.kicad_sch",
+          "bytes": 6678,
+          "sha256": "e2bbd09ebf9a3236999e8c78a7de652d8ece053fe28d5bb69ff2b49bd04f0ab6"
+        },
+        {
+          "name": "project.pcbcreator",
+          "bytes": 3169,
+          "sha256": "8f2c33d3daa561ef83b4a215869d7449a0d8d867384747613e346b9611f82e5c"
+        }
+      ]
+    }
+  },
+  "installedBeforeHistorical": {
+    "com.ccs.pcbcreator": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "com.ccs.pcbcreator.test": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    }
+  },
+  "installedAfter": {
+    "com.ccs.pcbcreator": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "com.ccs.pcbcreator.test": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    }
+  },
+  "testSourcesUnchanged": true,
+  "productionBuildSourceUnchanged": true,
+  "installedReleaseUnchanged": true,
+  "installedTestUnchanged": true,
+  "finishedUtc": "2026-10-02T17:52:22.752187+00:00",
+  "evidenceFiles": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/DebugReleaseFixtureSeed.java",
+      "bytes": 3360,
+      "sha256": "15b8332766de11765457b9aba42b56cb21effa4cc348a6600bdbc9c75c7da71f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/MinifiedAdvancedWorkflowTest.java",
+      "bytes": 44126,
+      "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/MinifiedReleaseWorkflowTest.java",
+      "bytes": 33778,
+      "sha256": "54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/SavedKiCadZipEvidence.java",
+      "bytes": 11936,
+      "sha256": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-after.zip",
+      "bytes": 7626,
+      "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-after.zip.log",
+      "bytes": 115,
+      "sha256": "ed33607a6aaa519743cccf7bed959e89cb3315ddbcc10d73ddd4f23f36b12c53"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7623,
+      "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-before.zip.log",
+      "bytes": 116,
+      "sha256": "ea070d2fac0af57bd39e3df3e1728bc876825d5a959a8fc408cdd51486f4cf03"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-logcat.log",
+      "bytes": 62090,
+      "sha256": "29c18ca98b0a41cdc12ca1bb9da17088d3b00c8a35a0856c2ed0d110353a838d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961255298-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961318451-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961382105-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7621,
+      "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961399595-window-picker-control-not-clickable.txt",
+      "bytes": 16638,
+      "sha256": "e299d5a29abb0e0c5ab9556cf4b14bfa496f4294f26a1908ad2e8a2526152c77"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961399605-window-test-final-window.txt",
+      "bytes": 16627,
+      "sha256": "17f7c5ddeae7dea32d0c308b29abb876b0fa58d33fe31d22496eb087b078adcc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961488049-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961569624-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790961992577-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962115225-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962207332-PCBCreator-minified-advanced-before.zip.previous-1790962207328",
+      "bytes": 7621,
+      "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962215723-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7616,
+      "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962246102-window-timeout-Verified-bundle-review-before-opening.txt",
+      "bytes": 3168,
+      "sha256": "d2c116f289afb918ff9bf7b0ad97694f2c6b9ebe9a1b5d24ab96c77dc96f9f81"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962246114-window-test-final-window.txt",
+      "bytes": 3140,
+      "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962321370-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962402116-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962862725-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962890103-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962952233-PCBCreator-minified-advanced-before.zip.previous-1790962952233",
+      "bytes": 7616,
+      "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962957135-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7618,
+      "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962977696-window-test-final-window.txt",
+      "bytes": 3140,
+      "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790962998406-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963027417-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963334995-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963358966-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963382445-PCBCreator-minified-advanced-before.zip.previous-1790963382445",
+      "bytes": 7618,
+      "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963385818-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7623,
+      "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963412548-PCBCreator-minified-advanced-after.zip",
+      "bytes": 7626,
+      "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963412558-window-test-final-window.txt",
+      "bytes": 8742,
+      "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963431940-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory/1790963463582-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-provider-proof-directory.log",
+      "bytes": 134,
+      "sha256": "a3e788c63b537ee2e2267708ba1af4c6e13d5d4bf71f6ded61d1836f288c5213"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-PCBCreator-minified-advanced-after.zip",
+      "bytes": 7626,
+      "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-PCBCreator-minified-advanced-after.zip.log",
+      "bytes": 115,
+      "sha256": "2c6bd33c87b8c3f8bb1a83aff8ceb2806c7e2ec98deeb1349476e7c30e8d0c7d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7623,
+      "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-PCBCreator-minified-advanced-before.zip.log",
+      "bytes": 116,
+      "sha256": "823e1cd94521f37fb30767808431bbdfca1a4a368a42589f495d49e8a0215c57"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-logcat.log",
+      "bytes": 25556,
+      "sha256": "343bde5d0d493633de1041fc0a9745f04a8dbee85f41e1ea1f30458e08def215"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961255298-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961318451-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961382105-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7621,
+      "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961399595-window-picker-control-not-clickable.txt",
+      "bytes": 16638,
+      "sha256": "e299d5a29abb0e0c5ab9556cf4b14bfa496f4294f26a1908ad2e8a2526152c77"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961399605-window-test-final-window.txt",
+      "bytes": 16627,
+      "sha256": "17f7c5ddeae7dea32d0c308b29abb876b0fa58d33fe31d22496eb087b078adcc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961488049-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961569624-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790961992577-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962115225-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962207332-PCBCreator-minified-advanced-before.zip.previous-1790962207328",
+      "bytes": 7621,
+      "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962215723-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7616,
+      "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962246102-window-timeout-Verified-bundle-review-before-opening.txt",
+      "bytes": 3168,
+      "sha256": "d2c116f289afb918ff9bf7b0ad97694f2c6b9ebe9a1b5d24ab96c77dc96f9f81"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962246114-window-test-final-window.txt",
+      "bytes": 3140,
+      "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962321370-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962402116-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962862725-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962890103-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962952233-PCBCreator-minified-advanced-before.zip.previous-1790962952233",
+      "bytes": 7616,
+      "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962957135-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7618,
+      "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962977696-window-test-final-window.txt",
+      "bytes": 3140,
+      "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790962998406-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963027417-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963334995-window-test-final-window.txt",
+      "bytes": 8749,
+      "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963358966-window-test-final-window.txt",
+      "bytes": 8748,
+      "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963382445-PCBCreator-minified-advanced-before.zip.previous-1790963382445",
+      "bytes": 7618,
+      "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963385818-PCBCreator-minified-advanced-before.zip",
+      "bytes": 7623,
+      "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963412548-PCBCreator-minified-advanced-after.zip",
+      "bytes": 7626,
+      "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963412558-window-test-final-window.txt",
+      "bytes": 8742,
+      "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963431940-window-test-final-window.txt",
+      "bytes": 8743,
+      "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory/1790963463582-window-test-final-window.txt",
+      "bytes": 8741,
+      "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-final-provider-proof-directory.log",
+      "bytes": 135,
+      "sha256": "743260d9171459ae592c8f8447d1dd12cd5c0149ed244ba1a9a7b6e5ad9182e8"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/commands.json",
+      "bytes": 30866,
+      "sha256": "01fa8399fb007ac9b0a1f42f876d5262e8e9b1393db8336670020775b2f449f3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/device-state.log",
+      "bytes": 7,
+      "sha256": "c98373c1abef78070f6beef6b4ae4fbf3de348dac280195c7f93441920584af9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/display-density.log",
+      "bytes": 22,
+      "sha256": "c4d910beb2bd2a0e1934a659e6f50c1ce400c0186723be9ba5dacf57bc99b11e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/display-size.log",
+      "bytes": 25,
+      "sha256": "09316edccec0e09c18183dcb13fab7e0b687bf1ca9a454b5f2ed994ac88f29b4"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/font-scale.log",
+      "bytes": 4,
+      "sha256": "5717e7c840171019a4eeab5b79a7f894a4986eaff93d04ec5b12c9a189f594bf"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator-path.log",
+      "bytes": 98,
+      "sha256": "8c83a0c207856fa4aff2a5cfe3f9fb0ad2d05700a8548463fdcfa26f54f60f11"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator-pull.log",
+      "bytes": 153,
+      "sha256": "c0a5733443bbc6a08c61bfd6ea937c4b72b7524751befd30345488a4368b128b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.test-path.log",
+      "bytes": 103,
+      "sha256": "9a128c9e0d06c0a36910ac1828451d9023568e5689b782eb94c83237cb28f18e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.test-pull.log",
+      "bytes": 159,
+      "sha256": "c49b974626ef98599f78ed893b854c545f0e5284daa149837e848df14294e76a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/historical-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/install-exact-seed-debug.log",
+      "bytes": 36,
+      "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/install-exact-test.log",
+      "bytes": 36,
+      "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/install-frozen-universal-release.log",
+      "bytes": 36,
+      "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-advanced-five.log",
+      "bytes": 96,
+      "sha256": "17025768c69b5c560dd81d8e72636f26ccc2eef5aee162068ad070b2b7bbd3cc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-debug-seed.log",
+      "bytes": 84,
+      "sha256": "d493789990b33a363c1870835f166d0dc7cabaf16e11ab10b9ef8dc226877cb5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-historical-four.log",
+      "bytes": 93,
+      "sha256": "4bd876f5f9afb4ba72ece4ee14ea44c95b4c6814bfcae28cceec26484958953a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator-path.log",
+      "bytes": 98,
+      "sha256": "74120322e86a6925711474ac598c5c0669836c2030bda17f702138d14ad49225"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator-pull.log",
+      "bytes": 152,
+      "sha256": "08e253f17122ed6c877d32b21ae3341f6570700f032e9d04e6337fa9f3f59c88"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.test-path.log",
+      "bytes": 103,
+      "sha256": "208d1da5091fb7e8f65fb4db339820ec26ccdbecb2016c26a24996434b990850"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.test-pull.log",
+      "bytes": 159,
+      "sha256": "358cd695eb107f89f2cb097f949ac23d530f9c554194d880594311422f8b32ac"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/original-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "290a149e0620f3903f582f7a6d0c71a68727568652f8a89613bf5b7629d6857a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/platform-properties.log",
+      "bytes": 22819,
+      "sha256": "a7c480fd0e305c11871496e66e1361ecf336d17885e1802ef3ec39deb910c8d2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/production-source-snapshot.zip",
+      "bytes": 342386,
+      "sha256": "1b628b871e10d13679936b97feccd4c35c2c9962aad4cf567527ebbfbbc9a681"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/qualification-runner-source.py",
+      "bytes": 20975,
+      "sha256": "b15568c7769e52ee9114359e93c3530293af2d0d4591fa29b49bab6147bfcd77"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator-path.log",
+      "bytes": 98,
+      "sha256": "8c83a0c207856fa4aff2a5cfe3f9fb0ad2d05700a8548463fdcfa26f54f60f11"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator-pull.log",
+      "bytes": 152,
+      "sha256": "2858abaa38bb2a6b0cf1c96b603fb653d50e12658323928759db7f4f752d2c22"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.test-path.log",
+      "bytes": 103,
+      "sha256": "9a128c9e0d06c0a36910ac1828451d9023568e5689b782eb94c83237cb28f18e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.test-pull.log",
+      "bytes": 159,
+      "sha256": "002273418c8be5fcb7c585065420f4c81dc7edce4b0233615ceea24f99df0044"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-after-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator-path.log",
+      "bytes": 98,
+      "sha256": "8c83a0c207856fa4aff2a5cfe3f9fb0ad2d05700a8548463fdcfa26f54f60f11"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator-pull.log",
+      "bytes": 153,
+      "sha256": "7a7193e9745e22b0225e66462ff6a8ce761bed6fb223c830af9935b4b5a0230f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.test-path.log",
+      "bytes": 103,
+      "sha256": "9a128c9e0d06c0a36910ac1828451d9023568e5689b782eb94c83237cb28f18e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.test-pull.log",
+      "bytes": 159,
+      "sha256": "3bfb36cdc0dac0528d83c1838cfa8401085a89b12e2bdb4680368e8acb247053"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/release-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator-path.log",
+      "bytes": 98,
+      "sha256": "c61257252cd85ff2d56b9174df4d4670b038600c634850f00a66331f5abad87f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator-pull.log",
+      "bytes": 154,
+      "sha256": "848076b73851c62d541d85f503e26e4afbf4e73b3067dc3942829f79e30b7f2e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.apk",
+      "bytes": 1281637,
+      "sha256": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.test-path.log",
+      "bytes": 103,
+      "sha256": "9a128c9e0d06c0a36910ac1828451d9023568e5689b782eb94c83237cb28f18e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.test-pull.log",
+      "bytes": 159,
+      "sha256": "7fc887b54ce2f9141c179de436e64c3380f944b32840c6be9dcbc1afe198e155"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/seed-before-com.ccs.pcbcreator.test.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/source-before.json",
+      "bytes": 39960,
+      "sha256": "fe149e559749dc36bbf965658ec4ee925cd78f644b59f16284a58c2a1126ca1f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/user-rotation.log",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  ]
+}

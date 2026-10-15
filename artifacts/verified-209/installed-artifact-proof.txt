@@ -1,0 +1,9 @@
+Built and installed instrumentation APK bytes identical before final runner.
+SHA256 629709ddddee62cdc7c88d6fb8050e2b384889c7bb79714d293b0c87a213d9de
+Bytes 1598265
+
+Production QA and installed APK bytes identical after successful runner.
+SHA256 ab54cc54664d90694611e8fa22a0dd511739a18a3fe777218e85e0b902c4085e
+Bytes 329121
+
+System font_scale=1.0; user_rotation=0 after tests. Test activities restore original requested orientation; no system settings were changed.

@@ -1,0 +1,9 @@
+{
+  "checkedUtc": "2026-10-02T13:02:21.264044+00:00",
+  "aabSha256": "4b992e704edd2133ce7a71670af752ec56acea341748a2892891b5d1aebe1990",
+  "aabBytes": 712168,
+  "dexDefinedClasses": 370,
+  "kotlinDefinedClasses": [],
+  "uploadSignatureEntries": [],
+  "developmentSigningStatus": "unsigned AAB; universal QA APK uses only the public Android debug test key"
+}

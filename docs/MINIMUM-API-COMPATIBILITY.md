@@ -1,0 +1,40 @@
+# Genuine Android API24 compatibility evidence
+
+The isolated PCBCreator bus/physical-stack/assembly visual debug build passes 50 native cases on genuine Android 7.0/API24 ARM64. The exact, separately seeded minified 209 QA APK passes four public native UI workflows on the same guest. These results qualify those recorded artifacts; the combined 350 production source and forthcoming AAB require their own frozen-artifact run.
+
+| Run | Actual platform | Result | Evidence |
+| --- | --- | --- | --- |
+| Canvas, pages, thermal, outline, bus/stack, assembly, legacy per-app locale | API24 ARM64 | 50 PASS, 20.929 s | `native-api24-visual-and-platform-qualified.log` |
+| Debug-only thermal fixture seed | API24 ARM64, debug 209 | 1 PASS, 0.022 s | `native-api24-release-seed.log` |
+| Minified209 public native workflows | API24 ARM64, non-debuggable APK | 4 PASS, 60.824 s | `native-api24-minified-release.log` |
+| Tablet logical display, font 200% | API24, 1280×728 dp, fontScale 2.0 | Failed: validation error 95% visible | `native-api24-tablet-font2-{first,settled}.log` |
+
+The 50-case run consists of 49 existing native visual regressions plus one pure-framework launcher/legacy-locale case. That case checks SCH/PCB/3D modes and bottom-side flip, switches to Ukrainian through the native command, verifies the actual Configuration language, recreates the activity, verifies the persisted Ukrainian choice and three demo components, then checks English recreation. Teardown restores the recorded original application-language choice.
+
+The four minified workflows check actual visible results: numeric DC node values/current, concrete ERC diagnostics, component and page undo/redo counts, rejected/accepted thermal parameters retained across recreation, and actual DocumentsUI ZIP filename with Resume/Discard/cancellation behavior. They do not claim a successful provider write or process-death persistence. The test launches the manifest Activity through public Intent/ActivityScenario<Activity>; no production class, private field, reflection or production QA hook is used. The debug seed helper runs by its own exact class filter before replacing only the app APK with an equally signed minified APK.
+
+## Official image and scoped runtime
+
+The official Android SDK metadata lists `system-images;android-24;default;arm64-v8a`, revision 9. Its archive is `https://dl.google.com/android/repository/sys-img/android/arm64-v8a-24_r09.zip`, 305854153 bytes, official SHA1 `e88ebdf4533efa0370603ee4ab0e7834e0cc364f`; verified SHA256 `3c3a70dcffe8c162984ec190fc3388bf237b241b3ba80bf7aa5c86e130d8f59b`. Saved official metadata, all archive-entry sizes/hashes and exact extracted readback proof are retained. API25/default ARM64 revision 2 and API26/default ARM64 revision 2 were also found; no fallback or synthetic API override was needed.
+
+The actual guest reports `ro.build.version.sdk=24`, `ro.product.cpu.abi=arm64-v8a` and boot completion; full read-only properties are saved in `api24-runtime-properties.txt`. Android documents ARM64-image acceleration on supported ARM64 hosts from API21 onward. [Official emulator acceleration](https://developer.android.com/studio/run/emulator-acceleration).
+
+The image, private AVD, emulator-home and userdata reside under `.pcbcreator-recovery/min-api-qa`. The normal SDK installation, normal AVD directory and unrelated emulator 5556 were untouched. The guest uses port 5558, requested 1024 MiB RAM, two CPUs and SwiftShader. Only one newly created PCBCreator guest runs at a time on the host with 8 GiB RAM/eight logical CPUs. Root's separate API36 guest 5560 was stopped before this API24 boot and may run only after5558 stops.
+
+The official image contents total 3279712098 logical bytes but allocate 704229376 bytes through exact sparse extraction. Initial emulator userdata creation demanded 7372.8 MiB free disk and failed on this host; failed startup logs are preserved. A private APFS clone of the official empty userdata payload was created and enlarged only by sparse zero extension to the emulator's 6 GiB logical data size. The original 576716800-byte ext4 payload was hash-verified unchanged; neither official system/boot image nor SDK/API properties were modified. The already verified 306 MB download archive alone was removed at root's request after its manifests and extracted bytes were retained. [Official scoped emulator image/data options](https://developer.android.com/studio/run/emulator-commandline).
+
+Display/font changes for the tablet check were scoped to 5558: logical size 1280×800, 160 dpi,fontScale 2.0. Runtime Configuration asserted both dimensions at least 600 dp and fontScale at least 1.95. After the test, size/density overrides were reset to physical 720×1280@320; the font override was deleted and Android persisted its effective default 1.0. The exact serial 5558 was shut down with an acknowledged emulator kill. This is emulator tablet-layout evidence, not physical-tablet hardware evidence.
+
+## API inventory and reproducible release qualification
+
+`dex-api-audit.json` inventories DEX type/method/field references using the official local SDK API database. The recorded minified 209 APK has 12 post24 references associated with guarded LocaleManager/API33 and WindowInsets/API29/30 paths. Their source guards and the legacy insets path were inspected, then real API24 execution tested the exercised features. D8-generated platform stub classes are distinguished from missing boot classes. Neither recorded app APK contains packaged Kotlin paths or Kotlin-defined classes. This inventory alone proves neither verifier behavior, branch reachability nor full feature compatibility.
+
+Java11 source syntax and desugaring do not automatically provide every newer Java standard-library API on older Android; language desugaring and library APIs are separate capabilities. [Official Java support](https://developer.android.com/studio/write/java8-support), [Java11 library support table](https://developer.android.com/studio/write/java11-minimal-support-table).
+
+`NativePlatformCompatibilityTest` compiles with `javac --release 11` using only the Android SDK, AndroidX/Espresso, JUnit and Hamcrest. `compile-public-platform.py` inspects every compiled class constant pool and records Java11 class version 55 with zero production-app/core class references. Espresso's test dependencies do not change the Java-only app implementation.
+
+For the final combined source, freeze source and APK/AAB hashes, build the exact app/test artifacts, install them on the scoped genuineAPI24 guest, and run explicit class/method filters. Never run the unfiltered androidTest runner once release-only classes are included: the debug seed requires debug production classes, the minified workflows require a non-debuggable app, and the tablet case requires an explicitly prepared runtime. Record both installation input hashes and, for final qualification, pulled installed-package byte comparisons. Restore display/font/application-language settings, stop only the owned guest and release its lease before another guest boots.
+
+`qualification-artifacts.json` contains hashes, paths, precise run scopes and preserved failures. The 50-case run preceded the additional tablet diagnostic test rebuild, so its log and unchanged test-source scope are recorded without inventing a historical APK hash. The current test APK hash belongs to the latest explicit diagnostic/future regression build. All production 209 files remain unchanged.
+
+The large-font clipping is now fixed by the measured-chrome Library patch and explicitly qualified in English/Ukrainian with real software IME; see `LIBRARY-ACCESSIBILITY-LAYOUT.md`. The final combined350 Main footer is separately qualified with both status and selected assembly labels visible after pan/recreation; see `NATIVE-ASSEMBLY-FOOTER-QA.md`. The older209 failure and all test-fixture failures remain preserved. These later checks do not retroactively change the209 artifact or qualify forthcoming400 source.

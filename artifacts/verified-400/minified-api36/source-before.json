@@ -1,0 +1,681 @@
+{
+  "testSources": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedAdvancedWorkflowTest.java",
+      "bytes": 44126,
+      "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/SavedKiCadZipEvidence.java",
+      "bytes": 11936,
+      "sha256": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest.java",
+      "bytes": 33778,
+      "sha256": "54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/DebugReleaseFixtureSeed.java",
+      "bytes": 3360,
+      "sha256": "15b8332766de11765457b9aba42b56cb21effa4cc348a6600bdbc9c75c7da71f"
+    }
+  ],
+  "productionBuildSource": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/build.gradle",
+      "bytes": 2165,
+      "sha256": "df270b6290c9cf2debde32de5a1fed44213118677824ff391c8e0889fd568411"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/AndroidManifest.xml",
+      "bytes": 1011,
+      "sha256": "3f38939d2efcae5733fe331b1540397457210add9530d09096ad1b9bb4a45d4b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/assets/licenses/JTS-1.20.0-EDL.txt",
+      "bytes": 1567,
+      "sha256": "e67a91b5489cd78292d2654f1b587fe68296e28df7c766b9b675614fbdce4fd1"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/assets/licenses/JTS-1.20.0-NOTICES.md",
+      "bytes": 1773,
+      "sha256": "860b6249d7688b4b84b56c47601c031c96d8317e8289e0f4192e9fa3228ce714"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/assets/licenses/JTS-1.20.0-OSGeo-BSD.txt",
+      "bytes": 1517,
+      "sha256": "a215d9af48d7ec9b9d72328cde3b6d6a22ee45d4b9d246962ccdbe62511f0acc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/MainActivity.java",
+      "bytes": 214912,
+      "sha256": "c5e879df5f50bf5559b360a3478ef9aa28f54108604caebe8a0c32b9f7d8c532"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/data/ProjectRepository.java",
+      "bytes": 5069,
+      "sha256": "62abd0d0841745b276d83bf77cc438a658e752ad5bbafe1e3b8926fef636401c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/BoardCanvas.java",
+      "bytes": 123172,
+      "sha256": "4aef8218618a446dbdd8428d5d4c584a208c0138335e6e66e59f15bf1da1870e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/BoardPreview3D.java",
+      "bytes": 25721,
+      "sha256": "d4f1fb959511a1b21fdedf31c319e43568cf067af4f2ac00c2c591217d1fc905"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/BoardVisualGeometry.java",
+      "bytes": 2353,
+      "sha256": "8802d57f3ff3bedc148e398d2b11bc462c9ed61003cdb563d63c4269299297f9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/LibraryEditorDialog.java",
+      "bytes": 44774,
+      "sha256": "c95f7b653a905b7a40fea8cbc817d6164dbefa997617813dfe6a38ef554aafab"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/Ui.java",
+      "bytes": 2951,
+      "sha256": "4d24beb935d85fef1cb732cfb8883101f1f3fed6942ba8c2d52694dd57af94ff"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/ui/WaveformView.java",
+      "bytes": 3766,
+      "sha256": "ce34888360c3cc544e528daeb944fdd03b616bc9fd42f6859624b1062737e5b1"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/AssemblyController.java",
+      "bytes": 19946,
+      "sha256": "7986941f2f132a6445d79cacebbbbf58a5013cb771929d2c02dc87634ff3d5ad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/BoardContourController.java",
+      "bytes": 13658,
+      "sha256": "8298167f60f7f10e2e1f35c746ce3abc217171860249c7fdbc33f45b805135cd"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/BoardPolicyController.java",
+      "bytes": 21555,
+      "sha256": "5063fbaea1a7639f997c97f585dc9c8ee3b91dc0466cc0132ccb719f8f499047"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/BusController.java",
+      "bytes": 36716,
+      "sha256": "71d7ddf303140fab9cd7ba38ddc2972af89ab950a4f12d5bc411149cb55521aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/InteractiveRoutingController.java",
+      "bytes": 18081,
+      "sha256": "bae09ed020ff507c84f4b4dad2ecaf624f7e164402e4e0023ef30523393af195"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/java/com/ccs/pcbcreator/workspace/SchematicController.java",
+      "bytes": 36200,
+      "sha256": "73941eab851a63f15fd906f31451fa68ad6bec8b29552e721c0a260b62c06432"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/keepRules/rules.keep",
+      "bytes": 418,
+      "sha256": "cd9f36ade2d8604e1b7cf24eff5b171f9c0816c0aa013ba7eb55be4fe2e1dac7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/drawable/ic_launcher_background.xml",
+      "bytes": 134,
+      "sha256": "939dbec3b0a00fac85433215963391f0952cde145d9757321659fa0fc7a6b132"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "bytes": 713,
+      "sha256": "4086adfa7fe827274752b10045c19d8ce1c26558e09085a7255818f39f50e8bf"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "bytes": 803,
+      "sha256": "71e5228eef9731c8b009b0dbe4732c273aa278c21d4df872cd484ec5637e2760"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
+      "bytes": 803,
+      "sha256": "71e5228eef9731c8b009b0dbe4732c273aa278c21d4df872cd484ec5637e2760"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 343,
+      "sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "bytes": 343,
+      "sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/values/ids.xml",
+      "bytes": 112,
+      "sha256": "ba9b19e287316c7243bb6f7ebdd8e13e273ee26e3f7c7132f033cfe15daf8c36"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/values/strings.xml",
+      "bytes": 73,
+      "sha256": "a251c5b3952952a9572cc097cfa279b247b0ad3290115e1b13bc7f6da8669a26"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/values/themes.xml",
+      "bytes": 543,
+      "sha256": "106f511e8274abc433f93280d1265f3c81efd0db3183c849624bdfc29655322e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/xml/backup_rules.xml",
+      "bytes": 188,
+      "sha256": "77b07e6631d7c1cb0cc05c509124f48e46956b891679e0d5fac9f1a73e800411"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/xml/data_extraction_rules.xml",
+      "bytes": 396,
+      "sha256": "33a6f8c5ed9be839ce8eac82c76dd43dab4b1469ab7c454a28ddd01dc57e27b2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/app/src/main/res/xml/locales_config.xml",
+      "bytes": 197,
+      "sha256": "17f5acfd052b9f1c7fc4fab8c6abba9d444e898d72198b7a50fc329a65f2938f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build.gradle",
+      "bytes": 167,
+      "sha256": "5dad2d59c54beb7d7801e06e1c795456d1bea58c0ccbeddfce159cd8f58c2fa8"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/build.gradle",
+      "bytes": 286,
+      "sha256": "6f6c1b5c0bc2f1d5609811e2e2cc5256132fac78850f187a4cf225dbd2528e16"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Assembly.java",
+      "bytes": 8782,
+      "sha256": "15ba9564fee5f2e3ac4b858e52193fcd8cfa4cf5db0692f736fabfe27c22892a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyCodec.java",
+      "bytes": 5386,
+      "sha256": "6bc61451054c14a2ccdeeec25e27d9535beecad6dabb91473e1a174af82a9872"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyContent.java",
+      "bytes": 4413,
+      "sha256": "173caad98b38078f43d075ced06e169c8dbea6c6be56ece643b183dccc944902"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyDrawing.java",
+      "bytes": 14207,
+      "sha256": "b30b779ca6606ce6d5fc372534d682112f2307e5e21eb155121d74d8d8105d82"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyExporter.java",
+      "bytes": 9344,
+      "sha256": "7eeb519852cecc10b46c2663d0d93294e3ddf8f223096ffb5662d1bcd5987a17"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyOverride.java",
+      "bytes": 718,
+      "sha256": "b338367eef79f83196f67d5caf5843cec9909773a60f55f70106fe9e8b04e679"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AssemblyVariant.java",
+      "bytes": 715,
+      "sha256": "f3042729b8a388e353fd08d389a3c08a9dc32bc46231f0885b19f75099d7c66f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/AutoRouter.java",
+      "bytes": 25405,
+      "sha256": "976f6a8335e1b9543a2570cfd4938393ca5b5a4c5507f304e549dd04236fac1d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BoardCutout.java",
+      "bytes": 504,
+      "sha256": "31523da2ebfa361971bb31d5656827805dad8c1d7d253d340655eed734c41aa9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BoardGeometry.java",
+      "bytes": 15995,
+      "sha256": "c9c64b9f3dc3c23f77c898b488a2622f62e56e2ef2c923ef85a7264d31f2c618"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusBinding.java",
+      "bytes": 1010,
+      "sha256": "0c2bd7481ab3e3f4f6919091416c6e2a2d651bd3f6220be62b72511ee04e8351"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusCodec.java",
+      "bytes": 5731,
+      "sha256": "e48017bafafa051d6193f29de138e1a73eed82ddc61a2af00bd352dc7a891601"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusContent.java",
+      "bytes": 4494,
+      "sha256": "0fa1553e24ae0c38641a59ff83fea2e5cb9207fb20e8b2050e1d16fe61806b74"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusMember.java",
+      "bytes": 503,
+      "sha256": "4da8772a1c52586e2928fc81689ab1b2f2dca6a661c119a6d3af4acaaf1cd0f5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusTap.java",
+      "bytes": 564,
+      "sha256": "58824d8d925a81b6aabd7a1968588b4a9e2634ec25b7b6bef916d611bd18080c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/BusTopology.java",
+      "bytes": 12539,
+      "sha256": "5903f6ff78928c7a3756280e48ac6ee17d3968290618e8863ad2e1f70ce60bff"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CircuitSimulator.java",
+      "bytes": 17760,
+      "sha256": "b9c1e9582a76076d6947e211a312fd2887d6497ffc5b956317e80efd06737e6e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Component.java",
+      "bytes": 1089,
+      "sha256": "6368ea92d69a1ba6a37e7480d812bc09bf3df38f61b03c3f9a15f8ccc10da4bc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Connection.java",
+      "bytes": 286,
+      "sha256": "9ae797f91469b2660c871bca6e0a1954dda418eb01f0bb3fe3820a2ccf9c3163"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Connectivity.java",
+      "bytes": 31751,
+      "sha256": "e4f12f8b34c8ed2d9cb0b3931333d28bea6b03d48ac668dcd1ec8049429d3d24"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CopperEditProof.java",
+      "bytes": 1648,
+      "sha256": "8f197d4a184fc3e74bc00ed4c65619227c98af6186b3ebeb216a4718f73a7e0a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CopperEditResult.java",
+      "bytes": 3676,
+      "sha256": "7efead98606942764d7700eb138f77bc3c663d8a15a44c7d22d2a4bae6b01091"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CopperGeometry.java",
+      "bytes": 3813,
+      "sha256": "58afdd346ef15568c8fbeb694a0e0547b0353e2a2a07967aa50df041c2a9830e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CopperLayer.java",
+      "bytes": 416,
+      "sha256": "d1027084762bdb2cfc72177dcb144979f8f29e2d5aa69b73399fba1f0dca7eb1"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CoupledRoute.java",
+      "bytes": 800,
+      "sha256": "4c6be37bc5464f89bd5a25faa79b6ee786ea3ce11dfb102f68ef2376d26fae1a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/CoupledRouter.java",
+      "bytes": 10439,
+      "sha256": "dff016032771628c877f7197b9ce2c4f6d0c2f1d3954118d62c34625716bc230"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/DielectricLayer.java",
+      "bytes": 647,
+      "sha256": "b42e3b316ac0dbb10823ce258a08a4b297121bb521b6602a7674d42caf7ea093"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/DifferentialPair.java",
+      "bytes": 1002,
+      "sha256": "653dcf5bb71ab485259b0b16f1854480c462283d5bc6dcffa01c3d506cffcca9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/EditorSession.java",
+      "bytes": 4058,
+      "sha256": "92b4f676f0a1036f56ff65724a8a0ba974f4a09e95c8836f576dc94cd0458815"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/FabricationText.java",
+      "bytes": 1454,
+      "sha256": "5b4e05cf748e36697f7b070bf77d59365d7a4db2aeebeb35bebae1313ca4924d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Geometry.java",
+      "bytes": 3563,
+      "sha256": "0b4d714427ac891225490ede757adaaf180ccbe8c7b028d4307eecc607e7a518"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/HierarchicalPort.java",
+      "bytes": 887,
+      "sha256": "3062060dcd19fdaf5ded31c54de9f099dba14185d2a92baa9d3772ea953ed5a4"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Hole.java",
+      "bytes": 323,
+      "sha256": "2a054f7983d340aeac988002b504a70615dc3c1735a97107564c494f35bc827b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Ids.java",
+      "bytes": 211,
+      "sha256": "82ccd21e4d7cd8b3dc54673f98c78ea05e7be1ffdc98402e163351e0688ce6ea"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/InteractiveRouter.java",
+      "bytes": 39959,
+      "sha256": "eee799685eff709d912e334521ae0f610afb43cd6f6c5953ec95137a551139a9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Issue.java",
+      "bytes": 695,
+      "sha256": "272a9c8ab323cc817396174c391e8db06f92a0c483596eea4b2f333f81e7ec60"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Json.java",
+      "bytes": 5711,
+      "sha256": "c07b82757be9f468c561187dd8764337ce2ec13d2cb5cade8c63e22f1c963697"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Junction.java",
+      "bytes": 392,
+      "sha256": "d0a9642f619496ec706e55114fc988d4eca834cb6423c68764bfa0b4a12f87a9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadAssemblyNative.java",
+      "bytes": 12414,
+      "sha256": "31683e0a68ebc94df565e5927a9c22bcb98f2228c9824c58c0845232e5a364d6"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadBoardDocuments.java",
+      "bytes": 14611,
+      "sha256": "7e21a2492205549ce42b72da7b6aec69f12848e61e88c3e8e432099a7cea43be"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadBusProjection.java",
+      "bytes": 14644,
+      "sha256": "b8a12f1b554b1d492dae7943f2075c9f44536aba66bd06e5849afc5de57a9e77"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadExporter.java",
+      "bytes": 25232,
+      "sha256": "fc6964b41f9ec783a8e734f21e41b2d76b55938e94f7c8f8c18f9d95d2fc282f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadImporter.java",
+      "bytes": 47999,
+      "sha256": "7f99cd2f0ee18a888d1c078bc502d3a8d909c19065a52e9f16be6c1aee73dac2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadPairs.java",
+      "bytes": 17173,
+      "sha256": "fe98831f3539165f473e9d96216711978f9649191592bf40fafa75934c0879a3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadProjectDocuments.java",
+      "bytes": 7005,
+      "sha256": "9624b05476d8895f9bbdd7ed9c9771b07f2cdc8de3e458d7e5aad0a8bdef20d1"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/KiCadSchematicDocuments.java",
+      "bytes": 22616,
+      "sha256": "ef9bd8d79e9327a53979a1d222a480643472764448d58f0a97e6897f72454581"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Label.java",
+      "bytes": 359,
+      "sha256": "f482d5202a419b0f3ba2f84e52adb1edc7a8df13a68916468d6584ece3a9ab68"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/LayerStack.java",
+      "bytes": 2356,
+      "sha256": "4eb1e472381eac7539cef009b066333e0c4b1f2e94446aa1171a3ee32036e6ad"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Layers.java",
+      "bytes": 4918,
+      "sha256": "dc5686f7495bc8200fc7ac804cf74b77385185e478d494c7991ec758e96d0021"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/LengthTuner.java",
+      "bytes": 12144,
+      "sha256": "b09903cd8873c0cedb69e79aa208acffe67bd6e9c4beba6c99dc0e2382457889"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/LengthTuningRequest.java",
+      "bytes": 1060,
+      "sha256": "38e970a99a67dec05e0f7fdb891f2ec27b03d31eab51163385de1c9b9d347c8e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Library.java",
+      "bytes": 8229,
+      "sha256": "217a6e6981d51b92dbf96ed950494669af7afed564e29d2788ec0831b8ece94b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ManufacturingExporter.java",
+      "bytes": 35508,
+      "sha256": "5f22e92f2e41bed1ab9b86fc5ea40df094e22859d717e09d7a521d17b7b5c9ca"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/NetClass.java",
+      "bytes": 421,
+      "sha256": "ec7739ec3674403f7b3f0a73bea0c09e5c334b928b26158f5d9fdeb7eee4d351"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/NetPort.java",
+      "bytes": 625,
+      "sha256": "35a7173a4bead59563ae4ea663a7da8cdeb1a79eb307042dab52ccf1d0a3dab8"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/NetRules.java",
+      "bytes": 5998,
+      "sha256": "e386d5edd79d9758fc0466a2c2c565f61486f084dd2bd3aee06a1711515e7a66"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Pad.java",
+      "bytes": 461,
+      "sha256": "d23660f986df18ed05599a69b5aadc378b0b27bd044b174bcbd8012a8a7c5cc5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairAnalysis.java",
+      "bytes": 6286,
+      "sha256": "d45adecc2a5e0232bdc57df3fcaea576d953f437ec66eafb534240a8890f17e6"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairCodec.java",
+      "bytes": 6168,
+      "sha256": "a076e56855be4a687ab8ad150eaea3d2c288da06abc8593e7b53ea15119c51cb"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairContent.java",
+      "bytes": 3712,
+      "sha256": "9aa77036d0410a342c7527ca4934bf5c5d6b88e8ade00302560f9ae81c92ce3a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairGeometry.java",
+      "bytes": 5904,
+      "sha256": "c38828a4738e03520a44b058f1f7e1ecce92556f563be3f5c60d2ddb1577705b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairRoutingRequest.java",
+      "bytes": 2326,
+      "sha256": "2d3ac17bec997e209383705a70dfe37bc3d3a0a5756f9747135ad091cae41b6f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PairRules.java",
+      "bytes": 7337,
+      "sha256": "c8ad627c1241ed7857413d90275ef036d3466736c41d2026757bad8773e5a2f4"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Part.java",
+      "bytes": 976,
+      "sha256": "fa29a19597669216e3c9fc0aee97d5518ead426596c4ce1cd2ef7881697de7f6"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PartCodec.java",
+      "bytes": 2910,
+      "sha256": "1c2c0214ffcfc61550251f317f900809d4294d6a622f3e6db2e0b30e896cc790"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/PartValidator.java",
+      "bytes": 4532,
+      "sha256": "382f0f7693294522bc25c9c83c4a50d9fadcee01ac9abbd0f114d68f4c44dbde"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Pin.java",
+      "bytes": 336,
+      "sha256": "2d5722d5444c9aea72cf55756ae4727a9482d4e8eb037bd338c6af27742cadf9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Point.java",
+      "bytes": 504,
+      "sha256": "3bebfd7a5f39906b11a7bc284e91c4eb46bd8148fd29a53e64eef0a5cfff090f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Project.java",
+      "bytes": 7592,
+      "sha256": "e8dae7cb2be0465f6db28a6786db32b025889963711ab77eed56b36e9b80bd36"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ProjectCodec.java",
+      "bytes": 17180,
+      "sha256": "b296994e99cb057428c95190c658983d2272550d88666066832439622b171ddc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ProjectContent.java",
+      "bytes": 23181,
+      "sha256": "443f83c4c2f5048d550e236d1fff0aaf1ba5f8f95002da43574d0ae12792dd32"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ProjectValidator.java",
+      "bytes": 6140,
+      "sha256": "5c0c28cad92a5a76fab3745f73f211778143ff45499c9829d4a73dd2437bc83f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/RoutingGuard.java",
+      "bytes": 31640,
+      "sha256": "befcb28f65b229d8e6123899956ecb2c44314703fd06e734726403ac48c33a5e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/RoutingRequest.java",
+      "bytes": 2061,
+      "sha256": "cbd6beca8f28ab78f5dcc09e592405bc815962fce1212a8d5c9ad656fc706c13"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/RoutingResult.java",
+      "bytes": 2577,
+      "sha256": "16ee997967dc179f5e4625abaff06b98230399a744039c78c5e3924d7de63c08"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Rules.java",
+      "bytes": 338,
+      "sha256": "c1c8635b3d90fb30cea2d0be1ad6cef30b85b58978392a051a95cf47ff6a5c0c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/RulesChecker.java",
+      "bytes": 37426,
+      "sha256": "7dd6ce2ef923968ce2c3caa4a1ceee8b67382a451df79fa986e15a41593f433c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SExpression.java",
+      "bytes": 5773,
+      "sha256": "0568f3e9cda11d49a53d69f3dee710c416fce32a8876c9fb9f801ed32d346c5b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SchematicBus.java",
+      "bytes": 636,
+      "sha256": "ea97034fd64f61b9479ab2916b424663e2b3a264104379b3cdccf848ed9629d3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SchematicMoves.java",
+      "bytes": 13382,
+      "sha256": "901d1fffaf060ebbdf3c4d8501dc4e6a8ab4eb3363794318ce3a645c96f651aa"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SchematicSheet.java",
+      "bytes": 372,
+      "sha256": "05d11b5608fbc4d1bc6f906112018af2e84fe68c788747eef31069ebcd164440"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SchematicTopology.java",
+      "bytes": 16283,
+      "sha256": "456d450cd8246bce93a171b8b06886c8ac20cbc23bdadc26ec2664717d7d7167"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SimulationConfig.java",
+      "bytes": 259,
+      "sha256": "0929865359fa6b00c1dafdc5b45f588661321d1e0cde443eabe658f61691a1cf"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/SimulationResult.java",
+      "bytes": 607,
+      "sha256": "4ffa01ff43efb6b6531e5c992512b7014cd892b41b1269949aac5d7451d07ad2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/StrokeFont.java",
+      "bytes": 8240,
+      "sha256": "e91cd32e6e8dd6c21c5775aa1748a5345b92fc2e62376d548da0eea90e9c4ac6"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/TextArchive.java",
+      "bytes": 9311,
+      "sha256": "c76eb0871ebf15c8e1c20830e8a1811cc740433c547f2447194550cf382430d2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Track.java",
+      "bytes": 427,
+      "sha256": "449cd4a7cd0a19cb194e02fef81598d09a0ecbcf0e4945301508590097c9b1c6"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/TrackLengths.java",
+      "bytes": 14371,
+      "sha256": "acc4a7dc8ddbfad181f581094881776ae1256edc7036ea4f3e9a77c0e28cbbee"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Via.java",
+      "bytes": 305,
+      "sha256": "899cde3c83e586031f5b168109224108f4c4732bd214382934916ca3c3c556cd"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Wire.java",
+      "bytes": 649,
+      "sha256": "d08bbde745f1e9cbdb7cbc1d7db6c144a6c1d87b9cd902cad5d45258da90404d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/Zone.java",
+      "bytes": 1990,
+      "sha256": "1996ea2765eeb961ed6a4781b8d8f57ff9364269fbebfcfc6d9316f83f946fca"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ZoneFiller.java",
+      "bytes": 38777,
+      "sha256": "7680ad36c2556c5ad53137e9b78461b825cacc4dde30b5d660ca963e7f1186a8"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/core/src/main/java/com/ccs/pcbcreator/core/ZoneGeometry.java",
+      "bytes": 2091,
+      "sha256": "449ad2c5fac343a716cc51dcbe15a7ef5709ed5dc860902162d72db9ffd70f6b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/gradle/libs.versions.toml",
+      "bytes": 455,
+      "sha256": "f3b97c6bf348dfe6a7640928c9fe41b47183344c30f3380a976bd871c716b27d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 370,
+      "sha256": "705c9c1ddcbb2195b6daa6efb470230ab5379c995e84c883b2609b5f93577293"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/gradle.properties",
+      "bytes": 1029,
+      "sha256": "42795f0af73d122cd68d7a4920e86a8158eaf53f1f354d4aec3bc246b332c460"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/settings.gradle",
+      "bytes": 550,
+      "sha256": "2f3d72f938a67bd65eff159c1be3bd5f36a9eced216cc6d72fdebb383540ff7d"
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+[
+  {
+    "name": "device-state",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "get-state"
+    ],
+    "startedUtc": "2026-10-13T22:52:25.769272+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:25.808291+00:00"
+  },
+  {
+    "name": "device-sdk",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "getprop",
+      "ro.build.version.sdk"
+    ],
+    "startedUtc": "2026-10-13T22:52:25.810028+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:25.880238+00:00"
+  },
+  {
+    "name": "install-frozen-minified",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "install",
+      "-r",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/PCBCreator-minified-428-qa.apk"
+    ],
+    "startedUtc": "2026-10-13T22:52:25.880558+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:26.980209+00:00"
+  },
+  {
+    "name": "install-frozen-test",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "install",
+      "-r",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/selector-repair2/app-debug-androidTest.apk"
+    ],
+    "startedUtc": "2026-10-13T22:52:26.980822+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.255147+00:00"
+  },
+  {
+    "name": "before-app-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.255504+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.300482+00:00"
+  },
+  {
+    "name": "before-app-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~-IhEWZ99wl1Bd8W6gHpk4A==/com.ccs.pcbcreator-sJh9-P-2AVDTpATlYWsoww==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-app.apk"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.300820+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.320288+00:00"
+  },
+  {
+    "name": "before-test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.321260+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.345771+00:00"
+  },
+  {
+    "name": "before-test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~JkmR6r_rIzfPB24OfBGQdQ==/com.ccs.pcbcreator.test-5P8Q-t7VU_6jIVzvmBrFGQ==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-test.apk"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.346118+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.370712+00:00"
+  },
+  {
+    "name": "clear-owned-device-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-c"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.373043+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.487746+00:00"
+  },
+  {
+    "phase": "saved-seed",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe",
+      "-e",
+      "probe_phase",
+      "saved-seed",
+      "-e",
+      "probe_nonce",
+      "7ff5b9cbf0274a10",
+      "-e",
+      "expected_release_sha256",
+      "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.488140+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:46.713366+00:00",
+    "expectedTermination": true
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:27.489446+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:27.529996+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:28.035246+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:28.083145+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:28.585053+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:28.850560+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:29.363895+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:29.682207+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:30.184981+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:30.248879+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:30.753814+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:30.828579+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:31.330751+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:31.449348+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:31.953614+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:32.257878+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:32.765346+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:33.219789+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:33.721903+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:33.927920+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:34.430343+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:34.521943+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:35.034511+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:35.185050+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:35.687254+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:35.791285+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:36.293532+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:36.360431+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:36.866938+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:37.152889+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:37.655362+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:38.177065+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:38.685195+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:38.950815+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:39.455713+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:39.932117+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:40.437940+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:40.669870+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:41.175345+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:41.227552+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:41.731174+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:42.074271+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:42.576873+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:42.669888+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:43.177512+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:43.364864+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:43.870750+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:43.914786+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:44.418282+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:44.466682+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:44.968629+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:45.022546+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:45.524470+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:45.549559+00:00"
+  },
+  {
+    "name": "saved-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.051763+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:46.090902+00:00"
+  },
+  {
+    "name": "saved-seed-pid-before",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pidof",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.095699+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:46.290659+00:00"
+  },
+  {
+    "name": "saved-seed-capture-before",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/process-death-7ff5b9cbf0274a10",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-evidence"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.291071+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:46.323839+00:00"
+  },
+  {
+    "name": "saved-seed-force-stop",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "force-stop",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.324214+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:46.482479+00:00"
+  },
+  {
+    "name": "saved-seed-pid-after",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pidof",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.482978+00:00",
+    "exitCode": 1,
+    "finishedUtc": "2026-10-13T22:52:46.521254+00:00"
+  },
+  {
+    "name": "saved-verify",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe",
+      "-e",
+      "probe_phase",
+      "saved-verify",
+      "-e",
+      "probe_nonce",
+      "7ff5b9cbf0274a10",
+      "-e",
+      "expected_release_sha256",
+      "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-13T22:52:46.721402+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:53.100208+00:00"
+  },
+  {
+    "name": "saved-verify-capture-after",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/process-death-7ff5b9cbf0274a10",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-evidence"
+    ],
+    "startedUtc": "2026-10-13T22:52:53.101945+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:53.383426+00:00"
+  },
+  {
+    "phase": "export-seed",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe",
+      "-e",
+      "probe_phase",
+      "export-seed",
+      "-e",
+      "probe_nonce",
+      "7ff5b9cbf0274a10",
+      "-e",
+      "expected_release_sha256",
+      "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-13T22:52:53.384180+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:01.643147+00:00",
+    "expectedTermination": true
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:53.386489+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:53.700757+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:54.209781+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:54.270476+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:54.776498+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:54.879628+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:55.385281+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:55.447028+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:55.948713+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:56.399772+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:56.905507+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:56.993120+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:57.494639+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:57.597861+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:58.099583+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:58.385845+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:58.893001+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:59.040430+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:52:59.545730+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:52:59.627772+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:53:00.133966+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:00.289805+00:00"
+  },
+  {
+    "name": "export-seed-ready-log",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-s",
+      "PCBCreatorDeathProbe:I",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-13T22:53:00.795575+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:00.895403+00:00"
+  },
+  {
+    "name": "export-seed-pid-before",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pidof",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:53:00.895872+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:00.930994+00:00"
+  },
+  {
+    "name": "export-seed-capture-before",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/process-death-7ff5b9cbf0274a10",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence"
+    ],
+    "startedUtc": "2026-10-13T22:53:00.931448+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:00.964331+00:00"
+  },
+  {
+    "name": "export-seed-force-stop",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "force-stop",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:53:00.964805+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:01.438511+00:00"
+  },
+  {
+    "name": "export-seed-pid-after",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pidof",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:53:01.445763+00:00",
+    "exitCode": 1,
+    "finishedUtc": "2026-10-13T22:53:01.642529+00:00"
+  },
+  {
+    "name": "export-verify",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe",
+      "-e",
+      "probe_phase",
+      "export-verify",
+      "-e",
+      "probe_nonce",
+      "7ff5b9cbf0274a10",
+      "-e",
+      "expected_release_sha256",
+      "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-13T22:53:01.643335+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:51.556430+00:00"
+  },
+  {
+    "name": "export-verify-capture-after",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/process-death-7ff5b9cbf0274a10",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence"
+    ],
+    "startedUtc": "2026-10-13T22:53:51.559549+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:51.807363+00:00"
+  },
+  {
+    "name": "final-logcat",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-v",
+      "threadtime",
+      "-t",
+      "10000"
+    ],
+    "startedUtc": "2026-10-13T22:53:51.866428+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:51.964225+00:00"
+  },
+  {
+    "name": "after-app-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-13T22:53:51.968628+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:52.020316+00:00"
+  },
+  {
+    "name": "after-app-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~-IhEWZ99wl1Bd8W6gHpk4A==/com.ccs.pcbcreator-sJh9-P-2AVDTpATlYWsoww==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-app.apk"
+    ],
+    "startedUtc": "2026-10-13T22:53:52.357340+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:52.387063+00:00"
+  },
+  {
+    "name": "after-test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-13T22:53:52.388547+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:52.427643+00:00"
+  },
+  {
+    "name": "after-test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~JkmR6r_rIzfPB24OfBGQdQ==/com.ccs.pcbcreator.test-5P8Q-t7VU_6jIVzvmBrFGQ==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-test.apk"
+    ],
+    "startedUtc": "2026-10-13T22:53:52.428383+00:00",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-13T22:53:52.467676+00:00"
+  }
+]

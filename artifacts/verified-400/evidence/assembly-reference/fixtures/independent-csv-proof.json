@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "independentParser": "Python stdlib csv/json; no application parser",
+  "references": 7,
+  "groups": 2,
+  "readableDisplayAmbiguityDemonstrated": true,
+  "sha256": {
+    "source.pcbcreator": "b3bd2b1767452988b36a792ce49bfc3234d4d8e289d5e0f647c4ce88220fbd35",
+    "BOM.csv": "17b8a1f15779b5f52ddd7313430608511ac1baf5756386e8706c65c396d238e0"
+  },
+  "validatorSha256": "ef7303b995f826f7f814ae350f3e067ff0d521bc94f6ad8dfcc6a612401b6c30"
+}

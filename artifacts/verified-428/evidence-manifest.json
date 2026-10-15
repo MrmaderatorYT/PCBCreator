@@ -1,0 +1,1027 @@
+[
+  {
+    "path": "evidence/PCBCreator-minified-428-qa.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/PCBCreator-unsigned-release.aab",
+    "bytes": 966130,
+    "sha256": "639aa5c65a6e1eae6c30097e196ccc6b304a7b2676996d47284780320ea87e18"
+  },
+  {
+    "path": "evidence/app-debug-androidTest.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/app-debug.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/bundletool-command.json",
+    "bytes": 539,
+    "sha256": "b4d67ff38c99692cb294ddb8c062fa8deb23b87a83cec5cc4dfac1ded9217e41"
+  },
+  {
+    "path": "evidence/bundletool.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence/core-428.log",
+    "bytes": 790,
+    "sha256": "dde9b6c9317655c32a2711f15b854fa953060db4fd9958c63d706012ee1ea8e4"
+  },
+  {
+    "path": "evidence/debug-build-lint.log",
+    "bytes": 5778,
+    "sha256": "f6d5a2b2c223cf0110dd658c7c54d9290acd8aca5f5921b3496497edbe113d4f"
+  },
+  {
+    "path": "evidence/fixture-repair1/app-debug-androidTest.apk",
+    "bytes": 1833985,
+    "sha256": "7a5ceb5b2a8e295621b2fc3d91a51006b346255c6342451e53b0ce7730b28032"
+  },
+  {
+    "path": "evidence/fixture-repair1/fixture-build.log",
+    "bytes": 3486,
+    "sha256": "1c54c47dd0a05e8298b614943763f12e877274dabdeccec2af3666bd790e921e"
+  },
+  {
+    "path": "evidence/fixture-repair1/installed-debug-after.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/fixture-repair1/installed-debug-before.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/fixture-repair1/installed-test-after.apk",
+    "bytes": 1833985,
+    "sha256": "7a5ceb5b2a8e295621b2fc3d91a51006b346255c6342451e53b0ce7730b28032"
+  },
+  {
+    "path": "evidence/fixture-repair1/installed-test-before.apk",
+    "bytes": 1833985,
+    "sha256": "7a5ceb5b2a8e295621b2fc3d91a51006b346255c6342451e53b0ce7730b28032"
+  },
+  {
+    "path": "evidence/fixture-repair1/native-debug-proof.json",
+    "bytes": 2570,
+    "sha256": "7165ac6867f5f3214f5c81e02086c9d0f5cd977b836e0b9534a8321dc345f7a0"
+  },
+  {
+    "path": "evidence/fixture-repair1/native-full-debug-logcat.txt",
+    "bytes": 2557802,
+    "sha256": "1aece380fe2bd7f8045da792f72de8221c9a9c7e1c7ac79a9d0b92ebaee0e179"
+  },
+  {
+    "path": "evidence/fixture-repair1/native-full-debug.log",
+    "bytes": 1225,
+    "sha256": "e0e0ea0a0730d6e6a1f6679275aef5907309981f47919fb04783c0d148e3ea27"
+  },
+  {
+    "path": "evidence/fixture-repair1/source-artifact-manifest.json",
+    "bytes": 46651,
+    "sha256": "2f82376f33e598c959d162110fc2892f7170b3486c3222a7cccbb3f49caa426c"
+  },
+  {
+    "path": "evidence/fixture-repair1/source-snapshot.zip",
+    "bytes": 590991,
+    "sha256": "578b127c308b7374d5296bc9982bc2d47a6e3e4f699571ded4cf2c49a68dd83d"
+  },
+  {
+    "path": "evidence/installed-debug-after.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/installed-debug-before.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/installed-test-after.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/installed-test-before.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/DebugReleaseFixtureSeed.java",
+    "bytes": 3360,
+    "sha256": "15b8332766de11765457b9aba42b56cb21effa4cc348a6600bdbc9c75c7da71f"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/MinifiedAdvancedWorkflowTest.java",
+    "bytes": 44126,
+    "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/MinifiedReleaseWorkflowTest.java",
+    "bytes": 33778,
+    "sha256": "54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/SavedKiCadZipEvidence.java",
+    "bytes": 11936,
+    "sha256": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7628,
+    "sha256": "c5679f440ac3b8527a0e922fa3ae16ba67ef8aff585f3f8a04427f91cb1d2a54"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-after.zip.log",
+    "bytes": 115,
+    "sha256": "e2d2ef5d2691ba19187f0f42d4a844f65976ce45930a16100fb7a680819c6168"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7625,
+    "sha256": "16c6a64b752e0ac1f97f7533dffcc006409213e28fa0b6c78c58e0e3ac63ea70"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-before.zip.log",
+    "bytes": 116,
+    "sha256": "8059a52ed8f04667e14bdb91b67432a33135e4e9efe8c53c030860a61ea7deec"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-logcat.log",
+    "bytes": 61625,
+    "sha256": "c801432fa76dd8fc430d75fa050a13193d16b5809a27057873da60dda1c8aede"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961255298-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961318451-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961382105-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7621,
+    "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961399595-window-picker-control-not-clickable.txt",
+    "bytes": 16638,
+    "sha256": "e299d5a29abb0e0c5ab9556cf4b14bfa496f4294f26a1908ad2e8a2526152c77"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961399605-window-test-final-window.txt",
+    "bytes": 16627,
+    "sha256": "17f7c5ddeae7dea32d0c308b29abb876b0fa58d33fe31d22496eb087b078adcc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961488049-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961569624-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790961992577-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962115225-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962207332-PCBCreator-minified-advanced-before.zip.previous-1790962207328",
+    "bytes": 7621,
+    "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962215723-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7616,
+    "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962246102-window-timeout-Verified-bundle-review-before-opening.txt",
+    "bytes": 3168,
+    "sha256": "d2c116f289afb918ff9bf7b0ad97694f2c6b9ebe9a1b5d24ab96c77dc96f9f81"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962246114-window-test-final-window.txt",
+    "bytes": 3140,
+    "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962321370-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962402116-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962862725-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962890103-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962952233-PCBCreator-minified-advanced-before.zip.previous-1790962952233",
+    "bytes": 7616,
+    "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962957135-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7618,
+    "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962977696-window-test-final-window.txt",
+    "bytes": 3140,
+    "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790962998406-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963027417-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963334995-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963358966-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963382445-PCBCreator-minified-advanced-before.zip.previous-1790963382445",
+    "bytes": 7618,
+    "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963385818-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7623,
+    "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963412548-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7626,
+    "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963412558-window-test-final-window.txt",
+    "bytes": 8742,
+    "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963431940-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790963463582-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965821297-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965844528-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965868509-PCBCreator-minified-advanced-before.zip.previous-1790965868508",
+    "bytes": 7623,
+    "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965872222-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7625,
+    "sha256": "16c6a64b752e0ac1f97f7533dffcc006409213e28fa0b6c78c58e0e3ac63ea70"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965895827-PCBCreator-minified-advanced-after.zip.previous-1790965895827",
+    "bytes": 7626,
+    "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965901466-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7628,
+    "sha256": "c5679f440ac3b8527a0e922fa3ae16ba67ef8aff585f3f8a04427f91cb1d2a54"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965901494-window-test-final-window.txt",
+    "bytes": 8742,
+    "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965924616-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory/1790965954542-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-advanced-provider-proof-directory.log",
+    "bytes": 134,
+    "sha256": "adc0aaf1879380563e336831bf49b520631623ca55d91afb330434ee41593a54"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7628,
+    "sha256": "c5679f440ac3b8527a0e922fa3ae16ba67ef8aff585f3f8a04427f91cb1d2a54"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-after.zip.log",
+    "bytes": 115,
+    "sha256": "f5b7f0e8a809b9be7e95fba9a0f02877546b70afe0520ad4978f34d9ccd88527"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7625,
+    "sha256": "16c6a64b752e0ac1f97f7533dffcc006409213e28fa0b6c78c58e0e3ac63ea70"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-before.zip.log",
+    "bytes": 116,
+    "sha256": "284046e0a60efd32aa488e44a0f8fec529f3734fbec2e15ce6a62b93043100c5"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-logcat.log",
+    "bytes": 38347,
+    "sha256": "201542471f1f5bd1e3c9bc4f7418a40c42ad27849e2b840c8aae5a275f9bd8fe"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961255298-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961318451-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961382105-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7621,
+    "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961399595-window-picker-control-not-clickable.txt",
+    "bytes": 16638,
+    "sha256": "e299d5a29abb0e0c5ab9556cf4b14bfa496f4294f26a1908ad2e8a2526152c77"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961399605-window-test-final-window.txt",
+    "bytes": 16627,
+    "sha256": "17f7c5ddeae7dea32d0c308b29abb876b0fa58d33fe31d22496eb087b078adcc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961488049-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961569624-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790961992577-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962115225-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962207332-PCBCreator-minified-advanced-before.zip.previous-1790962207328",
+    "bytes": 7621,
+    "sha256": "17f51b0f876ecb7217feb1c1751e42c0fa9f6b3c5099601e2e01195004aae099"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962215723-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7616,
+    "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962246102-window-timeout-Verified-bundle-review-before-opening.txt",
+    "bytes": 3168,
+    "sha256": "d2c116f289afb918ff9bf7b0ad97694f2c6b9ebe9a1b5d24ab96c77dc96f9f81"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962246114-window-test-final-window.txt",
+    "bytes": 3140,
+    "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962321370-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962402116-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962862725-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962890103-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962952233-PCBCreator-minified-advanced-before.zip.previous-1790962952233",
+    "bytes": 7616,
+    "sha256": "39885327e2f19edacf63cd6b0723ed7149f8b587e202ce5dd7027d8a27eb81aa"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962957135-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7618,
+    "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962977696-window-test-final-window.txt",
+    "bytes": 3140,
+    "sha256": "274f5657166e75b849cd5afa407ad58e69f87f8a45fd3897275b1a359b6d9ced"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790962998406-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963027417-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963334995-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963358966-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963382445-PCBCreator-minified-advanced-before.zip.previous-1790963382445",
+    "bytes": 7618,
+    "sha256": "d164ef069768c7569652b82ef3ad4772c0055e8695aaf72d7c25dc473af2ad44"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963385818-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7623,
+    "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963412548-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7626,
+    "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963412558-window-test-final-window.txt",
+    "bytes": 8742,
+    "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963431940-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790963463582-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965821297-window-test-final-window.txt",
+    "bytes": 8749,
+    "sha256": "fb0ca17fd48713a1ad23cb56e95389c773bb1b2b98e7a9fa04245a6a00a85a8a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965844528-window-test-final-window.txt",
+    "bytes": 8748,
+    "sha256": "4fffd98995b9e299891dfe774a93735e44fe836c12cd37ae21f52ffbde527fad"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965868509-PCBCreator-minified-advanced-before.zip.previous-1790965868508",
+    "bytes": 7623,
+    "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965872222-PCBCreator-minified-advanced-before.zip",
+    "bytes": 7625,
+    "sha256": "16c6a64b752e0ac1f97f7533dffcc006409213e28fa0b6c78c58e0e3ac63ea70"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965895827-PCBCreator-minified-advanced-after.zip.previous-1790965895827",
+    "bytes": 7626,
+    "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965901466-PCBCreator-minified-advanced-after.zip",
+    "bytes": 7628,
+    "sha256": "c5679f440ac3b8527a0e922fa3ae16ba67ef8aff585f3f8a04427f91cb1d2a54"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965901494-window-test-final-window.txt",
+    "bytes": 8742,
+    "sha256": "f49250467e42e86e32f4c6bbb1e61a5b346ec096889e3e10fe2af2de72b18812"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965924616-window-test-final-window.txt",
+    "bytes": 8743,
+    "sha256": "1cdfc4f9e42479132ff4852dd4c5b2133198aa9675f9773fc59402e64b373b42"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory/1790965954542-window-test-final-window.txt",
+    "bytes": 8741,
+    "sha256": "10e9ce30e642b9f3e5870099365c005e6dbb9f1384e523a7f5686f276e7740e3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/after-final-provider-proof-directory.log",
+    "bytes": 135,
+    "sha256": "b8de8080821b619321757170976d9eda07d2e06277b742fad47c8284d2719aa7"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/commands.json",
+    "bytes": 29282,
+    "sha256": "97761e6241a462a60ffb1fe593496b02c190a55836531b7a8614ffa23b207202"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/device-state.log",
+    "bytes": 7,
+    "sha256": "c98373c1abef78070f6beef6b4ae4fbf3de348dac280195c7f93441920584af9"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/display-density.log",
+    "bytes": 22,
+    "sha256": "c4d910beb2bd2a0e1934a659e6f50c1ce400c0186723be9ba5dacf57bc99b11e"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/display-size.log",
+    "bytes": 25,
+    "sha256": "09316edccec0e09c18183dcb13fab7e0b687bf1ca9a454b5f2ed994ac88f29b4"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/font-scale.log",
+    "bytes": 4,
+    "sha256": "5717e7c840171019a4eeab5b79a7f894a4986eaff93d04ec5b12c9a189f594bf"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator-path.log",
+    "bytes": 98,
+    "sha256": "efa8ae9b799cb9abe83803423ecbeb9c4decc4f31bfe77f0ce4db3f69d31996e"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator-pull.log",
+    "bytes": 153,
+    "sha256": "53aa4f6a70ee4198dbebd5a98299d2578ddf0a0358a4edf4d53a2a55c46746a3"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test-path.log",
+    "bytes": 103,
+    "sha256": "0788a2e27533dfe1455ec65c937ea00be8e39f94ca215d46ae154d71456e2e3c"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test-pull.log",
+    "bytes": 159,
+    "sha256": "5aa1f0ed5535cecb9d099ff89a562e530de9782dc8c7f59b7e6e8d42aba9bf6b"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/install-exact-seed-debug.log",
+    "bytes": 36,
+    "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/install-exact-test.log",
+    "bytes": 36,
+    "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/install-frozen-universal-release.log",
+    "bytes": 36,
+    "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/native-advanced-five.log",
+    "bytes": 96,
+    "sha256": "12d9444be6ca70e8beb602933ba4ca57c3c21676a63ad69b6515956ff61fe90c"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/native-debug-seed.log",
+    "bytes": 83,
+    "sha256": "51c47d456bb14b14cc3b3401335eb10fccb680b49330d3752b724b1f4611aadf"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/native-historical-four.log",
+    "bytes": 93,
+    "sha256": "cb6103c2ab604ae86f79d3956b57a0912bf0466bfe2f7c7c85ded460b020e000"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator-path.log",
+    "bytes": 98,
+    "sha256": "2e545627458b5d014c33cc5844ca669ad5cfa2265b0e49ce39ffd8bf972d9f55"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator-pull.log",
+    "bytes": 154,
+    "sha256": "d379b98c5764383c68b1c4beea9f816d440eee0507ba994a92754058802ed2a2"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator.test-path.log",
+    "bytes": 103,
+    "sha256": "fbe592b2e392f375566307c075cf62d87954df8ee5c15035860ec1c955802123"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator.test-pull.log",
+    "bytes": 159,
+    "sha256": "93796c28ace827c1a1a488fd7a4cee445b3e16a0f78fe652610e5c1c9620762f"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/original-com.ccs.pcbcreator.test.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/platform-properties.log",
+    "bytes": 22819,
+    "sha256": "bc005a10f23daecfd1322fa15c6eb97dabc8e7d24e832cc22cc38d08eb5a9eff"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/production-source-snapshot.zip",
+    "bytes": 363273,
+    "sha256": "2c68a2dc8170ad0828a8b133c8de0d56023b3d0d7de3c771aadd02b0192e7c24"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/qualification-runner-source.py",
+    "bytes": 20975,
+    "sha256": "b15568c7769e52ee9114359e93c3530293af2d0d4591fa29b49bab6147bfcd77"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/qualification.json",
+    "bytes": 59135,
+    "sha256": "9b83714e4ced2befecd4c01a43f38d0fbf02ccf2dc595ffdd4cfcaae7b05b8eb"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator-path.log",
+    "bytes": 98,
+    "sha256": "efa8ae9b799cb9abe83803423ecbeb9c4decc4f31bfe77f0ce4db3f69d31996e"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator-pull.log",
+    "bytes": 152,
+    "sha256": "b08cebd52a9f31b3322494671ce610160d212e3260a1e6ee9eacdf089a5ec95e"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test-path.log",
+    "bytes": 103,
+    "sha256": "0788a2e27533dfe1455ec65c937ea00be8e39f94ca215d46ae154d71456e2e3c"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test-pull.log",
+    "bytes": 159,
+    "sha256": "972387f12c8393d467d20fb5de0c49d6c0222a642732af5a7b9d5d1d905408dc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator-path.log",
+    "bytes": 98,
+    "sha256": "efa8ae9b799cb9abe83803423ecbeb9c4decc4f31bfe77f0ce4db3f69d31996e"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator-pull.log",
+    "bytes": 153,
+    "sha256": "6665ac16c2467039ef60e7cd2015fb1484d3ec2f0b68ac8dfea5f46a9c4aab38"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test-path.log",
+    "bytes": 103,
+    "sha256": "0788a2e27533dfe1455ec65c937ea00be8e39f94ca215d46ae154d71456e2e3c"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test-pull.log",
+    "bytes": 159,
+    "sha256": "54f1fd5e9eb69ca1814e96965fa85af99b96df91235011e56b2a4d98d3da7992"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator-path.log",
+    "bytes": 98,
+    "sha256": "b30dd587d0c0bd0c266878ae2d39de7e3dbc731497b21006b9986f6c15132f39"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator-pull.log",
+    "bytes": 154,
+    "sha256": "56123f08624cac8e4e006fd9af3e98ef81433cb68ed3c4ce4f6f6a615ba6bbf8"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.apk",
+    "bytes": 1286384,
+    "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test-path.log",
+    "bytes": 103,
+    "sha256": "0788a2e27533dfe1455ec65c937ea00be8e39f94ca215d46ae154d71456e2e3c"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test-pull.log",
+    "bytes": 159,
+    "sha256": "96ae154d47d653298058677cc9f9aaadbbff175dc34c531d4eff74709317ed26"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test.apk",
+    "bytes": 1776559,
+    "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/source-before.json",
+    "bytes": 40886,
+    "sha256": "1d3c6a16e8e39101528fcc407bb560a3693de40d5982eacdd04ec2f0fe98be2a"
+  },
+  {
+    "path": "evidence/minified-attempt-original-test/user-rotation.log",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "evidence/minified-command.json",
+    "bytes": 1837,
+    "sha256": "53ac64caf733af2ba278e75accbfdb0e9d97b9f9ee7ecf04ccda19f20c5c9b64"
+  },
+  {
+    "path": "evidence/native-debug-proof.json",
+    "bytes": 2447,
+    "sha256": "fe1b0e5f3446304e0973ffb6df2fbbce3a2419b4c284def36578fcf45a9385cc"
+  },
+  {
+    "path": "evidence/native-full-debug-logcat.txt",
+    "bytes": 2673814,
+    "sha256": "d55e6c7ad4ac55b013d7a9d5b95c23fa6bb497b205b5d1acc4e755c59a16b1e2"
+  },
+  {
+    "path": "evidence/native-full-debug.log",
+    "bytes": 130474,
+    "sha256": "816e53db32188fa61df7a501d5d552478453f891d9e1958f9717433dd0c74110"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/NativeProcessDeathProbe.java",
+    "bytes": 16321,
+    "sha256": "19c239d11579c2f2b15398a682f68b74acffdb462b6ff4b731f63d2839585129"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-app-path.log",
+    "bytes": 98,
+    "sha256": "ee7023d64c4f032bb2194698a464ffca0eef1b3acdd66f2d6fa1b5da57a5f03f"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-app-pull.log",
+    "bytes": 151,
+    "sha256": "02a8ab020df930317febd1d76b0e0df9c2343b3f20d892847945e7cca03364b2"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-app.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-test-path.log",
+    "bytes": 103,
+    "sha256": "82d195f1aed6075c3ec15f93830d142fbc4eeeffa6605ffa6f65ccaed9f2d186"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-test-pull.log",
+    "bytes": 158,
+    "sha256": "105ce7d9389ab5578cb6cb92f773f0756f46031c0f7139f5c85b03c196bfce2c"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/after-test.apk",
+    "bytes": 1833985,
+    "sha256": "7a5ceb5b2a8e295621b2fc3d91a51006b346255c6342451e53b0ce7730b28032"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-app-path.log",
+    "bytes": 98,
+    "sha256": "ee7023d64c4f032bb2194698a464ffca0eef1b3acdd66f2d6fa1b5da57a5f03f"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-app-pull.log",
+    "bytes": 152,
+    "sha256": "f7e7481be176f3303dffce706d6867d215b7bc9dd3fd3800e3f10e39f69858f5"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-app.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-test-path.log",
+    "bytes": 103,
+    "sha256": "82d195f1aed6075c3ec15f93830d142fbc4eeeffa6605ffa6f65ccaed9f2d186"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-test-pull.log",
+    "bytes": 158,
+    "sha256": "391f2809eea13a752baeafdb025b61dfa510d6095a3eb61bbfdcbb911ac4dba5"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/before-test.apk",
+    "bytes": 1833985,
+    "sha256": "7a5ceb5b2a8e295621b2fc3d91a51006b346255c6342451e53b0ce7730b28032"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/clear-owned-device-log.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/commands.json",
+    "bytes": 18802,
+    "sha256": "41b9a661db58a136b8c525829864dbac6c16fa44357d65cf1872754a0014539c"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/device-sdk.log",
+    "bytes": 3,
+    "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/device-state.log",
+    "bytes": 7,
+    "sha256": "c98373c1abef78070f6beef6b4ae4fbf3de348dac280195c7f93441920584af9"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/failure.txt",
+    "bytes": 314,
+    "sha256": "cec0fd8a43f34199d1aea2cb33cd54d981987188d6c0567697a64da725ff28f0"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/final-logcat.log",
+    "bytes": 193862,
+    "sha256": "aa09b5a7bc3d5f55914b1d9c7c8ca1343fe1e6a57e5dd37bff75f3d16c1b1f2f"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/install-frozen-minified.log",
+    "bytes": 36,
+    "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/install-frozen-test.log",
+    "bytes": 36,
+    "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/qualification.json",
+    "bytes": 10836,
+    "sha256": "90e3f9a0a8dffb941b8163010151900d3da8189c7a8e9a2615123785dda0ddc3"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/runner-source.py",
+    "bytes": 10057,
+    "sha256": "9fda7b8763721eb9f4e44d8dba7413082543c0bdbec4097ad235b9953b0a2c62"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/saved-seed-ready-log.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence/process-death-attempt-20261002T190045Z-b30e848d8ab44217/saved-seed.log",
+    "bytes": 48518,
+    "sha256": "702d538e212648cd25a3b46c728295fc3249044afd6a933a2e35654cdfda6d4f"
+  },
+  {
+    "path": "evidence/production-428.apks",
+    "bytes": 444112,
+    "sha256": "ca73a2e99c230f89de26edbd118508ee06e44e399c2ae0781421f8ba76c7df34"
+  },
+  {
+    "path": "evidence/release-artifact-proof.json",
+    "bytes": 7026,
+    "sha256": "415a4a28c6e6f9c6bcb2de389107bc173d70d241861f4fec09fa83640688f5e7"
+  },
+  {
+    "path": "evidence/release-build.log",
+    "bytes": 3504,
+    "sha256": "150935e9cd714abcc4c33a8f9720ccecdc1a45c8056e0861073d7d6d17118d3b"
+  },
+  {
+    "path": "evidence/selector-repair2/app-debug-androidTest.apk",
+    "bytes": 1727770,
+    "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+  },
+  {
+    "path": "evidence/selector-repair2/build.log",
+    "bytes": 4125,
+    "sha256": "ca6d105026b9898e9b3baf8ab80c8a4e26d762609a92428d1556fcee03daaf12"
+  },
+  {
+    "path": "evidence/selector-repair2/source-artifact-manifest.json",
+    "bytes": 46757,
+    "sha256": "82164b6f34c964b3350874c36bb7653f975dbbe69dc465e47d22daa8ddf1e79e"
+  },
+  {
+    "path": "evidence/source-artifact-manifest.json",
+    "bytes": 46020,
+    "sha256": "96135838c65feb8d15c6cbb89364eedcf066981c67b67e04cc712b3ba8298053"
+  },
+  {
+    "path": "evidence/source-snapshot.zip",
+    "bytes": 585730,
+    "sha256": "4799f97d2d76e2207aa284f0bbbd3e17731791377d0d04ebf50f28e6de9dc879"
+  },
+  {
+    "path": "evidence/target-current-pre-sync-check.json",
+    "bytes": 202,
+    "sha256": "dba00ae65a90e8b4a171d75ca7c3cc363790db500855e0eb49821ed7eeb45f92"
+  },
+  {
+    "path": "evidence/combined-428-pair-core.log",
+    "bytes": 790,
+    "sha256": "dde9b6c9317655c32a2711f15b854fa953060db4fd9958c63d706012ee1ea8e4"
+  },
+  {
+    "path": "evidence/combined-428-pair-build.log",
+    "bytes": 5778,
+    "sha256": "f6d5a2b2c223cf0110dd658c7c54d9290acd8aca5f5921b3496497edbe113d4f"
+  },
+  {
+    "path": "evidence/combined-428-release-build.log",
+    "bytes": 3504,
+    "sha256": "150935e9cd714abcc4c33a8f9720ccecdc1a45c8056e0861073d7d6d17118d3b"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "repair": {
+    "source": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion",
+    "status": "ISOLATED_TEST_FIXTURE_REPAIR3_READY_FOR_ROOT_COPY_BUILD; Java11/symbol audit and host ZIP1+8 PASS; no production changes",
+    "failedAttempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T172439Z-4d2ccbb2",
+    "previousSourceSha256": "ebd3657cccbbed678cfc2e995b3f3dd04d66de79e66e30f4f380c01f01972f3c",
+    "changedFiles": [
+      {
+        "file": "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedAdvancedWorkflowTest.java",
+        "sha256": "ec342de187427b18354f9cdb2474471874382e3020c0d71b2442e0664a086ccc"
+      }
+    ],
+    "change": "Readiness accepts exact original Open restored project label or native uppercase transformation observed in retained accessibility tree; actual review/open/restore/re-export assertions unchanged",
+    "requiredRootSynchronization": "Copy only changed class and rebuild separate fixture-repair3 testAPK; production400 unchanged and all failed/source/testAPK checkpoints retained"
+  },
+  "productionUnchanged": true,
+  "productionInputs": 128
+}

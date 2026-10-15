@@ -1,0 +1,324 @@
+{
+  "checkedUtc": "2026-10-02T17:14:40.010091+00:00",
+  "status": "PASS",
+  "serial": "R52N60FM4ZK",
+  "before": {
+    "app": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711",
+    "test": "362d9977c6eb4779c7a427be0d58977786c158a29d8ac651b816918f4c9f9172"
+  },
+  "after": {
+    "app": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711",
+    "test": "362d9977c6eb4779c7a427be0d58977786c158a29d8ac651b816918f4c9f9172"
+  },
+  "sourceSnapshotProofSha256": "28c82f89cb4dda989416bc9a9b6cf15564df88cd9b2473abb5fdbc2121f43b08",
+  "repairManifestSha256": "f58b72b8cb413ba620f593d65da3c3c291507aaa0290851474b0d957fb017615",
+  "rawSha256": "3502e4cbb2f9218603299cbf33cbcd2d5887e9412a5ced1d035f0bbda20a1907",
+  "summary": {
+    "startup": {
+      "frames": 2,
+      "firstDrawFrames": 0,
+      "droppedCallbacks": 0,
+      "unknownDelay": {
+        "medianMs": 145.86729,
+        "p95Ms": 145.86729,
+        "maximumMs": 145.86729
+      },
+      "input": {
+        "medianMs": 0.005052,
+        "p95Ms": 0.005052,
+        "maximumMs": 0.005052
+      },
+      "animation": {
+        "medianMs": 0.002917,
+        "p95Ms": 0.002917,
+        "maximumMs": 0.002917
+      },
+      "layoutMeasure": {
+        "medianMs": 1.746666,
+        "p95Ms": 1.746666,
+        "maximumMs": 1.746666
+      },
+      "draw": {
+        "medianMs": 25.980365,
+        "p95Ms": 25.980365,
+        "maximumMs": 25.980365
+      },
+      "sync": {
+        "medianMs": 0.425729,
+        "p95Ms": 0.425729,
+        "maximumMs": 0.425729
+      },
+      "commandIssue": {
+        "medianMs": 26.392656,
+        "p95Ms": 26.392656,
+        "maximumMs": 26.392656
+      },
+      "swapBuffers": {
+        "medianMs": 41.030989,
+        "p95Ms": 41.030989,
+        "maximumMs": 41.030989
+      },
+      "total": {
+        "medianMs": 240.884946,
+        "p95Ms": 240.884946,
+        "maximumMs": 240.884946
+      }
+    },
+    "warmup": {
+      "frames": 20,
+      "firstDrawFrames": 0,
+      "droppedCallbacks": 0,
+      "unknownDelay": {
+        "medianMs": 1.023927,
+        "p95Ms": 16.246519,
+        "maximumMs": 185.146504
+      },
+      "input": {
+        "medianMs": 0.006771,
+        "p95Ms": 0.011302,
+        "maximumMs": 0.015625
+      },
+      "animation": {
+        "medianMs": 0.006198,
+        "p95Ms": 0.505885,
+        "maximumMs": 0.626302
+      },
+      "layoutMeasure": {
+        "medianMs": 0.292031,
+        "p95Ms": 0.509948,
+        "maximumMs": 1.626875
+      },
+      "draw": {
+        "medianMs": 4.485,
+        "p95Ms": 8.773958,
+        "maximumMs": 8.873698
+      },
+      "sync": {
+        "medianMs": 0.300313,
+        "p95Ms": 0.613907,
+        "maximumMs": 1.151354
+      },
+      "commandIssue": {
+        "medianMs": 18.241302,
+        "p95Ms": 28.252083,
+        "maximumMs": 32.252188
+      },
+      "swapBuffers": {
+        "medianMs": 1.194635,
+        "p95Ms": 2.509636,
+        "maximumMs": 3.450261
+      },
+      "total": {
+        "medianMs": 31.207617,
+        "p95Ms": 45.900143,
+        "maximumMs": 223.067337
+      }
+    },
+    "settled": {
+      "frames": 61,
+      "firstDrawFrames": 0,
+      "droppedCallbacks": 0,
+      "unknownDelay": {
+        "medianMs": 0.596935,
+        "p95Ms": 0.940994,
+        "maximumMs": 1.936534
+      },
+      "input": {
+        "medianMs": 0.007917,
+        "p95Ms": 0.012968,
+        "maximumMs": 0.167135
+      },
+      "animation": {
+        "medianMs": 0.002344,
+        "p95Ms": 0.009011,
+        "maximumMs": 0.060886
+      },
+      "layoutMeasure": {
+        "medianMs": 0.266875,
+        "p95Ms": 0.447344,
+        "maximumMs": 0.83026
+      },
+      "draw": {
+        "medianMs": 3.834948,
+        "p95Ms": 7.994792,
+        "maximumMs": 13.786823
+      },
+      "sync": {
+        "medianMs": 0.32198,
+        "p95Ms": 1.066667,
+        "maximumMs": 2.250261
+      },
+      "commandIssue": {
+        "medianMs": 20.225989,
+        "p95Ms": 32.811615,
+        "maximumMs": 47.834375
+      },
+      "swapBuffers": {
+        "medianMs": 1.125104,
+        "p95Ms": 2.557604,
+        "maximumMs": 3.352813
+      },
+      "total": {
+        "medianMs": 28.028604,
+        "p95Ms": 47.087075,
+        "maximumMs": 57.057349
+      }
+    }
+  },
+  "commands": [
+    {
+      "name": "sdk",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "getprop",
+        "ro.build.version.sdk"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "install-test",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "install",
+        "-r",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug-androidTest-fixture-repair1.apk"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "before-app-path",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "pm",
+        "path",
+        "com.ccs.pcbcreator"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "before-app-pull",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "pull",
+        "/data/app/~~-TG3YxoSPLL9_owJB5AqcQ==/com.ccs.pcbcreator-o19ZI4dG34UzAWCqC9-Y8A==/base.apk",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/physical-frame-profile/before-app.apk"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "before-test-path",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "pm",
+        "path",
+        "com.ccs.pcbcreator.test"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "before-test-pull",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "pull",
+        "/data/app/~~W2IdZ4qtpseVHgSUsCkuZw==/com.ccs.pcbcreator.test-u6tszYvpjCySxutjLvy6Xg==/base.apk",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/physical-frame-profile/before-test.apk"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "native-runner",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "am",
+        "instrument",
+        "-w",
+        "-e",
+        "class",
+        "com.ccs.pcbcreator.NativeFrameProfileTest",
+        "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "capture",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "pull",
+        "/sdcard/Android/data/com.ccs.pcbcreator/files/pcbcreator-frame-profile/native-frame-profile.json",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/physical-frame-profile/native-frame-profile.json"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "after-app-path",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "pm",
+        "path",
+        "com.ccs.pcbcreator"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "after-app-pull",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "pull",
+        "/data/app/~~-TG3YxoSPLL9_owJB5AqcQ==/com.ccs.pcbcreator-o19ZI4dG34UzAWCqC9-Y8A==/base.apk",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/physical-frame-profile/after-app.apk"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "after-test-path",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "shell",
+        "pm",
+        "path",
+        "com.ccs.pcbcreator.test"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "after-test-pull",
+      "argv": [
+        "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+        "-s",
+        "R52N60FM4ZK",
+        "pull",
+        "/data/app/~~W2IdZ4qtpseVHgSUsCkuZw==/com.ccs.pcbcreator.test-u6tszYvpjCySxutjLvy6Xg==/base.apk",
+        "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/physical-frame-profile/after-test.apk"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "scope": "Physical Samsung SM-T720/API30; exact debug400 production, all raw startup/warmup/settled frames retained; no speed threshold asserted"
+}

@@ -1,0 +1,67 @@
+{
+  "sdk": 36,
+  "device": "emu64a",
+  "model": "Android SDK built for arm64",
+  "vm": "Dalvik",
+  "measurementUtcMillis": 1790945629812,
+  "timingThresholdsAsserted": false,
+  "transactions": [
+    {
+      "samples": 30,
+      "medianMs": 3.597125,
+      "p95Ms": 20.16575,
+      "maximumMs": 21.570209,
+      "components": 100,
+      "trackPoints": 0,
+      "noOp": true,
+      "retainedEstimateBytes": 66792,
+      "historyStates": 0
+    },
+    {
+      "samples": 30,
+      "medianMs": 3.056125,
+      "p95Ms": 7.361875,
+      "maximumMs": 9.875625,
+      "components": 100,
+      "trackPoints": 0,
+      "noOp": false,
+      "retainedEstimateBytes": 2325000,
+      "historyStates": 36
+    },
+    {
+      "samples": 30,
+      "medianMs": 22.833584,
+      "p95Ms": 35.188209,
+      "maximumMs": 35.443375,
+      "components": 1000,
+      "trackPoints": 10000,
+      "noOp": true,
+      "retainedEstimateBytes": 1101576,
+      "historyStates": 0
+    },
+    {
+      "samples": 30,
+      "medianMs": 25.145291,
+      "p95Ms": 32.4305,
+      "maximumMs": 36.011083,
+      "components": 1000,
+      "trackPoints": 10000,
+      "noOp": false,
+      "retainedEstimateBytes": 32929456,
+      "historyStates": 29
+    }
+  ],
+  "largeBoardFrameTotal": {
+    "samples": 46,
+    "medianMs": 595.606432,
+    "p95Ms": 2343.372771,
+    "maximumMs": 3633.509673
+  },
+  "largeBoardDraw": {
+    "samples": 46,
+    "medianMs": 8.383625,
+    "p95Ms": 34.849792,
+    "maximumMs": 52.282625
+  },
+  "frameFixtureComponents": 1000
+}

@@ -1,0 +1,13 @@
+# Bounded automatic routing
+
+`AutoRouter.route(project, layer, width, grid)` runs in a background worker and returns a detached `Result` containing `project`, the number of accepted `routed` tracks, the exact number of `remaining` ratsnest connections, and explanatory `notes`. Input and undo history are not mutated; the UI applies the returned snapshot as one editor transaction. Partial success is visible and never called a completed design.
+
+The router uses an eight-neighbor A* grid with straight and 45-degree grid edges. It uses primitive indexed binary-heap arrays with decrease-key and at most one heap entry per cell. Coarse obstacle bins and per-query stamps avoid repeatedly testing the same footprint/segment. Clearance checks use the same exact round-ended track and circle/obround/rotated rectangle geometry as manufacturing DRC.
+
+Different-net tracks on the chosen layer, SMD pads on that side, PTH pads and vias are obstacles. Copper on the same net is passable. Board-edge clearance includes half the proposed track width. Up to 25 nearby grid attachment candidates are checked at each endpoint, and every off-grid attachment is tested as an actual copper segment. Collinear simplification is followed by another exact geometry check. A proposed track is accepted only after full rule checking confirms that it adds no critical issue other than the existing incomplete-routing diagnostics.
+
+The router does not synthesize vias, rip up existing traces, route through unfilled zones or design an inner-layer stackup. Wrong-side SMD endpoints report that a via or the other layer is needed. Fully blocked paths remain as ratsnest connections, with no unsafe straight-line fallback. Existing unrelated design errors remain visible and continue to block fabrication.
+
+The limits are 300,000 grid cells, 2,000,000 routing work/obstacle operations and 1,000 accepted tracks per request. Width must meet the project's minimum-track rule and the grid must be 0.05–10 mm. An overly fine grid rejects the request with a coarser-grid instruction. Thread interruption returns the accepted partial snapshot; the pending interrupt is preserved. Final remaining-net accounting uses the connectivity module's own bounded calculation.
+
+Ten JUnit tests cover an open route with source immutability, an obstacle detour, a board-spanning wall with explicit failure, opposite-layer isolation, exact off-grid endpoints, passable same-net vias, wrong-side SMD endpoints, partial-success counts, width/cell budgets and cancellation. They verify the resulting physical connectivity and critical DRC diagnostics, not just search-path coordinates.

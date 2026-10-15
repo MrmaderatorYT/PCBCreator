@@ -1,0 +1,8 @@
+Checked fixture source: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/layer-stack-expansion/build/layer-stack-validation/checked-q4soqox6/source-manifest.json
+SHA256: d1e7e005ed2fcd9ff2207df9b25d8590f9fdd0c72076580c0af43cfb0c2c620a
+PASS core: 4 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS core: 6 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS core: 8 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS core: 32 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+Checked UTC: 2026-10-02T13:32:19.491562+00:00
+PASS: 78 independent CAM files parsed without syntax warnings

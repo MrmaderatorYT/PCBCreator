@@ -1,0 +1,10 @@
+Independent parser: Gerbonara cad.kicad.pcb.Board and cad.kicad.schematic.Schematic
+Java core source target: Java 11
+Fixtures: tools/KiCadFixtures.java
+Verifier: tools/validate-kicad.py
+
+PASS custom: 1 embedded footprints, 3 exact pads, 1 symbols, 3 exact pins, 2 named terminals, 1 NPTH holes
+PASS demo: 3 embedded footprints, 6 exact pads, 3 symbols, 6 exact pins, 6 named terminals, 0 NPTH holes
+PASS library: 28 embedded footprints, 153 exact pads, 28 symbols, 153 exact pins, 0 named terminals, 0 NPTH holes
+
+Native KiCad CLI unavailable on development host. Native save/reload, electrical netlist extraction and rendering were not claimed by this verification.

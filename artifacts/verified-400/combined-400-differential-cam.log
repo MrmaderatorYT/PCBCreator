@@ -1,0 +1,15 @@
+PASS core pair-class-below-default: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-corner-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-corner-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-fanout: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-inner-through: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-straight-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-straight-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-tuned-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core pair-tuned-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core single-tuned-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core single-tuned-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core through-via-height: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS core through-via-partial-height: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+Checked UTC: 2026-10-02T16:41:55.468832+00:00
+PASS: 123 CAM files parsed without syntax warnings

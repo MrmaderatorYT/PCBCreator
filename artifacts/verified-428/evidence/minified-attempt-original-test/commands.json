@@ -1,0 +1,687 @@
+[
+  {
+    "name": "device-state",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "get-state"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.438109+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/device-state.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.462174+00:00"
+  },
+  {
+    "name": "platform-properties",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "getprop"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.462596+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/platform-properties.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.542674+00:00"
+  },
+  {
+    "name": "display-size",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "wm",
+      "size"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.543077+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/display-size.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.581065+00:00"
+  },
+  {
+    "name": "display-density",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "wm",
+      "density"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.581458+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/display-density.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.621765+00:00"
+  },
+  {
+    "name": "font-scale",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "settings",
+      "get",
+      "system",
+      "font_scale"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.622151+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/font-scale.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.661998+00:00"
+  },
+  {
+    "name": "user-rotation",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "settings",
+      "get",
+      "system",
+      "user_rotation"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.662390+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/user-rotation.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.706128+00:00"
+  },
+  {
+    "name": "original-com.ccs.pcbcreator-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.706585+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.746699+00:00"
+  },
+  {
+    "name": "original-com.ccs.pcbcreator-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~svit0sZSw2jjQuh4CeSFmw==/com.ccs.pcbcreator-qoWPSpDhj4ycsAG0k8hKdA==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.747180+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.789493+00:00"
+  },
+  {
+    "name": "original-com.ccs.pcbcreator.test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.790867+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator.test-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.837011+00:00"
+  },
+  {
+    "name": "original-com.ccs.pcbcreator.test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~26TQTOrQQ2fDl3K0CvqHEg==/com.ccs.pcbcreator.test-wY0s1vZ8s8FWpoGp_GbtSg==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator.test.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.837537+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/original-com.ccs.pcbcreator.test-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:01.883358+00:00"
+  },
+  {
+    "name": "install-exact-seed-debug",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "install",
+      "-r",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/app-debug.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:01.885245+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/install-exact-seed-debug.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.237715+00:00"
+  },
+  {
+    "name": "install-exact-test",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "install",
+      "-r",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/app-debug-androidTest.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.238336+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/install-exact-test.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.436626+00:00"
+  },
+  {
+    "name": "seed-before-com.ccs.pcbcreator-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.437362+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.521412+00:00"
+  },
+  {
+    "name": "seed-before-com.ccs.pcbcreator-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~UCav6Ylc4aeYpBUnC5o5XQ==/com.ccs.pcbcreator-9gJ6bnHdERIlvq0NTm1YYQ==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.521891+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.553236+00:00"
+  },
+  {
+    "name": "seed-before-com.ccs.pcbcreator.test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.554540+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.597329+00:00"
+  },
+  {
+    "name": "seed-before-com.ccs.pcbcreator.test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~GNk-9GFumpLqZ2gJ25fGsA==/com.ccs.pcbcreator.test-lqCNMlo7vjd2iFEdobvs1Q==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.597903+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/seed-before-com.ccs.pcbcreator.test-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:02.637258+00:00"
+  },
+  {
+    "name": "native-debug-seed",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.DebugReleaseFixtureSeed",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-02T18:30:02.639135+00:00",
+    "timeoutSeconds": 900,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/native-debug-seed.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.330178+00:00"
+  },
+  {
+    "name": "install-frozen-universal-release",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "install",
+      "-r",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/PCBCreator-minified-428-qa.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.331263+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/install-frozen-universal-release.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.572005+00:00"
+  },
+  {
+    "name": "release-before-com.ccs.pcbcreator-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.572517+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.617061+00:00"
+  },
+  {
+    "name": "release-before-com.ccs.pcbcreator-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~k0ty1_xVuVelFlAwWg-Q-g==/com.ccs.pcbcreator-F66akycNUIkkRdBS84-4Rg==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.617603+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.640289+00:00"
+  },
+  {
+    "name": "release-before-com.ccs.pcbcreator.test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.645267+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.685600+00:00"
+  },
+  {
+    "name": "release-before-com.ccs.pcbcreator.test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~GNk-9GFumpLqZ2gJ25fGsA==/com.ccs.pcbcreator.test-lqCNMlo7vjd2iFEdobvs1Q==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test.apk"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.686156+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-before-com.ccs.pcbcreator.test-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:30:03.726555+00:00"
+  },
+  {
+    "name": "native-advanced-five",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.MinifiedAdvancedWorkflowTest",
+      "-e",
+      "expected_release_sha256",
+      "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-02T18:30:03.728771+00:00",
+    "timeoutSeconds": 900,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/native-advanced-five.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:35.855949+00:00"
+  },
+  {
+    "name": "after-advanced-logcat",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-v",
+      "threadtime",
+      "-t",
+      "10000",
+      "PCBCreatorReleaseQA:V",
+      "TestRunner:V",
+      "AndroidRuntime:E",
+      "System.err:V",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-02T18:32:35.858256+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-logcat.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.294536+00:00"
+  },
+  {
+    "name": "after-advanced-provider-proof-directory",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/minified-advanced-proof",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-provider-proof-directory"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.295495+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-provider-proof-directory.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.377157+00:00"
+  },
+  {
+    "name": "after-advanced-PCBCreator-minified-advanced-before.zip",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Download/PCBCreator-minified-advanced-before.zip",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-before.zip"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.377667+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-before.zip.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.397810+00:00"
+  },
+  {
+    "name": "after-advanced-PCBCreator-minified-advanced-after.zip",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Download/PCBCreator-minified-advanced-after.zip",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-after.zip"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.398287+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-advanced-PCBCreator-minified-advanced-after.zip.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.419841+00:00"
+  },
+  {
+    "name": "historical-before-com.ccs.pcbcreator-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.426543+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.468817+00:00"
+  },
+  {
+    "name": "historical-before-com.ccs.pcbcreator-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~k0ty1_xVuVelFlAwWg-Q-g==/com.ccs.pcbcreator-F66akycNUIkkRdBS84-4Rg==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.apk"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.470007+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.511477+00:00"
+  },
+  {
+    "name": "historical-before-com.ccs.pcbcreator.test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.512432+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.557324+00:00"
+  },
+  {
+    "name": "historical-before-com.ccs.pcbcreator.test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~GNk-9GFumpLqZ2gJ25fGsA==/com.ccs.pcbcreator.test-lqCNMlo7vjd2iFEdobvs1Q==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test.apk"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.557924+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/historical-before-com.ccs.pcbcreator.test-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:32:36.601362+00:00"
+  },
+  {
+    "name": "native-historical-four",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "am",
+      "instrument",
+      "-w",
+      "-e",
+      "class",
+      "com.ccs.pcbcreator.releaseqa.MinifiedReleaseWorkflowTest",
+      "com.ccs.pcbcreator.test/androidx.test.runner.AndroidJUnitRunner"
+    ],
+    "startedUtc": "2026-10-02T18:32:36.603421+00:00",
+    "timeoutSeconds": 900,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/native-historical-four.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.150627+00:00"
+  },
+  {
+    "name": "after-final-logcat",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "logcat",
+      "-d",
+      "-v",
+      "threadtime",
+      "-t",
+      "10000",
+      "PCBCreatorReleaseQA:V",
+      "TestRunner:V",
+      "AndroidRuntime:E",
+      "System.err:V",
+      "*:S"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.153019+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-logcat.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.234609+00:00"
+  },
+  {
+    "name": "after-final-provider-proof-directory",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Android/data/com.ccs.pcbcreator/files/minified-advanced-proof",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-provider-proof-directory"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.235631+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-provider-proof-directory.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.318719+00:00"
+  },
+  {
+    "name": "after-final-PCBCreator-minified-advanced-before.zip",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Download/PCBCreator-minified-advanced-before.zip",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-before.zip"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.319420+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-before.zip.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.339578+00:00"
+  },
+  {
+    "name": "after-final-PCBCreator-minified-advanced-after.zip",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/sdcard/Download/PCBCreator-minified-advanced-after.zip",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-after.zip"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.340076+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/after-final-PCBCreator-minified-advanced-after.zip.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.361386+00:00"
+  },
+  {
+    "name": "release-after-com.ccs.pcbcreator-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.361900+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.400299+00:00"
+  },
+  {
+    "name": "release-after-com.ccs.pcbcreator-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~k0ty1_xVuVelFlAwWg-Q-g==/com.ccs.pcbcreator-F66akycNUIkkRdBS84-4Rg==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator.apk"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.401010+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.446198+00:00"
+  },
+  {
+    "name": "release-after-com.ccs.pcbcreator.test-path",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "shell",
+      "pm",
+      "path",
+      "com.ccs.pcbcreator.test"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.447361+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test-path.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.470255+00:00"
+  },
+  {
+    "name": "release-after-com.ccs.pcbcreator.test-pull",
+    "argv": [
+      "/Users/dmitroparhomenko/Library/Android/sdk/platform-tools/adb",
+      "-s",
+      "emulator-5560",
+      "pull",
+      "/data/app/~~GNk-9GFumpLqZ2gJ25fGsA==/com.ccs.pcbcreator.test-lqCNMlo7vjd2iFEdobvs1Q==/base.apk",
+      "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test.apk"
+    ],
+    "startedUtc": "2026-10-02T18:33:54.470743+00:00",
+    "timeoutSeconds": 90,
+    "outputFile": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/minified-attempt-original-test/release-after-com.ccs.pcbcreator.test-pull.log",
+    "exitCode": 0,
+    "finishedUtc": "2026-10-02T18:33:54.513674+00:00"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "repair": {
+    "source": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion",
+    "status": "ISOLATED_TEST_FIXTURE_REPAIR4_READY; Java11/audit and ZIP1+8 PASS; no production changes",
+    "failedAttempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174040Z-87070f41",
+    "previousSourceSha256": "ec342de187427b18354f9cdb2474471874382e3020c0d71b2442e0664a086ccc",
+    "changedFiles": [
+      {
+        "file": "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedAdvancedWorkflowTest.java",
+        "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+      }
+    ],
+    "change": "One-line isDialog root scope for all three TextView message reads (BOM/restore review), prevents default root picker selecting unfocused Activity after external DocumentsUI; all complete semantic expectations preserved",
+    "requiredRootSynchronization": "Copy only changed class; build separate fixture-repair4 APK; preserve all previous checkpoints and immutable production400"
+  },
+  "productionUnchanged": true,
+  "productionInputs": 128,
+  "testSourceSha256": {
+    "app/src/androidTest/java/com/ccs/pcbcreator/MainActivityWorkflowTest.java": "a487c97b6d92d04bf6259d99d99e81ca48bd84968a6c72dea0358900a3fc4a38",
+    "app/src/androidTest/java/com/ccs/pcbcreator/InteractiveRoutingWorkflowTest.java": "51efec19d664be8c75d708e948b7ccfcc5cc87877df50e24253bca9af192730f",
+    "app/src/androidTest/java/com/ccs/pcbcreator/NativeFrameProfileTest.java": "ebdd36c74be986d723c181fef33bd968d75483790672fbb754b70396b0076ed4",
+    "app/src/androidTest/java/com/ccs/pcbcreator/BoardContourWorkflowTest.java": "38113320026f4051ce040274f70f0f2e72167c016e738299d170655d410f4e0c",
+    "app/src/androidTest/java/com/ccs/pcbcreator/NativePerformanceTest.java": "7e84120aa365fbce20f53d0cf9e50cd8de3b82241fab45c519f35297ab4f575a",
+    "app/src/androidTest/java/com/ccs/pcbcreator/SchematicWorkflowTest.java": "03fe7631ed702be7c7fc32b565f13e1839a24b11e438e5778519671686a7212f",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardCanvasSheetTest.java": "95ebb0c7bd53d8222f451a01508f21ad6c0c25be86c3fa7ea1acb6c4ca9df396",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardBusStackTest.java": "c3e3df446a2170962cbdf4e6670ab0e5df2f8e4464a1decadc4c595ce98cb73b",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardCanvasThermalTest.java": "d7eeffabd97b765c320e713df6620c9582d5203f40d99130923a6aef6657da27",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardOutlineCanvasTest.java": "ece79d9e5b4207a7760aa1faf1f3df7dc02636cb17dba54eec778c0f038e1fda",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardAssemblyVisualTest.java": "66018c8d7529bbbe02c58402d84f77ad2ea18c1c0befa74cad1b62677fe02dd2",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/LibraryEditorResponsiveTest.java": "3063b122948b60d4d2a52a16d6ebba73783f9add94ce206c43aa26d499a4050c",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/LibraryEditorDialogTest.java": "3d5e04a33abf0473e97c82a3f4ace54e82ca39ccd0b2fa6fe6e098c2de110d06",
+    "app/src/androidTest/java/com/ccs/pcbcreator/ui/BoardCanvasTest.java": "e6a13e4d8884b2db58482df1ba8e01a23a807ff5d8cbeae6d751943a8beb3f33",
+    "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedAdvancedWorkflowTest.java": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718",
+    "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/SavedKiCadZipEvidence.java": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3",
+    "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest.java": "54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177",
+    "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/NativePlatformCompatibilityTest.java": "6f73d56323f07e24561642caabb2f2889b139b415a7ffe9f862038210b5d65e5",
+    "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/DebugReleaseFixtureSeed.java": "15b8332766de11765457b9aba42b56cb21effa4cc348a6600bdbc9c75c7da71f",
+    "app/src/androidTest/java/com/ccs/pcbcreator/workspace/BoardPolicyControllerTest.java": "443f29bfbada89969fbbadb3827719241dc4ac0c07135e338539e9d76ce596de",
+    "app/src/androidTest/java/com/ccs/pcbcreator/workspace/AssemblyControllerTest.java": "eb95af4b2c767b5bc1aad77dde1e6dedaf5f2c10159d01cf39bbcae50c2c3447",
+    "app/src/androidTest/java/com/ccs/pcbcreator/workspace/InteractiveRoutingControllerTest.java": "593ef652b537aa082c67a29a140128ac7ca1b07060593e71da226972ca4047ff",
+    "app/src/androidTest/java/com/ccs/pcbcreator/workspace/SchematicMovesControllerTest.java": "08f20d78a3a8d7ea2fa0ae24e6c4fd63a014ce4af7d755d1be9722c4b6d890b3",
+    "app/src/androidTest/java/com/ccs/pcbcreator/workspace/BusControllerTest.java": "441edfa09c488ad63ac69afee51655ffce1a6d34b96e68622644dc1b3cb92793"
+  }
+}

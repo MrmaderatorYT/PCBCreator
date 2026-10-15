@@ -1,0 +1,39 @@
+# Manufacturing and rules
+
+`RulesChecker.check(Project)` returns immutable `Issue` objects in board millimetres. `ERROR` diagnostics block `ManufacturingExporter.export(Project)`; `WARNING` diagnostics remain visible in `DRC.txt`. Checks and exports work on a detached copy and never alter editor state. Pad diagnostics select the owning component, with the pin identity retained in the message.
+
+## Supported checks
+
+- Two copper layers, layer 0 top and layer 1 bottom. PTH pads and vias are checked on both layers; SMD pads are checked only on their component side.
+- Exact arbitrarily rotated rectangular pads and circular/obround pads. Tracks are round-ended strokes, consistent with plotted copper. An x sweep discards spatially distant pairs before exact segment/polygon distances; distinct object pairs are reported once per layer. Checks have bounded 2,000,000-comparison stages, a 16,000-character engraving budget and a 10,000-diagnostic report cap; exceeded limits produce critical errors instead of certifying an incomplete result. Pending thread interruption cancels the check.
+- Different-net clearance and overlapping copper, board edge clearance, minimum track width/drill, a fixed 0.10 mm minimum annular ring, and drill wall spacing (including holes on the same electrical net).
+- Circular mechanical NPTH holes have no copper or net. Both copper layers must keep the clearance rule from their physical drilled walls; the drilled-wall board-edge margin and spacing to every NPTH/PTH/via are checked. NPTHs require the minimum drill size but no annular ring.
+- Missing net assignments, unknown track/via nets, layer-aware physically disconnected pin groups, explicit net-name conflicts, driven output/power-output conflicts, reserved no-connect pins and unconnected pins.
+- Actual silkscreen stroke bounds against the board; 0.05 mm separation from expanded solder-mask openings is a warning. Text strokes thinner than 0.10 mm are a warning.
+- Copper zones without verified obstacle-aware fill and stackups other than two layers are critical unsupported features. They cannot be silently omitted from fabrication.
+
+The rule set does not model impedance, creepage, high-voltage isolation categories, calibrated thermal/current ratings, fabrication tolerances, curved/plated milling contours, routed drill slots, inner layers, blind/buried vias or calibrated component electrical ratings. The library currently contains 28 nominal footprints; dimensions must be checked against the exact vendor package before ordering.
+
+Thermal source parameters and explicit supported limits are documented in `THERMAL-RELIEF.md`.
+
+## Output conventions
+
+The 16-file package contains top/bottom copper, solder mask and silk, profile, separate PTH/NPTH drill files, BOM, placement, netlist JSON, schematic/PCB SVG, diagnostics and fabrication README.
+
+Gerber uses RS-274X/X2 with metric absolute 4.6 coordinates. `.FileFunction` and `.FilePolarity` identify each layer. Mask files depict openings with negative file polarity and 0.05 mm expansion per edge. Vias are untented. Rectangles use closed Gerber regions; round/obround pads use flashes or round-ended strokes. Every Gerber and drill file uses the same bottom-left origin: `X = editor x`, `Y = boardHeight - editor y`. Bottom files remain in the common top-view coordinate system; callers must not mirror them again. Bottom silk is explicitly mirrored so it reads correctly from the underside.
+
+Excellon uses explicit decimal millimetres, named tool diameters and separate plating files. Component pads and vias are PTH; `Project.holes` contains real circular mechanical NPTHs, with their own diameter and common origin. NPTHs add no copper annuli; top/bottom mask openings expand their physical diameter by 0.05 mm per edge. Empty plating roles produce intentionally empty valid files. `G90` belongs in the header, and `;TYPE=PLATED` / `;TYPE=NON_PLATED` record tool plating. The profile's centrelines define the actual finished exterior and every unplated polygonal milling cutout; its plotting stroke is 0.05 mm. See `BOARD-OUTLINE.md` for exact material geometry, editing, structural limits and independent native KiCad proof.
+
+Placement uses the same origin with top-view counter-clockwise rotation and a side field; assemblers may require a different convention for bottom rotation. BOM groups equal footprint/value pairs. Text fields are CSV-quoted, and initial spreadsheet formula characters receive an apostrophe. The engraving font supports ASCII, Ukrainian/Cyrillic, Ω, µ and degree signs and plots uppercase letterforms. Unsupported characters cause a critical error instead of disappearing.
+
+`ManufacturingExporter.svg` creates standalone, escaped XML; the PCB preview uses the same engraving strokes and bottom mirroring as the actual silk Gerbers. `ManufacturingExporter.spice` emits resistor/capacitor templates with connector annotations and explicit numeric-value validation; unsupported active models are rejected. SPICE templates require external sources and analysis directives before use.
+
+## Validation
+
+Core tests cover actual layer isolation/crossing, vias on both layers, rotated rectangular geometry, clearances/edges, drills/annular rings, ERC conflicts, unrouted nets, verified zone geometry and unsupported stackups, off-board silk and mask overlap, selection identities, determinism, origin/attributes, side-specific SMD regions, Ukrainian text, CSV formula quoting, SVG/XML and explicit SPICE limits. The combined core test result is recorded separately from the independent parser result.
+
+An independent Gerbonara 1.5.0 parser validation freshly rebuilt and checked 81 Gerber/Excellon files on 2026-10-02, from nine fixtures: routed demo, arbitrary-angle bottom SMD with Ukrainian silk, routed via, two real NPTH mounting/locating holes, all 28 rotated nominal footprints, a solid ground pour with obstacle cutouts, two separate top-ground islands with a foreign-net separator and a bottom bridge, thermal spokes around rotated rectangular/circular/obround pads plus a via, and a concave board with rectangular/triangular milling voids, a pour and NPTH. It checks X2 layer roles/polarities, exact profile endpoints, PTH/NPTH plating/coordinates/diameters, NPTH mask and SVG alignment without copper annuli, mirrored pad centres/areas, via alignment, plot-order restoration of foreign copper, clearance samples on both sides of the separator, the NPTH void in an island, each thermal arm/moat sector and nominal spoke width, native cached KiCad thermal samples, SVG/XML, JSON and CSV. Syntax warnings fail validation. Evidence with the actual UTC timestamp, interpreter versions, JTS checksum and a source manifest is in `manufacturing-parser-validation.txt`. Parsing confirms file interpretation and geometry; physical fabrication/assembly has not been performed.
+
+Reproduce in a dedicated Python virtual environment by installing `tools/validation-requirements.txt`, then running `python tools/run-manufacturing-validation.py`. This compiles the Java core and fixture generator from the current source, writes fresh fixtures under `build/manufacturing-validation`, checks source hashes before and after compilation/validation, invokes the independent parser, and records dated evidence. Pass `--java-home <JDK directory>` to select a Java development kit, and `--jts <official JTS 1.20.0 jar>` if it is not already cached by Gradle. Gerbonara and the Python tooling are excluded from Android dependencies.
+
+Primary format reference: [Ucamco Gerber Layer Format Specification 2026.05](https://www.ucamco.com/files/downloads/file_en/554/gerber-layer-format-specification-revision-2026-05_en.pdf). The exporter uses its coordinate, region and file-role/polarity conventions. Independent parser: [Gerbonara documentation](https://gerbolyze.gitlab.io/gerbonara/).

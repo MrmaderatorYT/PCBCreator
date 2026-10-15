@@ -1,0 +1,36 @@
+Checked UTC: 2026-10-02T16:42:28.529581+00:00
+PASS native DRC pair-class-below-default: no physical violations; all terminals connected
+PASS native DRC pair-corner-forty_five: no physical violations; all terminals connected
+PASS native DRC pair-corner-ninety: no physical violations; all terminals connected
+PASS native DRC pair-fanout: no physical violations; all terminals connected
+PASS native DRC pair-inner-through: no physical violations; all terminals connected
+PASS native DRC pair-straight-forty_five: no physical violations; all terminals connected
+PASS native DRC pair-straight-ninety: no physical violations; all terminals connected
+PASS native DRC pair-tuned-forty_five: no physical violations; all terminals connected
+PASS native DRC pair-tuned-ninety: no physical violations; all terminals connected
+PASS native DRC single-tuned-forty_five: no physical violations; all terminals connected
+PASS native DRC single-tuned-ninety: no physical violations; all terminals connected
+PASS native DRC through-via-height: no physical violations; all terminals connected
+PASS native DRC through-via-partial-height: no physical violations; all terminals connected
+PASS native negative gap-moved-coupled: diff_pair_gap_out_of_range detected with coupled membership retained
+PASS native negative pair-skew: skew_out_of_range detected with coupled membership retained
+PASS native negative pair-target-length: length_out_of_range detected with coupled membership retained
+PASS native negative pair-width: track_width detected with coupled membership retained
+PASS native via convention boundary: CAM copper-centre length 26.565000 mm; KiCad10 native DRC reports 26.6000 mm; incompatible authored pair export is explicitly rejected
+PASS native pair-class-below-default: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-corner-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-corner-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-fanout: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-inner-through: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-straight-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-straight-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-tuned-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native pair-tuned-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native single-tuned-forty_five: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native single-tuned-ninety: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native through-via-height: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+PASS native through-via-partial-height: exact CAM widths/postures, full swept pair gap, independent unique centreline graph/lengths/via height, fixed terminals and layer roles
+Checked UTC: 2026-10-02T16:42:28.477680+00:00
+PASS: 71 CAM files parsed without syntax warnings
+
+Native manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/differential-routing-native/checked-ujjhy0qu/manifest.json

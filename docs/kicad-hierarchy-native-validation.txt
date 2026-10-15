@@ -1,0 +1,12 @@
+Checked UTC: 2026-10-02T12:54:57.133772+00:00
+KiCad: 10.0.6
+Gerbonara: 1.5.0
+Source and fixture manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-work/build/kicad-hierarchy-validation/checked-87_weqif/source-manifest.json
+
+PASS hierarchy-fixture: 4 pages, 8 exact pins, 2 native interfaces, 5 electrical partitions, real KiCad 5 partitions
+PASS local-hierarchy: 4 pages, 8 exact pins, 2 native interfaces, 6 electrical partitions, real KiCad 6 partitions
+PASS mixed-library-hierarchy: 4 pages, 42 exact pins, 2 native interfaces, 38 electrical partitions, real KiCad 38 partitions
+PASS rotated-hierarchy: 4 pages, 8 exact pins, 2 native interfaces, 5 electrical partitions, real KiCad 5 partitions
+PASS scope-collision: 2 pages, 4 exact pins, 0 native interfaces, 4 electrical partitions, real KiCad 4 partitions
+PASS selected-crossing: 1 pages, 8 exact pins, 0 native interfaces, 5 electrical partitions, real KiCad 5 partitions
+PASS unselected-crossing: 1 pages, 8 exact pins, 0 native interfaces, 6 electrical partitions, real KiCad 6 partitions

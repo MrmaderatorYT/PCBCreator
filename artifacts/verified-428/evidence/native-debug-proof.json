@@ -1,0 +1,45 @@
+{
+  "checkedUtc": "2026-10-02T18:28:45.261766+00:00",
+  "status": "FAIL",
+  "serial": "emulator-5560",
+  "sourceArtifactManifestSha256": "96135838c65feb8d15c6cbb89364eedcf066981c67b67e04cc712b3ba8298053",
+  "before": [
+    {
+      "package": "com.ccs.pcbcreator",
+      "installedPath": "/data/app/~~svit0sZSw2jjQuh4CeSFmw==/com.ccs.pcbcreator-qoWPSpDhj4ycsAG0k8hKdA==/base.apk",
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/installed-debug-before.apk",
+      "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+    },
+    {
+      "package": "com.ccs.pcbcreator.test",
+      "installedPath": "/data/app/~~26TQTOrQQ2fDl3K0CvqHEg==/com.ccs.pcbcreator.test-wY0s1vZ8s8FWpoGp_GbtSg==/base.apk",
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/installed-test-before.apk",
+      "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+    }
+  ],
+  "after": [
+    {
+      "package": "com.ccs.pcbcreator",
+      "installedPath": "/data/app/~~svit0sZSw2jjQuh4CeSFmw==/com.ccs.pcbcreator-qoWPSpDhj4ycsAG0k8hKdA==/base.apk",
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/installed-debug-after.apk",
+      "sha256": "3fbf50bedf1719a6b860601f8a53f6c03ebe969a3efa76ebc66d1a8353eb55eb"
+    },
+    {
+      "package": "com.ccs.pcbcreator.test",
+      "installedPath": "/data/app/~~26TQTOrQQ2fDl3K0CvqHEg==/com.ccs.pcbcreator.test-wY0s1vZ8s8FWpoGp_GbtSg==/base.apk",
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/installed-test-after.apk",
+      "sha256": "7ba07bff18fe7fa8fd1317c646b634df494ce7c741b6ec91ccf8217db35430fc"
+    }
+  ],
+  "logSha256": "816e53db32188fa61df7a501d5d552478453f891d9e1958f9717433dd0c74110",
+  "logcatSha256": "d55e6c7ad4ac55b013d7a9d5b95c23fa6bb497b205b5d1acc4e755c59a16b1e2",
+  "excludedClasses": [
+    "com.ccs.pcbcreator.releaseqa.MinifiedReleaseWorkflowTest",
+    "com.ccs.pcbcreator.releaseqa.DebugReleaseFixtureSeed",
+    "com.ccs.pcbcreator.releaseqa.MinifiedAdvancedWorkflowTest",
+    "com.ccs.pcbcreator.releaseqa.NativePlatformCompatibilityTest",
+    "com.ccs.pcbcreator.NativeFrameProfileTest"
+  ],
+  "testCount": null,
+  "sourceUnchanged": true
+}

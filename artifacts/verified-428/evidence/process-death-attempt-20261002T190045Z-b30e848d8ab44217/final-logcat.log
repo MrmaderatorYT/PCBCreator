@@ -1,0 +1,1193 @@
+--------- beginning of system
+10-02 22:00:50.242   632  1086 E AppOps  : attributionTag VCN not declared in manifest of android
+--------- beginning of kernel
+10-02 22:00:50.389   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3381 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+10-02 22:00:50.399  3383  3383 W libprocessgroup: A JoinCgroup action in the SystemMemoryProcess profile is used for controller memory in the cgroup v2 hierarchy and will be ignored
+10-02 22:00:50.399  3383  3383 W libprocessgroup: SetCgroup::ExecuteForTask: failed to open /dev/cpuctl/top-app/tasks: Permission denied
+10-02 22:00:50.399  3383  3383 W libprocessgroup: SetCgroup::ExecuteForTask: failed to open /dev/blkio/tasks: Permission denied
+10-02 22:00:50.400  3383  3383 E libprocessgroup: set_timerslack_ns write failed: Operation not permitted
+10-02 22:00:50.899  3379  3379 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-02 22:00:51.094  3379  3379 I AndroidRuntime: Using default boot image
+10-02 22:00:51.094  3379  3379 I AndroidRuntime: Leaving lock profiling enabled
+10-02 22:00:51.113   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3385 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:51.132  3379  3379 I app_process: Core platform API reporting enabled, enforcing=false
+10-02 22:00:51.134  3379  3379 I app_process: Using CollectorTypeCMC GC.
+10-02 22:00:51.321   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:00:51.332   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:00:51.333   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:00:51.333   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:00:51.334   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:51.335   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:51.335   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:51.335   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:51.341   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:51.342   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:51.342   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:51.342   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:51.351   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:00:51.351   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:00:51.351   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:00:51.351   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3046] from screen [on:0 period:-33711081] score=60
+10-02 22:00:51.724  3379  3379 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+10-02 22:00:51.778  3379  3379 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+10-02 22:00:51.788  3379  3379 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+10-02 22:00:51.788  3379  3379 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+10-02 22:00:51.796  3379  3379 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+10-02 22:00:51.798  3379  3379 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+10-02 22:00:51.858   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3388 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:51.922  3379  3379 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-02 22:00:51.930  3379  3379 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+10-02 22:00:51.939  3379  3379 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+10-02 22:00:51.939  3379  3379 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+10-02 22:00:51.940  3379  3379 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+10-02 22:00:51.940  3379  3379 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+10-02 22:00:51.940  3379  3379 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+10-02 22:00:51.940  3379  3379 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.nfc.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.app.admin.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.database.sqlite is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.providers.calendar is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.media.performance.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.media.projection.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.companion is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.service.controls.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.text.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.intentresolver is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.uprobestats.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.server.dreams is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+10-02 22:00:51.941  3379  3379 I AconfigPackage: com.android.hardware.input is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.sdk is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.input.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.tracing is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.server.biometrics is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.app.job is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.content.res is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.net.platform.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.aconfig.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.graphics.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.server.app is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.speech.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.server.stats is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.hardware.biometrics is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.car.feature is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.adpf is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.location.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.settingslib.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.app.assist.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.server.net is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.internal.jank is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.providers.settings is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: android.multiuser is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.server.power.optimization is mapped to system
+10-02 22:00:51.942  3379  3379 I AconfigPackage: com.android.calllogbackup is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.smartspace.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.shell.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.aaudio is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.hardware.radio is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: suspend_service.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.media.midi is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.libcore.readonly is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.notification is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.systemui.shared is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.jank is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.wearable is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.audio is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.chooser is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.compat is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.alarm is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.apex.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.usage is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.accessibility is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app.supervision.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.utils is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.chre.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.content.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.media.codec is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.internal.os is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.app is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.security.keystore2 is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.crashrecovery.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.hardware.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.policy is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.media.audiopolicy is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.egg.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.security is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.autofill is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.view.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.companion.virtual.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.feature.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.systemui is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.widget.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.editing.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.codec.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.powerstats is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.audioserver is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.deviceidle is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.nfc is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.permission.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.voice.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.content.pm is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.power.hint is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.os is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.service.dreams is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.hardware.usb.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.provider is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.job is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.webkit is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.credentials.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.notification is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.appwidget.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.printspooler.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.window.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.adaptiveauth is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.net.wifi.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.media.tv.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.usb.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.os.vibrator is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.usage is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.server is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.wm.shell is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.view.inputmethod is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.backup is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.view.accessibility is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.google.wear.sdk is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: android.media.audio is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.server.am is mapped to system
+10-02 22:00:51.943  3379  3379 I AconfigPackage: com.android.media.playback.flags is mapped to system
+10-02 22:00:51.944  3379  3379 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+10-02 22:00:51.944  3379  3379 I AconfigPackage: com.android.libcore is mapped to com.android.art
+10-02 22:00:51.944  3379  3379 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+10-02 22:00:51.944  3379  3379 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+10-02 22:00:51.954  3379  3379 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+10-02 22:00:51.954  3379  3379 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+10-02 22:00:51.969  3379  3379 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+10-02 22:00:51.973  3379  3379 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+10-02 22:00:51.978  3379  3379 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+10-02 22:00:51.982  3379  3379 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+10-02 22:00:51.985  3379  3379 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+10-02 22:00:51.987  3379  3379 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+10-02 22:00:51.992  3379  3379 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+10-02 22:00:51.994  3379  3379 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+10-02 22:00:51.997  3379  3379 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+10-02 22:00:52.001  3379  3379 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+10-02 22:00:52.003  3379  3379 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+10-02 22:00:52.003  3379  3379 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+10-02 22:00:52.003  3379  3379 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+10-02 22:00:52.003  3379  3379 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+10-02 22:00:52.013  3379  3379 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+10-02 22:00:52.013  3379  3379 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+10-02 22:00:52.013  3379  3379 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+10-02 22:00:52.014  3379  3379 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: android.net.http is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+10-02 22:00:52.015  3379  3379 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+10-02 22:00:52.016  3379  3379 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+10-02 22:00:52.038  3379  3379 D UiAutomationConnection: Created on user UserHandle{0}
+10-02 22:00:52.074   632  1086 I ActivityManager: Force stopping com.ccs.pcbcreator appid=10150 user=0: start instr
+10-02 22:00:52.092   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:52.092   632  1086 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10150, packageName = null, attributionTag = null, token = android.os.Binder@a389c91, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-02 22:00:52.108   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:52.144   632   689 W ActivityManager: Slow operation: 51ms so far, now at startProcess: asking zygote to start proc
+10-02 22:00:52.197   419   469 I netd    : tetherGetStats() -> {[]} <51.41ms>
+10-02 22:00:52.301   422   422 D Zygote  : Forked child process 3400
+10-02 22:00:52.304   632   689 W ActivityManager: Slow operation: 211ms so far, now at startProcess: returned from zygote!
+10-02 22:00:52.318   632   689 W ActivityManager: Slow operation: 226ms so far, now at startProcess: done updating battery stats
+10-02 22:00:52.319   632   689 W ActivityManager: Slow operation: 226ms so far, now at startProcess: building log message
+10-02 22:00:52.319   632   689 I ActivityManager: Start proc 3400:com.ccs.pcbcreator/u0a150 for added application com.ccs.pcbcreator
+10-02 22:00:52.319   632   689 W ActivityManager: Slow operation: 226ms so far, now at startProcess: starting to update pids map
+10-02 22:00:52.320   632   689 I ActivityManager: ProcessObserver broadcast disabled
+10-02 22:00:52.320   632   689 W ActivityManager: Slow operation: 228ms so far, now at startProcess: done updating pids map
+10-02 22:00:52.382  3400  3400 I .ccs.pcbcreator: Using CollectorTypeCMC GC.
+10-02 22:00:52.398  3400  3400 E .ccs.pcbcreator: Not starting debugger since process cannot load the jdwp agent.
+10-02 22:00:52.409  3400  3400 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-02 22:00:52.477   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3408 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:52.628  3400  3400 W .ccs.pcbcreator: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/base.apk*2852138577])
+10-02 22:00:52.632  3400  3400 D nativeloader: Configuring clns-9 for other apk /data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/base.apk:/data/app/~~5JNZgIFB1w0tiACxFbEFUw==/com.ccs.pcbcreator-80x1ytY0bn1wRPROIoCb2g==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/lib/arm64:/data/app/~~5JNZgIFB1w0tiACxFbEFUw==/com.ccs.pcbcreator-80x1ytY0bn1wRPROIoCb2g==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.ccs.pcbcreator
+10-02 22:00:52.641  3400  3400 I .ccs.pcbcreator: AssetManager2(0xb4000078d3fac5b8) locale list changing from [] to [en-US]
+10-02 22:00:52.677  3400  3400 V GraphicsEnvironment: Currently set values for:
+10-02 22:00:52.677  3400  3400 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+10-02 22:00:52.677  3400  3400 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+10-02 22:00:52.677  3400  3400 V GraphicsEnvironment: com.ccs.pcbcreator is not listed in per-application setting
+10-02 22:00:52.678  3400  3400 V GraphicsEnvironment: ANGLE allowlist from config: 
+10-02 22:00:52.678  3400  3400 V GraphicsEnvironment: com.ccs.pcbcreator is not listed in ANGLE allowlist or settings, returning default
+10-02 22:00:52.678  3400  3400 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+10-02 22:00:52.801  3400  3400 W .ccs.pcbcreator: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/base.apk*2852138577];PCL[/data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/base.apk*2852138577:/data/app/~~5JNZgIFB1w0tiACxFbEFUw==/com.ccs.pcbcreator-80x1ytY0bn1wRPROIoCb2g==/base.apk*21784876])
+10-02 22:00:52.804  3400  3400 I .ccs.pcbcreator: AssetManager2(0xb4000078d3fad878) locale list changing from [] to [en-US]
+10-02 22:00:52.817  3400  3400 I MonitoringInstr: newApplication called!
+10-02 22:00:52.818  3400  3400 I MonitoringInstr: Instrumentation started!
+10-02 22:00:52.834  3400  3400 I AndroidJUnitRunner: onCreate Bundle[{probe_nonce=b30e848d8ab44217, probe_phase=saved-seed, class=com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe, expected_release_sha256=d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287}]
+10-02 22:00:52.835  3400  3400 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+10-02 22:00:52.836  3400  3416 D AndroidJUnitRunner: onStart is called.
+10-02 22:00:52.851  3400  3400 I MonitoringInstr: No JSBridge.
+10-02 22:00:52.870  3400  3416 I InstrConnection: Could not send broadcast or register receiver (isolatedProcess?)
+10-02 22:00:52.877  3400  3416 D TestRequestBuilder: Skipping class path scanning and directly running [com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe]
+10-02 22:00:52.889  3400  3416 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+10-02 22:00:52.890  3400  3416 D TestExecutor: Adding listener androidx.test.internal.runner.listener.LogRunListener
+10-02 22:00:52.890  3400  3416 D TestExecutor: Adding listener androidx.test.internal.runner.listener.InstrumentationResultPrinter
+10-02 22:00:52.890  3400  3416 D TestExecutor: Adding listener androidx.test.internal.runner.listener.ActivityFinisherRunListener
+10-02 22:00:52.890  3400  3416 D TestExecutor: Adding listener androidx.test.internal.runner.listener.TraceRunListener
+10-02 22:00:52.891  3400  3416 I TestRunner: run started: 1 tests
+10-02 22:00:52.891  3400  3416 I TestRunner: started: hostControlledPhase(com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe)
+10-02 22:00:52.940  3400  3416 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+10-02 22:00:52.956  3400  3416 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+10-02 22:00:52.973   632  1086 I system_server: AssetManager2(0xb4000078d400b478) locale list changing from [] to [en-US]
+10-02 22:00:52.975   632  1086 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10150, packageName = null, attributionTag = null, token = android.os.Binder@a389c91, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-02 22:00:52.978   632  1086 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+10-02 22:00:52.989   632  1086 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+10-02 22:00:53.033   632  1086 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+10-02 22:00:53.059   632  1086 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 xflg=0x4 pkg=com.ccs.pcbcreator cmp=com.ccs.pcbcreator/.MainActivity} with LAUNCH_MULTIPLE from uid 10150 (BAL_ALLOW_PERMISSION) result code=0
+10-02 22:00:53.072   889   946 V WindowManagerShell: Transition requested (#271): android.os.BinderProxy@bfb3f52 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=816 effectiveUid=10150 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.ccs.pcbcreator cmp=com.ccs.pcbcreator/.MainActivity } baseActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} topActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} numActivities=1 lastActiveTime=1138655 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2b12223} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{7e46320 com.ccs.pcbcreator.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 1920) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 271 }
+10-02 22:00:53.125  1315  1315 W SplitSelectStateCtor: Missing session instanceIds
+10-02 22:00:53.125  1315  1315 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+10-02 22:00:53.168   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:53.182   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3418 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:53.193   889   946 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+10-02 22:00:53.233   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:53.233   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:53.234   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:53.236  3400  3421 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+10-02 22:00:53.236   487   487 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+10-02 22:00:53.340  3400  3400 I .ccs.pcbcreator: AssetManager2(0xb4000078d3fae4f8) locale list changing from [] to [en-US]
+10-02 22:00:53.370   419   469 I netd    : tetherGetStats() -> {[]} <2.62ms>
+10-02 22:00:53.371   875   875 D wpa_supplicant: nl80211: Drv Event 64 (NL80211_CMD_NOTIFY_CQM) received for wlan0
+10-02 22:00:53.372   875   875 D wpa_supplicant: nl80211: Beacon loss event
+10-02 22:00:53.372   875   875 D wpa_supplicant: wlan0: Event BEACON_LOSS (53) received
+10-02 22:00:53.372   875   875 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+10-02 22:00:53.373  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: PRE_ON_CREATE
+10-02 22:00:53.374  3400  3400 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+10-02 22:00:53.377   889   946 W Looper  : Slow dispatch took 222ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.Transitions$ShellTransitionImpl$$ExternalSyntheticLambda0@d3224d9 m=0
+10-02 22:00:53.377   889   946 W Looper  : Slow delivery took 314ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda2@e69fe9e m=0
+10-02 22:00:53.377   889   946 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=294
+10-02 22:00:53.415   889   946 W Looper  : Drained
+10-02 22:00:53.417   889  1057 I ndroid.systemui: AssetManager2(0xb4000078d3fd4978) locale list changing from [] to [en-US]
+10-02 22:00:53.418  3400  3400 D CompatChangeReporter: Compat change id reported: 376561342; UID 10150; state: ENABLED
+10-02 22:00:53.425   632  1343 D CompatChangeReporter: Compat change id reported: 377864165; UID 10150; state: ENABLED
+10-02 22:00:53.443   889  1058 W ShellStartingWindow: Window background does not exist, using android.graphics.drawable.ColorDrawable@8f3dd77
+10-02 22:00:53.444   889  1058 D SplashScreenView: Build android.window.SplashScreenView{669824d V.E...... ......ID 0,0-0,0}
+10-02 22:00:53.444   889  1058 D SplashScreenView: Icon: view: null drawable: null size: 0
+10-02 22:00:53.444   889  1058 D SplashScreenView: Branding: view: android.view.View{52e2102 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+10-02 22:00:53.623   889   946 W Looper  : Slow dispatch took 34ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.common.ShellExecutor$$ExternalSyntheticLambda0@2e14b4e m=0
+10-02 22:00:53.624   889   946 W Looper  : Slow delivery took 46ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$$ExternalSyntheticLambda3@ea5ef2e m=0
+10-02 22:00:53.629  3400  3400 D CompatChangeReporter: Compat change id reported: 377864165; UID 10150; state: ENABLED
+10-02 22:00:53.640   632  1343 W HWUI    : Image decoding logging dropped!
+10-02 22:00:53.674  3400  3400 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+10-02 22:00:53.689  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: CREATED
+10-02 22:00:53.690  3400  3400 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.ccs.pcbcreator.MainActivity@f6f85a6
+10-02 22:00:53.691  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: STARTED
+10-02 22:00:53.691  3400  3400 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.ccs.pcbcreator.MainActivity@f6f85a6
+10-02 22:00:53.777  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: RESUMED
+10-02 22:00:53.777  3400  3400 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.ccs.pcbcreator.MainActivity@f6f85a6
+10-02 22:00:53.781  3400  3421 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+10-02 22:00:53.782  3400  3421 I EGL_emulation: Opening libGLESv2_emulation.so
+10-02 22:00:53.883  3400  3421 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-02 22:00:53.883  3400  3421 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+10-02 22:00:53.906   632  2048 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-02 22:00:53.907   632  2048 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+10-02 22:00:53.920   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3426 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:53.926   889   903 V WindowManagerShell: onTransitionReady(transaction=2714419345675)
+10-02 22:00:53.926   889   946 V WindowManagerShell: onTransitionReady (#271) android.os.BinderProxy@bfb3f52: {id=271 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:00:53.926   889   946 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=816)/@0xe0dd68 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:00:53.926   889   946 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9a42581 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:00:53.926   889   946 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0x1177626 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}
+10-02 22:00:53.926   889   946 V WindowManagerShell:     ]}
+10-02 22:00:53.927   889   946 V WindowManagerShell: Playing animation for (#271) android.os.BinderProxy@bfb3f52@0
+10-02 22:00:53.927   889   946 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+10-02 22:00:53.927   889   946 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=271 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=816)/@0xe0dd68 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9a42581 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0x1177626 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}]}
+10-02 22:00:53.927   889   946 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6166764, appThread = android.app.IApplicationThread$Stub$Proxy@662adcd, debugName = QuickstepLaunchHome }}
+10-02 22:00:53.927   889   946 V WindowManagerShell:  Delegate animation for (#271) to null
+10-02 22:00:53.927   889   946 V WindowManagerShell: start default transition animation, info = {id=271 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=816)/@0xe0dd68 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9a42581 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0x1177626 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}]}
+10-02 22:00:53.927   889   946 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@7ec98bd animAttr=0x13 type=OPEN isEntrance=false
+10-02 22:00:53.928   889   946 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@74f03b9 animAttr=0x12 type=OPEN isEntrance=true
+10-02 22:00:53.930   889   946 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@26d2ea3
+10-02 22:00:53.930   889   946 W Looper  : Drained
+10-02 22:00:53.930   632   678 V WindowManager: Sent Transition (#271) createdAt=10-02 22:00:52.990 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=816 effectiveUid=10150 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.ccs.pcbcreator cmp=com.ccs.pcbcreator/.MainActivity } baseActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} topActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity} numActivities=1 lastActiveTime=1138655 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{e3437e3 Task{72e1157 #816 type=standard A=10150:com.ccs.pcbcreator}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{1d525e0 com.ccs.pcbcreator.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 1920) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 271 }
+10-02 22:00:53.930   632   678 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+10-02 22:00:53.931   632   678 V WindowManager:     info={id=271 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:00:53.931   632   678 V WindowManager:         {WCT{RemoteToken{e3437e3 Task{72e1157 #816 type=standard A=10150:com.ccs.pcbcreator}}} m=OPEN f=NONE leash=Surface(name=Task=816)/@0x2c0179d sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:00:53.931   632   678 V WindowManager:         {WCT{RemoteToken{14e1268 Task{b110f6b #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x7c35d6f sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:00:53.931   632   678 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0xa87684e sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}
+10-02 22:00:53.931   632   678 V WindowManager:     ]}
+10-02 22:00:53.932   632  1086 W system_server: Long monitor contention with owner binder:632_6 (883) at void com.android.server.wm.WindowManagerService.finishDrawingWindow(com.android.server.wm.Session, android.view.IWindow, android.view.SurfaceControl$Transaction, int)(WindowManagerService.java:2899) waiters=1 in void com.android.server.wm.Session.<init>(com.android.server.wm.WindowManagerService, android.view.IWindowSessionCallback, int, int) for 118ms
+10-02 22:00:53.985   889   946 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#271) android.os.BinderProxy@bfb3f52@0
+10-02 22:00:54.035   632   678 V WindowManager: Finish Transition (#271): created at 10-02 22:00:52.990 collect-started=0.168ms request-sent=58.359ms started=243.881ms ready=243.865ms sent=932.749ms commit=52.854ms finished=1044.99ms
+10-02 22:00:54.043  3400  3400 W HWUI    : Unknown dataspace 0
+10-02 22:00:54.051   199   199 I servicemanager: Caller(pid=3400,uid=10150,sid=u:r:untrusted_app:s0:c150,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+10-02 22:00:54.060   199   199 I servicemanager: Caller(pid=3400,uid=10150,sid=u:r:untrusted_app:s0:c150,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+10-02 22:00:54.052   889   946 V WindowManagerShell: Track 0 became idle
+10-02 22:00:54.052   889   946 V WindowManagerShell: All active transition animations finished
+10-02 22:00:54.052   889   946 W Looper  : Slow dispatch took 67ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.DefaultSurfaceAnimator$$ExternalSyntheticLambda1@9f2a5ac m=0
+10-02 22:00:54.075   199   199 I servicemanager: Caller(pid=3400,uid=10150,sid=u:r:untrusted_app:s0:c150,c256,c512,c768) Found mapper/ranchu in device VINTF manifest.
+10-02 22:00:54.089  1315  1315 D VRI[QuickstepLauncher]: visibilityChanged oldVisibility=true newVisibility=false
+10-02 22:00:54.246   889   946 W Looper  : Slow dispatch took 75ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda7@93fb4d6 m=0
+10-02 22:00:54.247   889   946 W Looper  : Slow delivery took 52ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda4@cbd6357 m=0
+10-02 22:00:54.273   632  1086 D CoreBackPreview: Window{7f5d0f8 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@453fc36, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:00:54.381   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:00:54.384   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:00:54.389   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:00:54.389   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:00:54.389   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:54.389   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:54.389   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:54.389   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:54.390   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:54.390   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:54.390   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:54.390   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:54.391   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:00:54.391   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:00:54.391   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:00:54.391   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3039] from screen [on:0 period:-33708041] score=60
+10-02 22:00:54.434  1007  1174 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+10-02 22:00:54.683   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3436 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:55.238  3400  3400 I Choreographer: Skipped 57 frames!  The application may be doing too much work on its main thread.
+10-02 22:00:55.333   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3439 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:55.343  3400  3409 I HWUI    : Davey! duration=1096ms; Flags=1, FrameTimelineVsyncId=160744, IntendedVsync=1139725890108, Vsync=1139859223436, InputEventId=0, HandleInputStart=1139879792334, AnimationStart=1139879793709, PerformTraversalsStart=1139879804168, DrawStart=1140087928876, FrameDeadline=1139742556774, FrameStartTime=1139866929418, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1140247175293, SyncStart=1140261285126, IssueDrawCommandsStart=1140261520085, SwapBuffers=1140622218210, FrameCompleted=1140836609918, DequeueBufferDuration=27459, QueueBufferDuration=511334, GpuCompleted=1140836609918, SwapBuffersCompleted=1140783178168, DisplayPresentTime=0, CommandSubmissionCompleted=1140622218210, 
+10-02 22:00:55.352   632   678 I ActivityTaskManager: Displayed com.ccs.pcbcreator/.MainActivity for user 0: +2s314ms
+10-02 22:00:55.443   419   469 I netd    : tetherGetStats() -> {[]} <1.55ms>
+10-02 22:00:55.498  1315  1315 D BaseDepthController: setSurface:
+10-02 22:00:55.498  1315  1315 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+10-02 22:00:55.498  1315  1315 D BaseDepthController: 	mBaseSurface: null
+10-02 22:00:55.498  1315  1315 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+10-02 22:00:55.514  1315  1315 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+10-02 22:00:55.514  1315  1315 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(StateManager.java:463)
+10-02 22:00:55.514  1315  1315 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(StateManager.java:454)
+10-02 22:00:55.514  1315  1315 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(StatefulActivity.java:120)
+10-02 22:00:55.582   632   763 I ImeTracker: com.ccs.pcbcreator:dfa67e0a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:00:55.641  3400  3416 I UiAutomation: Initialized for user 0 on display 0
+10-02 22:00:55.672  1315  1315 D StatsLog: LAUNCHER_ONSTOP
+10-02 22:00:55.677   632  1086 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+10-02 22:00:55.689   632   883 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+10-02 22:00:55.689   632   883 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+10-02 22:00:55.691   632   883 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+10-02 22:00:55.701   632   883 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+10-02 22:00:55.709  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:55.709  3400  3400 I ImeTracker: com.ccs.pcbcreator:dfa67e0a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:55.743  3400  3443 V UiAutomation: Init UiAutomation@d1c1dee[id=2, displayId=0, flags=0]
+10-02 22:00:55.777   632   860 I ImeTracker: system_server:8ef7a999: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:55.778   632   681 I ImeTracker: system_server:8ef7a999: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:55.784   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:55.786   632   632 D BatterySaverPolicy: accessibility changed to true, updating policy.
+10-02 22:00:55.812   889   946 W Looper  : Drained
+10-02 22:00:55.813   889   946 W Looper  : Slow dispatch took 35ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.view.ViewRootImpl$ViewRootHandler c=android.view.accessibility.AccessibilityManager$$ExternalSyntheticLambda0@39888ae m=0
+10-02 22:00:55.975   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3445 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:55.982  3400  3416 W FileTestStorage: Output properties is not supported.
+10-02 22:00:55.982  3400  3416 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+10-02 22:00:55.986  3400  3416 D EventInjectionStrategy: Creating injection strategy with input manager.
+10-02 22:00:56.004  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:00:56.022  3400  3400 I ViewInteraction: Performing 'single click' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:00:56.070  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:00:56.115  3400  3400 W HWUI    : Image decoding logging dropped!
+10-02 22:00:56.116  3400  3400 W HWUI    : Image decoding logging dropped!
+10-02 22:00:56.116  3400  3400 W HWUI    : Image decoding logging dropped!
+10-02 22:00:56.165  3400  3400 D CompatChangeReporter: Compat change id reported: 379365266; UID 10150; state: ENABLED
+10-02 22:00:56.182   632  2624 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:00:56.228   632  2624 D CoreBackPreview: Window{8e6ec21 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@793b2a0, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:00:56.270   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(36)
+10-02 22:00:56.614   632  1415 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+10-02 22:00:56.838   632   763 I ImeTracker: com.ccs.pcbcreator:e7314f3b: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:00:56.877   632   860 I ImeTracker: system_server:8fc37868: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:56.903  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:56.903  3400  3400 I ImeTracker: com.ccs.pcbcreator:e7314f3b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:56.922   632   681 I ImeTracker: system_server:8fc37868: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:56.930   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3456 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:56.982  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:00:56.982  3400  3400 I ViewInteraction: Performing 'replace text(New project)' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:00:57.065   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:57.227  3400  3400 I ViewInteraction: Performing 'close keyboard' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:00:57.228  3400  3400 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@27f26e8]
+10-02 22:00:57.233  3400  3400 I ImeTracker: com.ccs.pcbcreator:78bfa27a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+10-02 22:00:57.314  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:57.314  3400  3400 I ImeTracker: com.ccs.pcbcreator:78bfa27a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:57.315  3400  3400 D CompatChangeReporter: Compat change id reported: 395521150; UID 10150; state: ENABLED
+10-02 22:00:57.402   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:00:57.403   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:00:57.403   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:00:57.403   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:00:57.403   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:57.403   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:57.403   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:57.403   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:57.405   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:57.405   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:57.405   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:00:57.405   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:00:57.406   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:00:57.406   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:00:57.406   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:00:57.407   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3016] from screen [on:0 period:-33705025] score=60
+10-02 22:00:57.499   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3459 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:57.619  3400  3400 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@27f26e8]
+10-02 22:00:57.624  3400  3400 I ViewInteraction: Performing 'load adapter data' action on view is assignable from class <class android.widget.ListView>
+10-02 22:00:57.644  3400  3400 I ViewInteraction: Performing 'single click' action on view  displaying data matching: a string ending with " · New project" within adapter view matching: is assignable from class <class android.widget.ListView>
+10-02 22:00:57.653  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:00:57.821  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@7e4884b
+10-02 22:00:57.821   632  1343 D CoreBackPreview: Window{8e6ec21 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:00:57.848   632  1443 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:00:57.861   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(43)
+10-02 22:00:58.186   632   682 I ImeTracker: system_server:d4159162: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:58.203   632   681 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+10-02 22:00:58.204   632   681 I ImeTracker: system_server:d4159162: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:58.216   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3462 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:58.224   632   860 D CoreBackPreview: Window{84d0100 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9e1cbe2, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:00:58.461   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.461   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:58.485   632   763 I ImeTracker: com.ccs.pcbcreator:717a894f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:00:58.524  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:58.525  3400  3400 I ImeTracker: com.ccs.pcbcreator:717a894f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:58.535   632  2624 I ImeTracker: system_server:fe6be12b: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:58.536   632   681 I ImeTracker: system_server:fe6be12b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:58.573   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.573   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:58.676   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.676   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:58.781   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.781   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:58.804  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getHint() matching: is "Project name"
+10-02 22:00:58.815  3400  3400 I ViewInteraction: Performing 'replace text(Process death b30e848d8ab44217)' action on view an instance of android.widget.TextView and view.getHint() matching: is "Project name"
+10-02 22:00:58.833   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3467 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:58.855   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:00:58.871  3400  3400 I ViewInteraction: Performing 'close keyboard' action on view an instance of android.widget.TextView and view.getHint() matching: is "Project name"
+10-02 22:00:58.871  3400  3400 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@ff327cb]
+10-02 22:00:58.872  3400  3400 I ImeTracker: com.ccs.pcbcreator:3a429622: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+10-02 22:00:58.872  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:58.872  3400  3400 I ImeTracker: com.ccs.pcbcreator:3a429622: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:58.886   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.886   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:58.988   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:58.989   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.093   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.093   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.172  3400  3400 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@ff327cb]
+10-02 22:00:59.174  3400  3400 I ViewInteraction: Performing 'single click' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Apply"
+10-02 22:00:59.177  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:00:59.197   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.197   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.226   632   860 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:00:59.228  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@e373a56
+10-02 22:00:59.229   632  3023 D CoreBackPreview: Window{84d0100 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:00:59.304   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.304   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.378   632   682 I ImeTracker: system_server:2b323082: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:59.423   632   681 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+10-02 22:00:59.432   632   681 I ImeTracker: system_server:2b323082: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:59.433   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.433   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.485   632   763 I ImeTracker: com.ccs.pcbcreator:82ee74ed: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:00:59.519   632  1086 I ImeTracker: system_server:591c99cd: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:00:59.558   632   681 I ImeTracker: system_server:591c99cd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:00:59.641   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.641   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.748   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.749   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.798   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3470 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:00:59.797  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:00:59.797  3400  3400 I ImeTracker: com.ccs.pcbcreator:82ee74ed: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:00:59.866   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.866   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:00:59.869   419   469 I netd    : tetherGetStats() -> {[]} <30.24ms>
+10-02 22:00:59.966   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:00:59.966   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.070   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.070   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.076  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:01:00.078  3400  3400 I ViewInteraction: Performing 'single click' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:01:00.110  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:01:00.176   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.176   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.186   632  2481 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:01:00.201   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(11)
+10-02 22:01:00.218   632  2481 D CoreBackPreview: Window{8763945 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fd6e054, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:01:00.287   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.287   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.529   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.531   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.552   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:01:00.628   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:01:00.628   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:01:00.628   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:01:00.628   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:00.629   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:00.629   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:00.629   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:00.638   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.638   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.640   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:00.640   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:00.640   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:00.640   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:00.741   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.741   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:00.742   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:01:00.742   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:01:00.742   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:01:00.742   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3335] from screen [on:0 period:-33701690] score=60
+10-02 22:01:00.869   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:00.870   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.032   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.032   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.341   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.341   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.482   875   875 D wpa_supplicant: nl80211: Drv Event 64 (NL80211_CMD_NOTIFY_CQM) received for wlan0
+10-02 22:01:01.483   875   875 D wpa_supplicant: nl80211: Beacon loss event
+10-02 22:01:01.483   875   875 D wpa_supplicant: wlan0: Event BEACON_LOSS (53) received
+10-02 22:01:01.483   875   875 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+10-02 22:01:01.505   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.506   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.596   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3474 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:01.608   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.609   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.703   632   677 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:55) waiters=0 in void com.android.server.wm.WindowManagerService.monitor() for 872ms
+10-02 22:01:01.714   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.714   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.740   487   553 W TransactionTracing: Could not find layer id 5703
+10-02 22:01:01.740   487   553 W TransactionTracing: Could not find layer id 5731
+10-02 22:01:01.780  3400  3410 I HWUI    : Davey! duration=1365ms; Flags=0, FrameTimelineVsyncId=161602, IntendedVsync=1145825889864, Vsync=1146309223178, InputEventId=0, HandleInputStart=1146325471879, AnimationStart=1146325472754, PerformTraversalsStart=1146325956254, DrawStart=1146327907171, FrameDeadline=1146292556512, FrameStartTime=1146323647337, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1146328520087, SyncStart=1146484411129, IssueDrawCommandsStart=1146485011337, SwapBuffers=1147229876671, FrameCompleted=1147347698588, DequeueBufferDuration=21500, QueueBufferDuration=49454791, GpuCompleted=1147347698588, SwapBuffersCompleted=1147309101088, DisplayPresentTime=1, CommandSubmissionCompleted=1147229876671, 
+10-02 22:01:01.815   632   763 I ImeTracker: com.ccs.pcbcreator:33694b55: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:01:01.831   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.831   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.935   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:01.935   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:01.943   632  1343 I ImeTracker: system_server:bb905f26: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:02.059   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.059   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.066   632   681 I ImeTracker: system_server:bb905f26: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:02.171   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.177   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.232   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3477 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:02.272   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.272   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.292  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:02.292  3400  3400 I ImeTracker: com.ccs.pcbcreator:33694b55: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:02.377   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.377   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.484   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.484   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.589   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.589   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.693   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.693   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.789   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3480 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:02.786  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:02.792  3400  3400 I ViewInteraction: Performing 'replace text(Schematic document)' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:02.796   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.796   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:02.804   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:02.817  3400  3400 I ViewInteraction: Performing 'close keyboard' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:02.817  3400  3400 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@d83e398]
+10-02 22:01:02.819  3400  3400 I ImeTracker: com.ccs.pcbcreator:a7ab50e2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+10-02 22:01:02.820  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:02.820  3400  3400 I ImeTracker: com.ccs.pcbcreator:a7ab50e2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:02.901   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:02.901   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:03.005   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:03.005   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:03.110   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:03.110   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:03.126  3400  3400 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@d83e398]
+10-02 22:01:03.128  3400  3400 I ViewInteraction: Performing 'load adapter data' action on view is assignable from class <class android.widget.ListView>
+10-02 22:01:03.154  3400  3400 I ViewInteraction: Performing 'single click' action on view  displaying data matching: a string ending with " · Schematic document" within adapter view matching: is assignable from class <class android.widget.ListView>
+10-02 22:01:03.163  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:01:03.212   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:03.213   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:03.286   429  2064 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 23006848
+10-02 22:01:03.287   429  2064 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+10-02 22:01:03.319   429  3453 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+10-02 22:01:03.319   429  3453 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+10-02 22:01:03.319   429  3453 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+10-02 22:01:03.320   429  2064 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+10-02 22:01:03.333  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@a0c0025
+10-02 22:01:03.334   632  1086 D CoreBackPreview: Window{8763945 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:01:03.359   632  1086 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:01:03.370   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3483 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:03.719   632   763 I ImeTracker: com.ccs.pcbcreator:bbbf7c5b: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:01:03.735  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:03.735  3400  3400 I ImeTracker: com.ccs.pcbcreator:bbbf7c5b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:03.784   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:01:03.788   632   682 I ImeTracker: system_server:dc38f291: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:03.799   632   860 I ImeTracker: system_server:5d85583e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:03.802   632   681 I ImeTracker: system_server:dc38f291: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:03.803   632   681 I ImeTracker: system_server:5d85583e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:03.805   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:01:03.805   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:01:03.805   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:01:03.805   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:03.805   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:03.805   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:03.805   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:03.806   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:03.806   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:03.806   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:03.806   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:03.807   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:01:03.807   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:01:03.807   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:01:03.807   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3065] from screen [on:0 period:-33698625] score=60
+10-02 22:01:03.909  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:01:03.912  3400  3400 I ViewInteraction: Performing 'single click' action on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Commands"
+10-02 22:01:03.916  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:01:03.995   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(30)
+10-02 22:01:04.006   632   860 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:01:04.038   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3487 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:04.035   632  3023 D CoreBackPreview: Window{cd54f9e u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d5e2b11, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:01:04.048   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(10)
+10-02 22:01:04.418   632   763 I ImeTracker: com.ccs.pcbcreator:3b43e2a9: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:01:04.423  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:04.423  3400  3400 I ImeTracker: com.ccs.pcbcreator:3b43e2a9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:04.715  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:04.719  3400  3400 I ViewInteraction: Performing 'replace text(Component library)' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:04.832  1007  1174 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+10-02 22:01:04.889   632  2624 I ImeTracker: system_server:b93ad376: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:04.898   632   681 I ImeTracker: system_server:b93ad376: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:04.981   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3491 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:05.289  3400  3400 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+10-02 22:01:05.292   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:05.383  3400  3400 I ViewInteraction: Performing 'close keyboard' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search commands"
+10-02 22:01:05.422  3400  3400 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@59ba90f]
+10-02 22:01:05.426  3400  3400 I ImeTracker: com.ccs.pcbcreator:5cfc9ce: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+10-02 22:01:05.426  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:05.426  3400  3400 I ImeTracker: com.ccs.pcbcreator:5cfc9ce: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:05.754   889  1057 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+10-02 22:01:06.023   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3494 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:06.201  3400  3400 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@59ba90f]
+10-02 22:01:06.235  3400  3400 I ViewInteraction: Performing 'load adapter data' action on view is assignable from class <class android.widget.ListView>
+10-02 22:01:06.536   439   439 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+10-02 22:01:06.586  3400  3400 I ViewInteraction: Performing 'single click' action on view  displaying data matching: a string ending with " · Component library" within adapter view matching: is assignable from class <class android.widget.ListView>
+10-02 22:01:06.637  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:01:06.671   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3497 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:06.765  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@fa06999
+10-02 22:01:06.766   632  2481 D CoreBackPreview: Window{cd54f9e u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:01:06.814   632  3023 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:01:06.833   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:01:06.834   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:01:06.834   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:01:06.834   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:01:06.835   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:06.835   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:06.835   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:06.835   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:06.837   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:06.837   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:06.837   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:06.837   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:06.840   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:01:06.841   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:01:06.841   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:01:06.841   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3034] from screen [on:0 period:-33695591] score=60
+10-02 22:01:06.977   632   682 I ImeTracker: system_server:23b29281: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:07.058   632   681 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+10-02 22:01:07.064   632   681 I ImeTracker: system_server:23b29281: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:07.119   632   883 D CoreBackPreview: Window{6b0a5d6 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d330229, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:01:07.345   632   763 I ImeTracker: com.ccs.pcbcreator:c411e1d1: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:01:07.396   632   860 I ImeTracker: system_server:52f57cf2: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:07.398   632   681 I ImeTracker: system_server:52f57cf2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:07.608  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:07.610   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3502 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:07.634  3400  3400 I ImeTracker: com.ccs.pcbcreator:c411e1d1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:07.710  3400  3400 I ViewInteraction: Performing 'Reveal through the public parent scrolling API' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search components or footprints"
+10-02 22:01:07.714  3400  3400 I ViewInteraction: Performing 'replace text(Resistor)' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search components or footprints"
+10-02 22:01:07.742   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:07.794  3400  3400 I ViewInteraction: Performing 'close keyboard' action on view an instance of android.widget.TextView and view.getHint() matching: is "Search components or footprints"
+10-02 22:01:07.795  3400  3400 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@c9f006]
+10-02 22:01:07.839  3400  3400 I ImeTracker: com.ccs.pcbcreator:b7818d89: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+10-02 22:01:07.839  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:07.839  3400  3400 I ImeTracker: com.ccs.pcbcreator:b7818d89: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:08.141  3400  3400 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@c9f006]
+10-02 22:01:08.143  3400  3400 I ViewInteraction: Performing 'load adapter data' action on view is assignable from class <class android.widget.ListView>
+10-02 22:01:08.160  3400  3400 I ViewInteraction: Performing 'single click' action on view  displaying data matching: ANYTHING within adapter view matching: is assignable from class <class android.widget.ListView>
+10-02 22:01:08.167  1315  1315 D TaskbarManager: dispatchTouchEvent:  displayId=0 isDefaultDisplay=true
+10-02 22:01:08.279   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3505 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:08.374  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Dialog$$ExternalSyntheticLambda2@f38ef2a
+10-02 22:01:08.375   632   729 D CoreBackPreview: Window{6b0a5d6 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:01:08.392   483   598 D AudioFlinger: mixer(0xb40000782294b770) throttle end: throttle time(41)
+10-02 22:01:08.396   632  2624 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+10-02 22:01:08.552   487   553 W TransactionTracing: Could not find layer id 5753
+10-02 22:01:08.553   487   553 W TransactionTracing: Could not find layer id 5754
+10-02 22:01:08.657   632   682 I ImeTracker: system_server:28b233e7: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:08.659   632   681 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+10-02 22:01:08.659   632   681 I ImeTracker: system_server:28b233e7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:08.794   632   763 I ImeTracker: com.ccs.pcbcreator:4828caf4: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-02 22:01:08.798  3400  3400 D InsetsController: hide(ime(), fromIme=false)
+10-02 22:01:08.799  3400  3400 I ImeTracker: com.ccs.pcbcreator:4828caf4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-02 22:01:08.803   632   860 I ImeTracker: system_server:35b6a7e7: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:08.804   632   681 I ImeTracker: system_server:35b6a7e7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:08.912   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3508 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:09.227  3400  3400 D takeScreenshot: Found 1 global views to redraw
+10-02 22:01:09.258   632   860 D WindowManager: captureDisplay
+10-02 22:01:09.432   875   875 D wpa_supplicant: nl80211: Drv Event 64 (NL80211_CMD_NOTIFY_CQM) received for wlan0
+10-02 22:01:09.432   875   875 D wpa_supplicant: nl80211: Beacon loss event
+10-02 22:01:09.432   875   875 D wpa_supplicant: wlan0: Event BEACON_LOSS (53) received
+10-02 22:01:09.432   875   875 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+10-02 22:01:09.464  3400  3404 I .ccs.pcbcreator: NativeAlloc concurrent mark compact GC freed 2079KB AllocSpace bytes, 6(240KB) LOS objects, 49% free, 3245KB/6490KB, paused 154us,8.443ms total 56.985ms
+10-02 22:01:09.501   632   883 D CompatChangeReporter: Compat change id reported: 310703690; UID 10150; state: ENABLED
+10-02 22:01:09.507  1393  1594 V MediaProvider: calling app has PERMISSION_READ_IMAGES? false
+10-02 22:01:09.555   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3511 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:09.597  1393  1425 W FuseDaemon: Reducing the number of considered missed Gc histogram windows from 110 to 100
+10-02 22:01:09.696  3400  3416 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-1.txt'.
+10-02 22:01:09.739   632   883 I system_server: AssetManager2(0xb4000078d4027fd8) locale list changing from [] to [en-US]
+10-02 22:01:09.741   632   883 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10151, packageName = null, attributionTag = null, token = android.os.Binder@a389c91, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-02 22:01:09.742   632   883 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+10-02 22:01:09.742   632   883 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+10-02 22:01:09.752   632   883 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+10-02 22:01:09.773   632   883 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 xflg=0x4 cmp=com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} with LAUNCH_MULTIPLE from uid 10150 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+10-02 22:01:09.780  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: PAUSED
+10-02 22:01:09.781  3400  3400 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.ccs.pcbcreator.MainActivity@f6f85a6
+10-02 22:01:09.797   632   681 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10151, packageName = null, attributionTag = null, token = android.os.Binder@a389c91, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-02 22:01:09.822   889   946 V WindowManagerShell: Transition requested (#272): android.os.BinderProxy@a3c284b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=817 effectiveUid=10151 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=1 lastActiveTime=1155368 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4e63228} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{c3bbb41 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 1920) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 272 }
+10-02 22:01:09.824   889   946 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+10-02 22:01:09.825   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.825   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.825   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.825   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.826   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.827   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.828   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.828   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.828   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.829   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:09.832   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:09.843   487   487 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+10-02 22:01:09.895   889   946 W Looper  : Slow dispatch took 39ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.Transitions$ShellTransitionImpl$$ExternalSyntheticLambda0@dc2b8e6 m=0
+10-02 22:01:09.896   889   946 W Looper  : Slow delivery took 69ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda2@822fe27 m=0
+10-02 22:01:09.896   889   946 W Looper  : Drained
+10-02 22:01:09.948   889  1057 I ndroid.systemui: AssetManager2(0xb4000078d3fd7858) locale list changing from [] to [en-US]
+10-02 22:01:09.951   632   746 D ActivityManager: freezing 1097 com.android.permissioncontroller
+10-02 22:01:09.959   632   798 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-02 22:01:09.959   632   798 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-02 22:01:09.959   632   798 D InetDiagMessage: Destroyed live tcp sockets for uids={10147} in 0ms
+10-02 22:01:09.959   889   946 W Looper  : Slow dispatch took 64ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=null m=17
+10-02 22:01:09.960   889   946 W Looper  : Slow delivery took 70ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=null m=21
+10-02 22:01:09.965   632   679 W Looper  : Slow dispatch took 134ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@3980f0c m=0
+10-02 22:01:10.012   419   469 I netd    : tetherGetStats() -> {[]} <114.47ms>
+10-02 22:01:10.016   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:01:10.022   632  1343 D CompatChangeReporter: Compat change id reported: 377864165; UID 10151; state: ENABLED
+10-02 22:01:10.035   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:01:10.035   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:01:10.037   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:01:10.038   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:10.041   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:10.043   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:01:10.043   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:01:10.043   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:01:10.043   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3202] from screen [on:0 period:-33692389] score=60
+10-02 22:01:10.046   889  1058 D SplashScreenView: Build android.window.SplashScreenView{3717d72 V.E...... ......ID 0,0-0,0}
+10-02 22:01:10.046   889  1058 D SplashScreenView: Icon: view: null drawable: null size: 0
+10-02 22:01:10.046   889  1058 D SplashScreenView: Branding: view: android.view.View{3b755c3 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+10-02 22:01:10.166   422   422 D Zygote  : Forked child process 3517
+10-02 22:01:10.170   632   689 W ActivityManager: Slow operation: 371ms so far, now at startProcess: returned from zygote!
+10-02 22:01:10.170   632   689 W ActivityManager: Slow operation: 372ms so far, now at startProcess: done updating battery stats
+10-02 22:01:10.171   632   689 W ActivityManager: Slow operation: 372ms so far, now at startProcess: building log message
+10-02 22:01:10.171   632   689 I ActivityManager: Start proc 3517:com.ccs.pcbcreator.test/u0a151 for next-top-activity {com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}
+10-02 22:01:10.171   632   689 W ActivityManager: Slow operation: 372ms so far, now at startProcess: starting to update pids map
+10-02 22:01:10.171   632   689 I ActivityManager: ProcessObserver broadcast disabled
+10-02 22:01:10.171   632   689 W ActivityManager: Slow operation: 372ms so far, now at startProcess: done updating pids map
+10-02 22:01:10.326  3517  3517 I pcbcreator.test: Late-enabling -Xcheck:jni
+10-02 22:01:10.334   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3516 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:10.431   889   903 V WindowManagerShell: onTransitionReady(transaction=2714419345844)
+10-02 22:01:10.431   889   946 V WindowManagerShell: onTransitionReady (#272) android.os.BinderProxy@a3c284b: {id=272 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:01:10.431   889   946 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=817)/@0x7a12796 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:10.431   889   946 V WindowManagerShell:         {m=TO_BACK f=NONE leash=Surface(name=Task=816)/@0xdb1bf17 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1}
+10-02 22:01:10.431   889   946 V WindowManagerShell:     ]}
+10-02 22:01:10.433   889   946 V WindowManagerShell: Playing animation for (#272) android.os.BinderProxy@a3c284b@0
+10-02 22:01:10.433   889   946 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+10-02 22:01:10.433   889   946 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=272 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=817)/@0x7a12796 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=NONE leash=Surface(name=Task=816)/@0xdb1bf17 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1}]}
+10-02 22:01:10.445   889   946 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6166764, appThread = android.app.IApplicationThread$Stub$Proxy@662adcd, debugName = QuickstepLaunchHome }}
+10-02 22:01:10.445   889   946 V WindowManagerShell:  Delegate animation for (#272) to null
+10-02 22:01:10.445   889   946 V WindowManagerShell: start default transition animation, info = {id=272 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=817)/@0x7a12796 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_BACK f=NONE leash=Surface(name=Task=816)/@0xdb1bf17 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1}]}
+10-02 22:01:10.457   889   946 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@109ba9c animAttr=0x9 type=OPEN isEntrance=false
+10-02 22:01:10.457   889   946 I ndroid.systemui: AssetManager2(0xb4000078d3fcf1f8) locale list changing from [] to [en-US]
+10-02 22:01:10.468   632   678 V WindowManager: Sent Transition (#272) createdAt=10-02 22:01:09.743 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=817 effectiveUid=10151 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=1 lastActiveTime=1155368 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{788b1ed Task{537ef7d #817 type=standard A=10151:com.ccs.pcbcreator.test}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{5b82822 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 1920) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 272 }
+10-02 22:01:10.488   632   678 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+10-02 22:01:10.488   632   678 V WindowManager:     info={id=272 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:01:10.488   632   678 V WindowManager:         {WCT{RemoteToken{788b1ed Task{537ef7d #817 type=standard A=10151:com.ccs.pcbcreator.test}}} m=OPEN f=NONE leash=Surface(name=Task=817)/@0xd4c29ca sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:10.488   632   678 V WindowManager:         {WCT{RemoteToken{e3437e3 Task{72e1157 #816 type=standard A=10150:com.ccs.pcbcreator}}} m=TO_BACK f=NONE leash=Surface(name=Task=816)/@0x2c0179d sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1}
+10-02 22:01:10.488   632   678 V WindowManager:     ]}
+10-02 22:01:10.492  3517  3517 I pcbcreator.test: Using CollectorTypeCMC GC.
+10-02 22:01:10.531   492   521 I adbd    : jdwp connection from 3517
+10-02 22:01:10.541  3517  3517 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-02 22:01:10.686  3400  3403 I .ccs.pcbcreator: Compiler allocated 4240KB to compile void v9.r1(ve)
+10-02 22:01:10.723   632   883 W ActivityManager: Slow operation: 61ms so far, now at attachApplicationLocked: immediately before bindApplication
+10-02 22:01:10.743   632   883 W ActivityManager: Slow operation: 81ms so far, now at attachApplicationLocked: immediately after bindApplication
+10-02 22:01:10.743   632   883 W ActivityManager: Slow operation: 81ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+10-02 22:01:10.744   889   946 I ndroid.systemui: AssetManager2(0xb4000078d3fd0e18) locale list changing from [] to [en-US]
+10-02 22:01:10.776   889   946 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@ea49cd2 animAttr=0x8 type=OPEN isEntrance=true
+10-02 22:01:10.779   889   946 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@26d2ea3
+10-02 22:01:10.779   889   946 W Looper  : Drained
+10-02 22:01:10.783   632   883 W ActivityManager: Slow operation: 121ms so far, now at attachApplicationLocked: after updateOomAdjLocked
+10-02 22:01:10.822   889   946 W Looper  : Slow dispatch took 348ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@71b4059 m=0
+10-02 22:01:10.823   889   946 W Looper  : Slow delivery took 369ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=null m=2
+10-02 22:01:10.844   889  1037 W Looper  : Slow dispatch took 44ms wmshell.anim app=com.android.systemui main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@9ad252a m=0
+10-02 22:01:10.853   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:10.866   889   946 W Looper  : Drained
+10-02 22:01:10.871   889   946 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#272) android.os.BinderProxy@a3c284b@0
+10-02 22:01:10.917   632   678 V WindowManager: Finish Transition (#272): created at 10-02 22:01:09.743 collect-started=0.197ms request-sent=30.288ms started=87.609ms ready=649.811ms sent=677.19ms commit=381.42ms finished=1167.555ms
+10-02 22:01:10.922   419   469 I netd    : tetherGetStats() -> {[]} <8.52ms>
+10-02 22:01:10.924   889   946 V WindowManagerShell: Track 0 became idle
+10-02 22:01:10.935   889   946 V WindowManagerShell: All active transition animations finished
+10-02 22:01:10.935   889   946 W Looper  : Slow dispatch took 64ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.DefaultSurfaceAnimator$$ExternalSyntheticLambda1@d1104ff m=0
+10-02 22:01:10.930  3400  3400 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+10-02 22:01:11.030   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3532 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:11.436  3517  3517 D nativeloader: Configuring clns-9 for other apk /data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~AJPqygq0FJbk3ML7zbjGpQ==/com.ccs.pcbcreator.test-BywCIdIE-VlNHQRF64HpAg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.ccs.pcbcreator.test
+10-02 22:01:11.517   429  2064 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 23318016
+10-02 22:01:11.517   429  2064 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+10-02 22:01:11.523   429  3485 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+10-02 22:01:11.529   429  2064 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+10-02 22:01:11.531  3517  3517 I pcbcreator.test: AssetManager2(0xb4000078d3fb9718) locale list changing from [] to [en-US]
+10-02 22:01:11.900  3517  3517 V GraphicsEnvironment: Currently set values for:
+10-02 22:01:11.905  3517  3517 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+10-02 22:01:11.906  3517  3517 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+10-02 22:01:11.906  3517  3517 V GraphicsEnvironment: com.ccs.pcbcreator.test is not listed in per-application setting
+10-02 22:01:11.907  3517  3517 V GraphicsEnvironment: ANGLE allowlist from config: 
+10-02 22:01:11.908  3517  3517 V GraphicsEnvironment: com.ccs.pcbcreator.test is not listed in ANGLE allowlist or settings, returning default
+10-02 22:01:11.909  3517  3517 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+10-02 22:01:12.028   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3537 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:12.084   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:12.085  3517  3540 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+10-02 22:01:12.087   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:12.160  3517  3517 I pcbcreator.test: AssetManager2(0xb4000078d3fae1d8) locale list changing from [] to [en-US]
+10-02 22:01:12.201  3517  3517 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+10-02 22:01:12.220  3517  3540 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+10-02 22:01:12.221  3517  3540 I EGL_emulation: Opening libGLESv2_emulation.so
+10-02 22:01:12.237  3517  3517 D CompatChangeReporter: Compat change id reported: 377864165; UID 10151; state: ENABLED
+10-02 22:01:12.243  3517  3517 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+10-02 22:01:12.247  3517  3540 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-02 22:01:12.286  3517  3540 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+10-02 22:01:12.363  3517  3517 W HWUI    : Unknown dataspace 0
+10-02 22:01:12.368   199   199 I servicemanager: Caller(pid=3517,uid=10151,sid=u:r:untrusted_app:s0:c151,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+10-02 22:01:12.395   199   199 I servicemanager: Caller(pid=3517,uid=10151,sid=u:r:untrusted_app:s0:c151,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+10-02 22:01:12.395   199   199 I servicemanager: Caller(pid=3517,uid=10151,sid=u:r:untrusted_app:s0:c151,c256,c512,c768) Found mapper/ranchu in device VINTF manifest.
+10-02 22:01:12.397  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: STOPPED
+10-02 22:01:12.397  3400  3400 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.ccs.pcbcreator.MainActivity@f6f85a6
+10-02 22:01:12.397   632   681 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:12.401  3400  3400 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@e672d24
+10-02 22:01:12.408   632   860 D CoreBackPreview: Window{7f5d0f8 u0 com.ccs.pcbcreator/com.ccs.pcbcreator.MainActivity}: Setting back callback null
+10-02 22:01:12.409  3400  3400 D LifecycleMonitor: Lifecycle status change: com.ccs.pcbcreator.MainActivity@f6f85a6 in: DESTROYED
+10-02 22:01:12.409  3400  3400 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+10-02 22:01:12.413  3400  3416 E TestRunner: failed: hostControlledPhase(com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe)
+10-02 22:01:12.417  3400  3416 E TestRunner: ----- begin exception -----
+10-02 22:01:12.466  3400  3416 E TestRunner: androidx.test.espresso.NoMatchingViewException: No views in hierarchy found matching: view.getContentDescription() is "Schematic for Process death b30e848d8ab44217"
+10-02 22:01:12.466  3400  3416 E TestRunner: 
+10-02 22:01:12.466  3400  3416 E TestRunner: View Hierarchy:
+10-02 22:01:12.466  3400  3416 E TestRunner: +>DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+10-02 22:01:12.466  3400  3416 E TestRunner:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+10-02 22:01:12.466  3400  3416 E TestRunner:   pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+10-02 22:01:12.466  3400  3416 E TestRunner:   bhv=DEFAULT
+10-02 22:01:12.466  3400  3416 E TestRunner:   fitSides=
+10-02 22:01:12.466  3400  3416 E TestRunner:   frameRateBoostOnTouch=true
+10-02 22:01:12.466  3400  3416 E TestRunner:   dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +->FrameLayout{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +-->FrameLayout{id=16908290, res-name=content, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=1} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +--->LinearLayout{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=7} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->LinearLayout{id=-1, visibility=VISIBLE, width=1080, height=147, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=63.0, child-count=2} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->TextView{id=2130837505, res-name=workspace_title, visibility=VISIBLE, width=847, height=147, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, text=Process death b30e848d8ab44217, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->Button{id=-1, desc=Commands, visibility=VISIBLE, width=223, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=852.0, y=10.0, text=Commands, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->HorizontalScrollView{id=-1, visibility=VISIBLE, width=1080, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=210.0, child-count=1} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->LinearLayout{id=-1, visibility=VISIBLE, width=1033, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=7} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=File, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=5.0, y=5.0, text=File, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Edit, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=141.0, y=5.0, text=Edit, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Place, visibility=VISIBLE, width=141, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=277.0, y=5.0, text=Place, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Design, visibility=VISIBLE, width=158, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=428.0, y=5.0, text=Design, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=View, visibility=VISIBLE, width=131, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=596.0, y=5.0, text=View, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Export, visibility=VISIBLE, width=154, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=737.0, y=5.0, text=Export, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Help, visibility=VISIBLE, width=127, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=901.0, y=5.0, text=Help, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->HorizontalScrollView{id=-1, visibility=VISIBLE, width=1080, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=346.0, child-count=1} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->LinearLayout{id=-1, visibility=VISIBLE, width=1098, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=6} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Schematic, visibility=VISIBLE, width=209, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=5.0, y=5.0, text=Schematic, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=PCB, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=224.0, y=5.0, text=PCB, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=3D, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=360.0, y=5.0, text=3D, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Components, visibility=VISIBLE, width=240, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=496.0, y=5.0, text=Components, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Nets, visibility=VISIBLE, width=128, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=746.0, y=5.0, text=Nets, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=ERC / DRC, visibility=VISIBLE, width=209, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=884.0, y=5.0, text=ERC / DRC, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->HorizontalScrollView{id=-1, visibility=VISIBLE, width=1080, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=482.0, child-count=1} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->LinearLayout{id=-1, visibility=VISIBLE, width=1935, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=11} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Undo, visibility=VISIBLE, width=136, height=126, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=true, is-enabled=false, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=5.0, text=Undo, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Redo, visibility=VISIBLE, width=134, height=126, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=true, is-enabled=false, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=136.0, y=5.0, text=Redo, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Select, visibility=VISIBLE, width=148, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=275.0, y=5.0, text=Select, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Pan, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=433.0, y=5.0, text=Pan, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Library +, visibility=VISIBLE, width=186, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=569.0, y=5.0, text=Library +, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Wire, visibility=VISIBLE, width=127, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=765.0, y=5.0, text=Wire, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Route, visibility=VISIBLE, width=144, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=902.0, y=5.0, text=Route, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Finish, visibility=VISIBLE, width=147, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=1056.0, y=5.0, text=Finish, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Properties, visibility=VISIBLE, width=208, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=1213.0, y=5.0, text=Properties, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Fit, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=1431.0, y=5.0, text=Fit, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>Button{id=-1, desc=Sheets, visibility=VISIBLE, width=373, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=1562.0, y=5.0, text=Sheet: Root schematic, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->TextView{id=-1, visibility=VISIBLE, width=1080, height=85, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=618.0, text=Tap to place Axial resistor DIN0207, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->FrameLayout{id=-1, visibility=VISIBLE, width=1080, height=955, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=703.0, child-count=1} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->w0{id=2130837504, res-name=pcb_canvas, desc=Schematic for Process death b30e848d8ab44217. Tool: place. Pinch to zoom and drag to pan., visibility=VISIBLE, width=1080, height=955, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +---->LinearLayout{id=-1, visibility=VISIBLE, width=1080, height=136, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=1658.0, child-count=4} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->LinearLayout{id=-1, visibility=VISIBLE, width=642, height=126, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=5.0, child-count=2} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>TextView{id=-1, visibility=VISIBLE, width=642, height=54, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=9.0, text=SCH · 0 parts · 100.0 × 80.0 mm · F.Cu, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +------>TextView{id=-1, visibility=VISIBLE, width=642, height=54, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=63.0, text=Assembly: Base assembly, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->Button{id=-1, desc=−, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=647.0, y=5.0, text=−, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->Button{id=-1, desc=+, visibility=VISIBLE, width=126, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=783.0, y=5.0, text=+, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +----->Button{id=-1, desc=Layers, visibility=VISIBLE, width=156, height=126, has-focus=false, has-focusable=true, has-window-focus=true, is-clickable=true, is-enabled=true, is-focused=false, is-focusable=true, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=919.0, y=5.0, text=Layers, input-type=0, ime-target=false, has-links=false} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +-->ViewStub{id=16908781, res-name=action_mode_bar_stub, visibility=GONE, width=0, height=0, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=true, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0} 
+10-02 22:01:12.466  3400  3416 E TestRunner: |
+10-02 22:01:12.466  3400  3416 E TestRunner: +->View{id=16908336, res-name=navigationBarBackground, visibility=VISIBLE, width=1080, height=126, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.FrameLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=1794.0} 
+10-02 22:01:12.466  3400  3416 E TestRunner: The complete view hierarchy is available in artifact file 'view-hierarchy-1.txt'.
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.NoMatchingViewException$Builder.build(NoMatchingViewException.java:5)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.DefaultFailureHandler.lambda$getNoMatchingViewExceptionTruncater$0(DefaultFailureHandler.java:5)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.DefaultFailureHandler$$ExternalSyntheticLambda1.truncateExceptionMessage(Unknown Source:2)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.ViewHierarchyExceptionHandler.handleSafely(ViewHierarchyExceptionHandler.java:5)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.ViewHierarchyExceptionHandler.handleSafely(ViewHierarchyExceptionHandler.java:1)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe.hostControlledPhase(NativeProcessDeathProbe.java:115)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:67)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:58)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:446)
+10-02 22:01:12.466  3400  3416 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2597)
+10-02 22:01:12.466  3400  3416 E TestRunner: ----- end exception -----
+10-02 22:01:12.469  3400  3416 I TestRunner: finished: hostControlledPhase(com.ccs.pcbcreator.releaseqa.NativeProcessDeathProbe)
+10-02 22:01:12.489  3400  3400 D ViewRootImpl: Skipping stats log for color mode
+10-02 22:01:12.503   632   860 I ImeTracker: system_server:8b3a270e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+10-02 22:01:12.504   632   681 I ImeTracker: system_server:8b3a270e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:12.561   419   469 I netd    : tetherGetStats() -> {[]} <11.82ms>
+10-02 22:01:12.622   889   946 V WindowManagerShell: Transition requested (#273): android.os.BinderProxy@bff02cc TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=817 effectiveUid=10151 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=0 lastActiveTime=1157611 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4368915} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 273 }
+10-02 22:01:12.642  3400  3416 I TestRunner: run finished: 1 tests, 1 failed, 0 ignored
+10-02 22:01:12.676   487   487 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+10-02 22:01:12.690   889   946 W Looper  : Slow dispatch took 64ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.Transitions$ShellTransitionImpl$$ExternalSyntheticLambda0@43af42a m=0
+10-02 22:01:12.774   632   682 W system_server: Long monitor contention with owner binder:632_5 (860) at void com.android.server.wm.ActivityClientController.activityDestroyed(android.os.IBinder)(ActivityClientController.java:305) waiters=1 in void com.android.server.wm.WindowSurfacePlacer$Traverser.run() for 276ms
+10-02 22:01:12.775   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3545 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:12.781   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:12.798   632   883 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+10-02 22:01:12.814   632   883 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+10-02 22:01:12.815   632   883 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+10-02 22:01:12.821   632   632 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:12.860   632   632 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:12.860   632   632 W IPCThreadState: Sending oneway calls to frozen process.
+10-02 22:01:12.866  1315  1315 D RecentsView: onTaskRemoved: 816, not handling task stack changes
+10-02 22:01:12.867  1315  1315 D RecentsView: onTaskRemoved: 816, not handling task stack changes
+10-02 22:01:12.867   632   632 D BatterySaverPolicy: accessibility changed to false, updating policy.
+10-02 22:01:12.904   632  1343 D CoreBackPreview: Window{e176d0 u0 com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@da7e13d, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+10-02 22:01:12.925   889   946 W Looper  : Slow dispatch took 61ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=android.view.accessibility.AccessibilityManager$$ExternalSyntheticLambda0@5faf21b m=0
+10-02 22:01:12.925   889   946 W Looper  : Slow delivery took 36ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.common.DisplayInsetsController$PerDisplay$DisplayWindowInsetsControllerImpl$$ExternalSyntheticLambda2@d7f7fb8 m=0
+10-02 22:01:12.926   632  1443 I ActivityManager: Force stopping com.ccs.pcbcreator appid=10150 user=0: finished inst
+10-02 22:01:12.926   889   946 W Looper  : Drained
+10-02 22:01:12.931  3379  3379 I app_process: System.exit called, status: 0
+10-02 22:01:12.960  1443  1443 I binder  : 632:1443 ioctl 400c620e 75af921aec returned -11
+10-02 22:01:12.931  3379  3379 I AndroidRuntime: VM exiting with result code 0.
+10-02 22:01:13.000   632  1443 E ActivityManager: Unable to freeze binder for 3400: -11
+10-02 22:01:13.002   632  1443 I ActivityManager: Killing 3400:com.ccs.pcbcreator/u0a150 (adj 0): stop com.ccs.pcbcreator due to finished inst
+10-02 22:01:13.006  1443  1443 I binder  : 632:1443 ioctl 400c620e 75af921aec returned -11
+10-02 22:01:13.044  3262  3262 I binder  : undelivered transaction 457917, process died.
+10-02 22:01:13.066   632   792 D WifiClientModeImpl[28163:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+10-02 22:01:13.068   632   792 D WifiDataStall: tx tput in kbps: 11000
+10-02 22:01:13.073   632   792 D WifiDataStall: rx tput in kbps: 11000
+10-02 22:01:13.074   632   792 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+10-02 22:01:13.084   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:13.084   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:13.084   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:13.084   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:13.089   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:13.089   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:13.089   632   792 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+10-02 22:01:13.089   632   792 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+10-02 22:01:13.090   632   792 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 139606847 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b8:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+10-02 22:01:13.090   632   792 D WifiScoreCard: txRate: 1 txSpeed: 1
+10-02 22:01:13.090   632   792 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1812612184 RSSI -50 txSpeed -1
+10-02 22:01:13.090   632   792 D WifiClientModeImpl[28163:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3046] from screen [on:0 period:-33689342] score=60
+10-02 22:01:13.124   632   681 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{196469204 u0 com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t817 f}}
+10-02 22:01:13.155   632   681 W ActivityTaskManager: Activity pause timeout for ActivityRecord{196469204 u0 com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t817 f}}
+10-02 22:01:13.168   632  3023 V ActivityManager: Got obituary of 3400:com.ccs.pcbcreator
+10-02 22:01:13.173  3262  3262 I binder  : undelivered TRANSACTION_COMPLETE
+10-02 22:01:13.173  3262  3262 I binder  : undelivered transaction 457964, process died.
+10-02 22:01:13.173  3262  3262 I binder  : undelivered transaction 457823, process died.
+10-02 22:01:13.169   632  1587 I ImeTracker: com.ccs.pcbcreator:ff6572f9: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+10-02 22:01:13.170   632  1587 I ImeTracker: com.ccs.pcbcreator:ff6572f9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-02 22:01:13.180   632   690 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10150/pid_3400
+10-02 22:01:13.181   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:13.198  1315  1315 D ViewRootImpl: Skipping stats log for color mode
+10-02 22:01:13.201   632   681 W ActivityManager: setHasOverlayUi called on unknown pid: 3400
+10-02 22:01:13.206  3517  3531 I HWUI    : Davey! duration=736ms; Flags=1, FrameTimelineVsyncId=162875, IntendedVsync=1158025889376, Vsync=1158375889362, InputEventId=0, HandleInputStart=1158407329801, AnimationStart=1158407341551, PerformTraversalsStart=1158407343760, DrawStart=1158608151885, FrameDeadline=1158042556042, FrameStartTime=1158390647093, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1158656735343, SyncStart=1158661341135, IssueDrawCommandsStart=1158662305468, SwapBuffers=1158700263718, FrameCompleted=1158767096510, DequeueBufferDuration=4625, QueueBufferDuration=2275375, GpuCompleted=1158767096510, SwapBuffersCompleted=1158729038052, DisplayPresentTime=0, CommandSubmissionCompleted=1158700263718, 
+10-02 22:01:13.217   422   422 I Zygote  : Process 3400 exited due to signal 9 (Killed)
+10-02 22:01:13.233   632  3076 I AppWidgetServiceImpl: startListening() 0
+10-02 22:01:13.300   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:13.300   632   843 D BackgroundInstallControlService: Package event received: 0
+10-02 22:01:13.307   889   946 W Looper  : Slow dispatch took 90ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda4@883a191 m=0
+10-02 22:01:13.307   889   946 W Looper  : Slow delivery took 36ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=null m=1
+10-02 22:01:13.309   889   946 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=294
+10-02 22:01:13.309   889   946 W Looper  : Drained
+10-02 22:01:13.334  1315  1315 D BaseDepthController: setSurface:
+10-02 22:01:13.334  1315  1315 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+10-02 22:01:13.334  1315  1315 D BaseDepthController: 	mBaseSurface: Surface(name=com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher)/@0x2b0fdd0
+10-02 22:01:13.596   213   213 I logd    : logdr: UID=2000 GID=2000 PID=3554 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-02 22:01:13.655  1315  1315 D StatsLog: LAUNCHER_ONRESUME
+10-02 22:01:14.031   889  2144 V WindowManagerShell: onTransitionReady(transaction=2714419345882)
+10-02 22:01:14.043   889   946 V WindowManagerShell: onTransitionReady (#273) android.os.BinderProxy@bff02cc: {id=273 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:01:14.043   889   946 V WindowManagerShell:         {m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x26c28f6 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:14.043   889   946 V WindowManagerShell:         {m=CLOSE f=NONE leash=Surface(name=Task=817)/@0xcc94f7 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:14.043   889   946 V WindowManagerShell:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0xa88df64 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}
+10-02 22:01:14.043   889   946 V WindowManagerShell:     ]}
+10-02 22:01:14.045   889   946 V WindowManagerShell: Playing animation for (#273) android.os.BinderProxy@bff02cc@0
+10-02 22:01:14.047   889   946 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+10-02 22:01:14.047   889   946 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=273 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x26c28f6 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=CLOSE f=NONE leash=Surface(name=Task=817)/@0xcc94f7 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},{m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0xa88df64 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}]}
+10-02 22:01:14.047   889   946 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6166764, appThread = android.app.IApplicationThread$Stub$Proxy@662adcd, debugName = QuickstepLaunchHome }}
+10-02 22:01:14.048   889   946 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6166764, appThread = android.app.IApplicationThread$Stub$Proxy@662adcd, debugName = QuickstepLaunchHome }}
+10-02 22:01:14.048   889   946 V WindowManagerShell:  Delegate animation for (#273) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6166764, appThread = android.app.IApplicationThread$Stub$Proxy@662adcd, debugName = QuickstepLaunchHome }
+10-02 22:01:14.067   632   678 V WindowManager: Sent Transition (#273) createdAt=10-02 22:01:12.614 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=817 effectiveUid=10151 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.ccs.pcbcreator.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} numActivities=0 lastActiveTime=1157611 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{788b1ed Task{537ef7d #817 type=standard A=10151:com.ccs.pcbcreator.test}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(204, 388 - 877, 1468) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 273 }
+10-02 22:01:14.067   632   678 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+10-02 22:01:14.067   632   678 V WindowManager:     info={id=273 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-02 22:01:14.067   632   678 V WindowManager:         {WCT{RemoteToken{14e1268 Task{b110f6b #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7c35d6f sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:14.067   632   678 V WindowManager:         {WCT{RemoteToken{788b1ed Task{537ef7d #817 type=standard A=10151:com.ccs.pcbcreator.test}}} m=CLOSE f=NONE leash=Surface(name=Task=817)/@0xd4c29ca sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0 taskParent=-1},
+10-02 22:01:14.067   632   678 V WindowManager:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{2b06e24 showWhenLocked=false})/@0xa87684e sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) epz=Point(1080, 1920) d=0}
+10-02 22:01:14.067   632   678 V WindowManager:     ]}
+10-02 22:01:14.118   632  1503 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=0 in void com.android.server.wm.ActivityClientController.activityIdle(android.os.IBinder, android.content.res.Configuration, boolean) for 366ms
+10-02 22:01:14.156   632   681 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=2 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 370ms
+10-02 22:01:14.168   889   946 V WindowManagerShell:  animated by com.android.wm.shell.transition.RemoteTransitionHandler@2383e5b
+10-02 22:01:14.168   889   946 W Looper  : Slow dispatch took 125ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@1a9de82 m=0
+10-02 22:01:14.168   889   946 W Looper  : Slow delivery took 63ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda4@1ab8993 m=0
+10-02 22:01:14.179   889   946 W Looper  : Drained
+10-02 22:01:14.185   632  3076 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=1 in void com.android.server.wm.WindowManagerService.reportSystemGestureExclusionChanged(com.android.server.wm.Session, android.view.IWindow, java.util.List) for 432ms

@@ -1,0 +1,19 @@
+App Bundle information
+------------
+Feature modules:
+	Feature module: base
+		File: assets/licenses/JTS-1.20.0-EDL.txt
+		File: assets/licenses/JTS-1.20.0-NOTICES.md
+		File: assets/licenses/JTS-1.20.0-OSGeo-BSD.txt
+		File: dex/classes.dex
+		File: res/drawable/ic_launcher_background.xml
+		File: res/drawable/ic_launcher_foreground.xml
+		File: res/mipmap-anydpi-v21/ic_launcher.xml
+		File: res/mipmap-anydpi-v21/ic_launcher_round.xml
+		File: res/mipmap-anydpi-v26/ic_launcher.xml
+		File: res/mipmap-anydpi-v26/ic_launcher_round.xml
+		File: res/xml/backup_rules.xml
+		File: res/xml/data_extraction_rules.xml
+		File: res/xml/locales_config.xml
+		File: root/META-INF/com/android/build/gradle/app-metadata.properties
+		File: root/META-INF/version-control-info.textproto

@@ -1,0 +1,67 @@
+[
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/Component.java",
+    "old": " public boolean bottom,locked;",
+    "new": " public boolean bottom,locked;\n /** Fit/procurement data for the base assembly; pads and copper remain even when not fitted. */\n public boolean fitted=true;\n public String manufacturer=\"\",mpn=\"\",supplier=\"\",supplierPartNumber=\"\",assemblyNotes=\"\";"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/Component.java",
+    "old": "c.locked=locked;c.pinNets",
+    "new": "c.locked=locked;c.fitted=fitted;c.manufacturer=manufacturer;c.mpn=mpn;c.supplier=supplier;c.supplierPartNumber=supplierPartNumber;c.assemblyNotes=assemblyNotes;c.pinNets"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/Project.java",
+    "old": " public final List<Part> customParts=new ArrayList<>();",
+    "new": " public final List<Part> customParts=new ArrayList<>();\n /** Assembly options share one board; the selected variant belongs to workspace navigation state. */\n public final List<AssemblyVariant> variants=new ArrayList<>();"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/Project.java",
+    "old": "p.customParts.addAll(customParts);",
+    "new": "p.customParts.addAll(customParts);for(AssemblyVariant variant:variants)p.variants.add(variant.copy());"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectContent.java",
+    "old": "        return true;\n    }\n    private static boolean stack",
+    "new": "        return AssemblyContent.same(a,b);\n    }\n    private static boolean stack"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectContent.java",
+    "old": "        return bytes+BusContent.heap(p);\n    }\n    static long stringBytes",
+    "new": "        return bytes+BusContent.heap(p)+AssemblyContent.heapBytes(p);\n    }\n    static long stringBytes"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectContent.java",
+    "old": "        return bytes+BusContent.serialized(p);\n    }\n    private static long layerRulesHeap",
+    "new": "        return bytes+BusContent.serialized(p)+AssemblyContent.serializedBytes(p);\n    }\n    private static long layerRulesHeap"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectValidator.java",
+    "old": "  limit(points,MAX_POINTS,\"polyline points\");",
+    "new": "  Assembly.validate(p,ids);int assemblyObjects=p.variants.size();for(AssemblyVariant variant:p.variants)assemblyObjects+=variant.overrides.size();limit(count+assemblyObjects,MAX_OBJECTS,\"objects\");\n  limit(points,MAX_POINTS,\"polyline points\");"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectCodec.java",
+    "old": "writeSchematicObjects(root,p);",
+    "new": "writeSchematicObjects(root,p);AssemblyCodec.write(root,p);"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectCodec.java",
+    "old": "  readSchematicObjects(root,p);",
+    "new": "  readSchematicObjects(root,p);AssemblyCodec.read(root,p);"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectCodec.java",
+    "old": "c.locked=bool(m,\"locked\");",
+    "new": "c.locked=bool(m,\"locked\");AssemblyCodec.readComponent(m,c);"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/ProjectCodec.java",
+    "old": "optional(result,\"sheetId\",c.sheetId);return result;",
+    "new": "optional(result,\"sheetId\",c.sheetId);AssemblyCodec.writeComponent(result,c);return result;"
+  },
+  {
+    "file": "core/src/main/java/com/ccs/pcbcreator/core/CircuitSimulator.java",
+    "old": "if(part.category.equals(\"Connector\"))continue;",
+    "new": "if(!c.fitted||part.category.equals(\"Connector\"))continue;"
+  }
+]

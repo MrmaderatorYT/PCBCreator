@@ -1,0 +1,2 @@
+
+The unchanged209 checkpoint AAB and universal minified APK have now passed the final four-workflow native release runner (110.341s). Installed instrumentation and production bytes were compared with the built artifacts. The independent test APK contains no app/core symbols in its release class; one separate debug seed supplies a known thermal fixture. See MINIFIED-RELEASE-QA.md for exact hashes, reproducible class filters and limits. This qualifies API36 emulator release behavior only; owner upload signing and the wider product/release gates remain open.

@@ -1,0 +1,86 @@
+Java 11 release-only source compiled WITHOUT app/core classpath.
+No app/core class symbols in all release test constant pools.
+Source SHA256 54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177
+MinifiedReleaseWorkflowTest$1.class
+major version: 55
+   #2 = Class              #4             // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest$1
+   #8 = Class              #10            // java/lang/Object
+  #14 = Class              #16            // androidx/test/espresso/matcher/ViewMatchers
+  #21 = Class              #22            // android/graphics/Rect
+  #25 = Class              #27            // android/view/View
+  #35 = Class              #37            // androidx/test/espresso/UiController
+  #39 = Class              #40            // androidx/test/espresso/ViewAction
+  #55 = Class              #56            // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest
+MinifiedReleaseWorkflowTest$Condition.class
+major version: 55
+   #1 = Class              #2             // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest$Condition
+   #3 = Class              #4             // java/lang/Object
+  #10 = Class              #11            // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest
+MinifiedReleaseWorkflowTest.class
+major version: 55
+     #2 = Class              #4           // java/lang/Object
+     #7 = Class              #8           // java/util/concurrent/CopyOnWriteArrayList
+    #11 = Class              #13          // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest
+    #20 = Class              #22          // androidx/test/platform/app/InstrumentationRegistry
+    #26 = Class              #28          // android/app/Instrumentation
+    #34 = Class              #36          // android/content/Context
+    #40 = Class              #42          // org/junit/Assert
+    #52 = Class              #54          // android/content/pm/ApplicationInfo
+    #69 = Class              #71          // android/app/UiAutomation
+    #79 = Class              #81          // android/content/pm/PackageManager
+    #90 = Class              #91          // android/content/Intent
+    #98 = Class              #100         // androidx/test/core/app/ActivityScenario
+   #142 = Class              #144         // android/os/SystemClock
+   #175 = Class              #177         // org/hamcrest/CoreMatchers
+   #181 = Class              #183         // androidx/test/espresso/matcher/ViewMatchers
+   #187 = Class              #189         // androidx/test/espresso/Espresso
+   #197 = Class              #199         // androidx/test/espresso/assertion/ViewAssertions
+   #203 = Class              #205         // androidx/test/espresso/ViewInteraction
+   #215 = Class              #217         // java/util/List
+   #242 = Class              #243         // android/widget/ListView
+   #249 = Class              #251         // androidx/test/espresso/matcher/RootMatchers
+   #305 = Class              #306         // androidx/test/espresso/ViewAction
+   #308 = Class              #310         // androidx/test/espresso/action/ViewActions
+   #358 = Class              #360         // java/lang/String
+   #442 = Class              #444         // androidx/test/espresso/DataInteraction
+   #640 = Class              #642         // java/lang/Integer
+   #666 = Class              #668         // android/view/accessibility/AccessibilityNodeInfo
+   #679 = Class              #681         // java/lang/CharSequence
+   #684 = Class              #686         // org/hamcrest/Matcher
+   #701 = Class              #702         // androidx/test/espresso/NoMatchingViewException
+   #709 = Class              #711         // java/util/regex/Pattern
+   #725 = Class              #727         // java/util/regex/Matcher
+   #738 = Class              #740         // java/lang/Double
+   #754 = Class              #755         // java/util/concurrent/TimeoutException
+   #756 = Class              #757         // java/lang/AssertionError
+   #767 = Class              #768         // androidx/test/espresso/action/GeneralClickAction
+   #770 = Class              #772         // androidx/test/espresso/action/Tap
+   #780 = Class              #782         // androidx/test/espresso/action/Press
+   #788 = Class              #789         // android/widget/EditText
+   #794 = Class              #795         // android/view/View
+   #796 = Class              #797         // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest$1
+   #806 = Class              #808         // com/ccs/pcbcreator/releaseqa/MinifiedReleaseWorkflowTest$Condition
+   #819 = Class              #820         // android/view/MotionEvent
+   #825 = Class              #826         // android/view/InputDevice
+   #846 = Class              #847         // android/view/KeyEvent
+   #848 = Class              #849         // android/view/KeyCharacterMap
+   #873 = Class              #875         // android/app/Activity
+   #879 = Class              #881         // android/content/res/Resources
+   #885 = Class              #887         // android/content/res/Configuration
+   #889 = Class              #890         // android/content/pm/ActivityInfo
+   #900 = Class              #902         // android/view/Window
+   #908 = Class              #909         // android/widget/TextView
+   #918 = Class              #920         // android/widget/ListAdapter
+   #956 = Class              #957         // android/widget/CheckBox
+  #1009 = Class              #1011        // android/os/LocaleList
+  #1015 = Class              #1017        // java/util/Locale
+  #1023 = Class              #1025        // android/view/accessibility/AccessibilityEvent
+  #1035 = Class              #1037        // java/util/Iterator
+  #1066 = Class              #1067        // "[Z"
+  #1070 = Class              #1071        // java/lang/Throwable
+  #1277 = Class              #1279        // java/lang/invoke/LambdaMetafactory
+  #1284 = Class              #1286        // java/lang/invoke/StringConcatFactory
+  #1289 = Class              #1290        // android/app/UiAutomation$OnAccessibilityEventListener
+  #1292 = Class              #1293        // androidx/test/core/app/ActivityScenario$ActivityAction
+  #1296 = Class              #1297        // java/lang/invoke/MethodHandles$Lookup
+  #1298 = Class              #1299        // java/lang/invoke/MethodHandles

@@ -1,0 +1,26 @@
+{
+  "source": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion",
+  "status": "QUALIFIED final400 explicit seed1 + minified advanced5/historical4; all failed runs retained",
+  "runner": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/tools/qualify-minified-ui.py",
+    "sha256": "b15568c7769e52ee9114359e93c3530293af2d0d4591fa29b49bab6147bfcd77"
+  },
+  "argsRequired": [
+    "aab and exact SHA",
+    "qa APK and exact SHA",
+    "test APK and exact SHA",
+    "debug seed APK and exact SHA",
+    "test source project",
+    "frozen production source project",
+    "explicit current emulator-5560 lease note"
+  ],
+  "scope": "One separate debug seed, then five advanced + four historical against one unchanged minified APK; all failures and provider bytes retained",
+  "never": [
+    "boot device",
+    "discover or access another serial",
+    "clear data",
+    "change system settings",
+    "edit production"
+  ],
+  "nativeQualification": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-400-final-proof.json"
+}

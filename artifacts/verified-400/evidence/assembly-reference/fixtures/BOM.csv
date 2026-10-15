@@ -1,0 +1,4 @@
+References,Value,Footprint,Description,Quantity,Manufacturer,MPN,Supplier,SupplierPartNumber,Fit,Notes,Variant,ReferenceListJSON
+"'@DNP","10k","resistor_0805","Resistor 0805","1","","","","","DNP","","Base assembly","[""@DNP""]"
+"'  =SUM(1,2) R	2 R
+3 R 1 R Ω R""4","10k","resistor_0805","Resistor 0805","6","","","","","FITTED","","Base assembly","[""  =SUM(1,2)"",""R\t2"",""R\n3"",""R 1"",""R Ω"",""R\""4""]"

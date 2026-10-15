@@ -1,0 +1,15 @@
+Checked UTC: 2026-10-02T15:45:17.008522+00:00
+PASS native DRC low-class-pass: []
+PASS native DRC class-width-fail: ['track_width']
+PASS native DRC class-drill-fail: ['drill_out_of_range']
+PASS native DRC class-edge-fail: ['copper_edge_clearance']
+PASS native DRC pair-clearance-fail: ['clearance']
+PASS native DRC pair-clearance-pass: []
+PASS native KiCad: 4 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS native KiCad: 6 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS native KiCad: 8 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+PASS native KiCad: 32 copper layers, complete physical ordinals, through PTH/via, top-only SMD, NPTH void and two outer masks
+Checked UTC: 2026-10-02T15:45:16.971507+00:00
+PASS: 62 independent CAM files parsed without syntax warnings
+
+Native manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/layer-stack-native/checked-ccnqx9i0/manifest.json

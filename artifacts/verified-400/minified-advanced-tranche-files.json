@@ -1,0 +1,56 @@
+{
+  "source": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion",
+  "status": "QUALIFIED final400 minified: advanced5 PASS146.732s + historical4 PASS77.246s + separate debugseed1 PASS0.023s; all source/byte/provider invariants PASS",
+  "ownFiles": [
+    {
+      "file": "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/MinifiedAdvancedWorkflowTest.java",
+      "bytes": 44126,
+      "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+    },
+    {
+      "file": "app/src/androidTest/java/com/ccs/pcbcreator/releaseqa/SavedKiCadZipEvidence.java",
+      "bytes": 11936,
+      "sha256": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3"
+    },
+    {
+      "file": "tools/compile-release-ui-tests.py",
+      "bytes": 10082,
+      "sha256": "81c79f59c4d80bfb327822cbdb568ca6f27f4e567fba195287345881fbcd94f7"
+    },
+    {
+      "file": "docs/MINIFIED-ADVANCED-RELEASE-QA.md",
+      "bytes": 20431,
+      "sha256": "014c8bd37dfcea564992f4795ffd82e0b85371a09e70e884e12e432ee5374645"
+    }
+  ],
+  "nativeTestCount": 5,
+  "requiredInstrumentationArgument": "expected_release_sha256",
+  "productionChanges": [],
+  "historicalClassUnchanged": "MinifiedReleaseWorkflowTest.java",
+  "compileProof": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/build/minified-advanced-proof/compile-proof.json",
+  "symbolAudit": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/build/minified-advanced-proof/compiled-symbol-audit.txt",
+  "hostVerifierLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/build/minified-advanced-proof/zip-host-verifier.log",
+  "deviceAccess": "Only explicit leased emulator5560; lease returned to Root; left running; no further access",
+  "hostVerifierCases": {
+    "valid": 1,
+    "rejected": 8,
+    "includes": "captured file / provider byte-array identity mismatch"
+  },
+  "historicalIsolatedBuildOnly": {
+    "buildLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/build-advanced-androidtest-correlation.log",
+    "testApk": {
+      "file": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1674758,
+      "sha256": "e5b5fa8b6e23853d51b882b7ee4c123cdab50b166250513ac7f27b236a3fe236"
+    },
+    "sourceSnapshot": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/build/minified-advanced-proof/source-build-snapshot.json"
+  },
+  "testApk": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug-androidTest-fixture-repair4.apk",
+    "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97",
+    "bytes": 1719791
+  },
+  "nativeQualification": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-400-final-proof.json",
+  "nativeHistoricalRerunCount": 4,
+  "separateDebugSeedCount": 1
+}

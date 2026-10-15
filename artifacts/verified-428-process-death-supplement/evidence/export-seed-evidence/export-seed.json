@@ -1,0 +1,14 @@
+{
+  "phase": "export-seed",
+  "nonce": "7ff5b9cbf0274a10",
+  "pid": 2301,
+  "name": "Process death 7ff5b9cbf0274a10",
+  "uptimeMillis": 96232,
+  "preparedExport": {
+    "file": "export-4ead39a3-8b2d-4c96-9293-b8efc2cf7cc0.bin",
+    "name": "Process death 7ff5b9cbf0274a10-kicad.zip",
+    "mime": "application\/zip",
+    "bytes": 4196,
+    "sha256": "91484422f86356395c73058de59d206a322f76410306ed05ef70438f327dd82f"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "checkedUtc": "2026-10-02T11:39:56.992207+00:00",
+  "developmentVersion": "0.1.0-dev",
+  "coreTests": 134,
+  "nativeTargetedChecks": 35,
+  "androidApi": 36,
+  "releaseStatus": "unsigned development checkpoint; full qualification remains open",
+  "artifacts": {
+    "PCBCreator-unsigned-release.aab": {
+      "bytes": 525140,
+      "sha256": "60c72b347594b1107dc7f96497f023c62bc8b19a8fa031d1d996261cfa0f6958"
+    },
+    "PCBCreator-debug.apk": {
+      "bytes": 975747,
+      "sha256": "881451523b4b8a4b5b8a46f717faf21e256425e5bebb6e6d8b452a48fd60f74f"
+    },
+    "PCBCreator-android-test.apk": {
+      "bytes": 1563241,
+      "sha256": "c65957280ce8c85beeec703f827621d6c98b90b47b45b1a5ba90928c47784965"
+    }
+  }
+}

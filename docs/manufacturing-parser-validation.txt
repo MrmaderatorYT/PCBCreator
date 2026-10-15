@@ -1,0 +1,19 @@
+Checked UTC: 2026-10-02T16:44:17.948158+00:00
+Python: 3.14.7
+Gerbonara: 1.5.0
+openjdk version "23.0.1" 2024-10-15
+OpenJDK Runtime Environment (build 23.0.1+11-39)
+OpenJDK 64-Bit Server VM (build 23.0.1+11-39, mixed mode, sharing)
+JTS 1.20.0 SHA256: 6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf
+Source manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/manufacturing-validation/checked-oxpwh9m0/source-manifest.json
+
+demo: top-copper.gtl=13 objects, bottom-copper.gbl=6 objects, top-mask.gts=6 objects, bottom-mask.gbs=6 objects, top-silk.gto=53 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=6 objects, nonplated-drill.drl=0 objects
+library: top-copper.gtl=142 objects, bottom-copper.gbl=151 objects, top-mask.gts=142 objects, bottom-mask.gbs=151 objects, top-silk.gto=253 objects, bottom-silk.gbo=269 objects, board-outline.gm1=4 objects, plated-drill.drl=140 objects, nonplated-drill.drl=0 objects
+npth: top-copper.gtl=13 objects, bottom-copper.gbl=6 objects, top-mask.gts=8 objects, bottom-mask.gbs=8 objects, top-silk.gto=53 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=6 objects, nonplated-drill.drl=2 objects
+outline: top-copper.gtl=6 objects, bottom-copper.gbl=1 objects, top-mask.gts=3 objects, bottom-mask.gbs=2 objects, top-silk.gto=15 objects, bottom-silk.gbo=0 objects, board-outline.gm1=13 objects, plated-drill.drl=1 objects, nonplated-drill.drl=1 objects
+rotated: top-copper.gtl=0 objects, bottom-copper.gbl=2 objects, top-mask.gts=0 objects, bottom-mask.gbs=2 objects, top-silk.gto=0 objects, bottom-silk.gbo=97 objects, board-outline.gm1=4 objects, plated-drill.drl=0 objects, nonplated-drill.drl=0 objects
+thermal: top-copper.gtl=24 objects, bottom-copper.gbl=3 objects, top-mask.gts=6 objects, bottom-mask.gbs=4 objects, top-silk.gto=31 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=3 objects, nonplated-drill.drl=1 objects
+via: top-copper.gtl=14 objects, bottom-copper.gbl=7 objects, top-mask.gts=7 objects, bottom-mask.gbs=7 objects, top-silk.gto=53 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=7 objects, nonplated-drill.drl=0 objects
+zone: top-copper.gtl=10 objects, bottom-copper.gbl=12 objects, top-mask.gts=7 objects, bottom-mask.gbs=7 objects, top-silk.gto=53 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=6 objects, nonplated-drill.drl=1 objects
+zone-islands: top-copper.gtl=12 objects, bottom-copper.gbl=7 objects, top-mask.gts=7 objects, bottom-mask.gbs=7 objects, top-silk.gto=46 objects, bottom-silk.gbo=0 objects, board-outline.gm1=4 objects, plated-drill.drl=6 objects, nonplated-drill.drl=1 objects
+PASS: 81 Gerber/Excellon files, X2 roles/polarities, exact exterior and milled-cutout profiles, concave material/cutout copper margins and SVG topology, PTH/NPTH coordinates/plating/diameters, NPTH mask and SVG geometry without copper annuli, solid-zone clear cutouts, independently sampled split islands/clearance gaps and foreign-copper restoration, four thermal spokes/gaps for rotated rect/circle/obround pads and vias, nominal spoke widths, cached KiCad thermal geometry, mirrored rotated SMD pad geometry, via alignment, all 28 nominal footprints, SVG/XML, netlist/JSON and CSV structure. No parser syntax warnings.

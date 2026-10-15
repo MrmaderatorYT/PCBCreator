@@ -1,0 +1,1054 @@
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.BoardContourWorkflowTest:
+INSTRUMENTATION_STATUS: test=selfIntersectionRetainsDraftAndNeverChangesHistory
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=selfIntersectionRetainsDraftAndNeverChangesHistory
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cancellingPendingValidationRevokesItsPublicationGuard
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stack=androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@4ba1fad, window-token=android.view.ViewRootImpl$W@4ba1fad, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.vertices(BoardContourWorkflowTest.java:211)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.cancellingPendingValidationRevokesItsPublicationGuard(BoardContourWorkflowTest.java:153)
+
+INSTRUMENTATION_STATUS: stream=
+Error in cancellingPendingValidationRevokesItsPublicationGuard(com.ccs.pcbcreator.BoardContourWorkflowTest):
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@4ba1fad, window-token=android.view.ViewRootImpl$W@4ba1fad, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.vertices(BoardContourWorkflowTest.java:211)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.cancellingPendingValidationRevokesItsPublicationGuard(BoardContourWorkflowTest.java:153)
+
+INSTRUMENTATION_STATUS: test=cancellingPendingValidationRevokesItsPublicationGuard
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=addThenDeleteCutoutUsesStableIdentityAndUndoRestoresMaterialVoid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=addThenDeleteCutoutUsesStableIdentityAndUndoRestoresMaterialVoid
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=concaveOutlinePreservesCutoutSurvivesRecreationAndUndoesOnce
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.BoardContourWorkflowTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=concaveOutlinePreservesCutoutSurvivesRecreationAndUndoesOnce
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.MainActivityWorkflowTest:
+INSTRUMENTATION_STATUS: test=createPlaceConnectEditUndoRedoAndRecreate
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=createPlaceConnectEditUndoRedoAndRecreate
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=authoredLibrarySaveEditPlacementUndoAndBackupKeepEmbeddedDefinition
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=authoredLibrarySaveEditPlacementUndoAndBackupKeepEmbeddedDefinition
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=nativeLayerTransitionRejectsOtherNetViaWithoutPartialTrackOrLayerChange
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=nativeLayerTransitionRejectsOtherNetViaWithoutPartialTrackOrLayerChange
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=providerReadRejectsMissingAndOversizedStreams
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=providerReadRejectsMissingAndOversizedStreams
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=rejectedNativeRoutePreservesDraftAndDoesNotCreateHistory
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=rejectedNativeRoutePreservesDraftAndDoesNotCreateHistory
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=asynchronousRatsnestKeepsNewestDocumentAndReleasesItsWorker
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=asynchronousRatsnestKeepsNewestDocumentAndReleasesItsWorker
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=malformedUtf8ImportFailsWithoutReplacingDocumentText
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=malformedUtf8ImportFailsWithoutReplacingDocumentText
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=atomicRepositoryRetainsValidDocumentAndSkipsCorruptFiles
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.MainActivityWorkflowTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=atomicRepositoryRetainsValidDocumentAndSkipsCorruptFiles
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.NativePerformanceTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.NativePerformanceTest:
+INSTRUMENTATION_STATUS: test=measureArtTransactionsAndLargeBoardFrames
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.NativePerformanceTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=measureArtTransactionsAndLargeBoardFrames
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.SchematicWorkflowTest:
+INSTRUMENTATION_STATUS: test=createChildPlaceComponentRecreateAndUndoKeepSheetIdentity
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=createChildPlaceComponentRecreateAndUndoKeepSheetIdentity
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=wireInspectorRetainsRejectedDraftAndRenamesLocalScopeWithCopper
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wireInspectorRetainsRejectedDraftAndRenamesLocalScopeWithCopper
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=thermalPropertiesRejectInvalidDraftRetainFormAndPersistValidSettings
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=thermalPropertiesRejectInvalidDraftRetainFormAndPersistValidSettings
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=parentChildWizardJoinsChosenPinsOnlyAfterFinalApplyAndUndoSeparates
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=parentChildWizardJoinsChosenPinsOnlyAfterFinalApplyAndUndoSeparates
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=junctionSplitAndTerminalWireAreSingleUndoTransactions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.SchematicWorkflowTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=junctionSplitAndTerminalWireAreSingleUndoTransactions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.BoardCanvasSheetTest:
+INSTRUMENTATION_STATUS: test=everyPageViewportSurvivesPcbModeAndParcelableRecreation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everyPageViewportSurvivesPcbModeAndParcelableRecreation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=junctionTerminalOwnsItsWireAndPortGesturesAndDrawnEndpoint
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=junctionTerminalOwnsItsWireAndPortGesturesAndDrawnEndpoint
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=draggingASelectedJunctionEmitsOneMoveWithoutChangingTheProjection
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=draggingASelectedJunctionEmitsOneMoveWithoutChangingTheProjection
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=aJunctionAnchoredLocalPortIsRenderedAndSelectable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=aJunctionAnchoredLocalPortIsRenderedAndSelectable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=schematicSelectsOnlyTheCurrentPageWhilePcbIncludesEveryPage
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=schematicSelectsOnlyTheCurrentPageWhilePcbIncludesEveryPage
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=fitExcludesRemoteSymbolsFromAnotherPage
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasSheetTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=fitExcludesRemoteSymbolsFromAnotherPage
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.BoardCanvasTest:
+INSTRUMENTATION_STATUS: test=pinchAndTwoFingerPanPreserveTheFocalPointWithoutEditing
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=pinchAndTwoFingerPanPreserveTheFocalPointWithoutEditing
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=customDefinitionUsesAuthoredBodyAndPinGeometryAfterReplacement
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=customDefinitionUsesAuthoredBodyAndPinGeometryAfterReplacement
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=wireWithoutStoredPointsIsRenderedAndSelectable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wireWithoutStoredPointsIsRenderedAndSelectable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=placementTapUsesConfiguredGrid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=placementTapUsesConfiguredGrid
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=distantCustomPadRemainsVisibleAndSelectableWhenItsBodyIsOffScreen
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=distantCustomPadRemainsVisibleAndSelectableWhenItsBodyIsOffScreen
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=selectedDragCommitsOnceWithoutMutatingDocument
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=selectedDragCommitsOnceWithoutMutatingDocument
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=wireHitGeometryFollowsAuthoritativePinPositions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wireHitGeometryFollowsAuthoritativePinPositions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=zoomKeepsViewportCenterAndFitIncludesBoard
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=zoomKeepsViewportCenterAndFitIncludesBoard
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=namedPortToolUsesPinIdentityAndSelectionFollowsRotation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=namedPortToolUsesPinIdentityAndSelectionFollowsRotation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=invalidAndStaleFillCannotRetainPreviouslyVisibleCopper
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=invalidAndStaleFillCannotRetainPreviouslyVisibleCopper
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=wireTapDispatchesLogicalPinIdentity
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wireTapDispatchesLogicalPinIdentity
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=bottomSilkscreenUsesMirroredManufacturingStrokesAndHitBounds
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=bottomSilkscreenUsesMirroredManufacturingStrokesAndHitBounds
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=modeViewportsAndParcelRestorePreserveWorldCenterAcrossSizeChanges
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=modeViewportsAndParcelRestorePreserveWorldCenterAcrossSizeChanges
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=certifiedZoneUsesEvenOddClearanceVoidsAndPersistsBetweenModes
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=certifiedZoneUsesEvenOddClearanceVoidsAndPersistsBetweenModes
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=mechanicalHoleIsAnExactDrilledVoidAndSelectableInsideFootprint
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=mechanicalHoleIsAnExactDrilledVoidAndSelectableInsideFootprint
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cancelledDragDoesNotCommit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=cancelledDragDoesNotCommit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=diodeAndLedSymbolOrientTheirCathodeTowardTheCathodePin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=diodeAndLedSymbolOrientTheirCathodeTowardTheCathodePin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=routeTapSnapsExactlyToRotatedBottomPad
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=routeTapSnapsExactlyToRotatedBottomPad
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasThermalTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.BoardCanvasThermalTest:
+INSTRUMENTATION_STATUS: test=arbitraryAngleBottomThermalKeepsItsHolesAfterModeAndLayerChanges
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasThermalTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=arbitraryAngleBottomThermalKeepsItsHolesAfterModeAndLayerChanges
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasThermalTest
+INSTRUMENTATION_STATUS: current=44
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=circularThermalShowsFourCopperSpokesAndFourTransparentSectors
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardCanvasThermalTest
+INSTRUMENTATION_STATUS: current=44
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=circularThermalShowsFourCopperSpokesAndFourTransparentSectors
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=45
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.BoardOutlineCanvasTest:
+INSTRUMENTATION_STATUS: test=previewCutoutHasARealLaminateWallRatherThanAPaintedSurfaceMark
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=45
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=previewCutoutHasARealLaminateWallRatherThanAPaintedSurfaceMark
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=46
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=bottomPreviewMirrorsMaterialAndRetainsTheSamePhysicalVoids
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=46
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=bottomPreviewMirrorsMaterialAndRetainsTheSamePhysicalVoids
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=47
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=topPreviewKeepsBothMilledVoidsTransparent
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=47
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=topPreviewKeepsBothMilledVoidsTransparent
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=48
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pcbMaterialExcludesTheConcaveNotchAndMechanicalCutout
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=48
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=pcbMaterialExcludesTheConcaveNotchAndMechanicalCutout
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=49
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pcbFitUsesActualMaterialAndRetainsInvalidCopperForRepair
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=49
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=pcbFitUsesActualMaterialAndRetainsInvalidCopperForRepair
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=50
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=snapshotReplacementRebuildsTheCachedMaterialAndLegacyRectangle
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.BoardOutlineCanvasTest
+INSTRUMENTATION_STATUS: current=50
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=snapshotReplacementRebuildsTheCachedMaterialAndLegacyRectangle
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=51
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.LibraryEditorDialogTest:
+INSTRUMENTATION_STATUS: test=editRetainsIdentityAndCancelLeavesOriginalGeometry
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=51
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=editRetainsIdentityAndCancelLeavesOriginalGeometry
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=52
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=rowRejectsDuplicateNumbersAndImpossibleDrillThenUpdatesBothIdentities
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=52
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=rowRejectsDuplicateNumbersAndImpossibleDrillThenUpdatesBothIdentities
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=53
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=rejectedControllerTransactionDoesNotDismissOrCommitTwice
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=53
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=rejectedControllerTransactionDoesNotDismissOrCommitTwice
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=54
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=invalidBodyAndPrefixRemainOpenUntilCorrected
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=54
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=invalidBodyAndPrefixRemainOpenUntilCorrected
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=55
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=blankDefinitionSavesValidTwoTerminalPartOnce
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=55
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=blankDefinitionSavesValidTwoTerminalPartOnce
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=56
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cloneGetsFreshIdentityAndLeavesBuiltinUntouched
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorDialogTest
+INSTRUMENTATION_STATUS: current=56
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=cloneGetsFreshIdentityAndLeavesBuiltinUntouched
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorResponsiveTest
+INSTRUMENTATION_STATUS: current=57
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.ui.LibraryEditorResponsiveTest:
+INSTRUMENTATION_STATUS: test=perAppUkrainianSurvivesRecreationAndNamesTheSavedDefinition
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorResponsiveTest
+INSTRUMENTATION_STATUS: current=57
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=perAppUkrainianSurvivesRecreationAndNamesTheSavedDefinition
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorResponsiveTest
+INSTRUMENTATION_STATUS: current=58
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=landscapeWithLargeFontsKeepsBothValidationFootersAndPreviewReachable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.ui.LibraryEditorResponsiveTest
+INSTRUMENTATION_STATUS: current=58
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=landscapeWithLargeFontsKeepsBothValidationFootersAndPreviewReachable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=59
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+com.ccs.pcbcreator.workspace.SchematicMovesControllerTest:
+INSTRUMENTATION_STATUS: test=cancellingFinalReviewChangesNeitherDocumentNorActivePage
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=59
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=cancellingFinalReviewChangesNeitherDocumentNorActivePage
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=60
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=60
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stack=androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@8ff2e40, window-token=android.view.ViewRootImpl$W@8ff2e40, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:7)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:13)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.displayDataMatcher(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction.makeTargetMatcher(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction.perform(DataInteraction.java:1)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.target(SchematicMovesControllerTest.java:133)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination(SchematicMovesControllerTest.java:51)
+
+INSTRUMENTATION_STATUS: stream=
+Error in choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination(com.ccs.pcbcreator.workspace.SchematicMovesControllerTest):
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@8ff2e40, window-token=android.view.ViewRootImpl$W@8ff2e40, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:7)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:13)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.displayDataMatcher(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction.makeTargetMatcher(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction.perform(DataInteraction.java:1)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.target(SchematicMovesControllerTest.java:133)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination(SchematicMovesControllerTest.java:51)
+
+INSTRUMENTATION_STATUS: test=choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=61
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=invalidParentChildTransferReportsPreflightErrorWithoutCallingEdit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.ccs.pcbcreator.workspace.SchematicMovesControllerTest
+INSTRUMENTATION_STATUS: current=61
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=61
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=invalidParentChildTransferReportsPreflightErrorWithoutCallingEdit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 231.434
+There were 2 failures:
+1) cancellingPendingValidationRevokesItsPublicationGuard(com.ccs.pcbcreator.BoardContourWorkflowTest)
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@4ba1fad, window-token=android.view.ViewRootImpl$W@4ba1fad, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.vertices(BoardContourWorkflowTest.java:211)
+	at com.ccs.pcbcreator.BoardContourWorkflowTest.cancellingPendingValidationRevokesItsPublicationGuard(BoardContourWorkflowTest.java:153)
+2) choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination(com.ccs.pcbcreator.workspace.SchematicMovesControllerTest)
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@8ff2e40, window-token=android.view.ViewRootImpl$W@8ff2e40, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=1920, has-focus=false, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x103030e
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=2}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1960)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:2)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:1)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:4)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:5)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:8)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:11)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:8)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher$1.apply(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:7)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.<init>(DataInteraction.java:13)
+	at androidx.test.espresso.DataInteraction$DisplayDataMatcher.displayDataMatcher(DataInteraction.java:1)
+	at androidx.test.espresso.DataInteraction.makeTargetMatcher(DataInteraction.java:2)
+	at androidx.test.espresso.DataInteraction.perform(DataInteraction.java:1)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.target(SchematicMovesControllerTest.java:133)
+	at com.ccs.pcbcreator.workspace.SchematicMovesControllerTest.choosingAndReviewingALocalJoinCommitsOneEditThenActivatesDestination(SchematicMovesControllerTest.java:51)
+
+FAILURES!!!
+Tests run: 61,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

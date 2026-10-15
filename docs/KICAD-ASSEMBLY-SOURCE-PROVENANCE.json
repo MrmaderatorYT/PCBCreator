@@ -1,0 +1,75 @@
+{
+  "officialTag": "10.0.6",
+  "formatFacts": {
+    "pcbVersion": 20260206,
+    "schematicVersion": 20260306,
+    "symbolVariants": "instances/project/path/variant",
+    "footprintVariants": "footprint/variant",
+    "projectRoster": "schematic.variants",
+    "boardRoster": "kicad_pcb/variants/variant"
+  },
+  "sourceRecords": [
+    {
+      "path": "eeschema/schematic_settings.cpp",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/eeschema/schematic_settings.cpp",
+      "bytes": 14884,
+      "sha256": "2ae67ef1f5675ed7619396b1ec05454d96eccb6e1081b97920acb1406fee40cb"
+    },
+    {
+      "path": "eeschema/schematic_settings.h",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/eeschema/schematic_settings.h",
+      "bytes": 5094,
+      "sha256": "1eb5665c5e1e4966d13a73645045f5a28a9d9602139041f8bdd3e1b01d5d96e6"
+    },
+    {
+      "path": "qa/data/cli/variants/variants.kicad_pro",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/qa/data/cli/variants/variants.kicad_pro",
+      "bytes": 17909,
+      "sha256": "73cdb7558d7f81e381989dd58a6c5d4fe81f56d02ee506f2ba58065719441d93"
+    },
+    {
+      "path": "qa/data/cli/variants/variants.kicad_sch",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/qa/data/cli/variants/variants.kicad_sch",
+      "bytes": 226641,
+      "sha256": "99501361651825006e68ae90bb38ae220ac3921ed3f5bc043c92779bf6e36944"
+    },
+    {
+      "path": "qa/data/cli/variants/variants_v1.bom.csv",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/qa/data/cli/variants/variants_v1.bom.csv",
+      "bytes": 735,
+      "sha256": "8c5ee01f75423c26fec4722260ed59656ce27e2a6b4f41985d033610a36844f5"
+    },
+    {
+      "path": "qa/tests/eeschema/test_issue24858_variant_persistence.cpp",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/qa/tests/eeschema/test_issue24858_variant_persistence.cpp",
+      "bytes": 8100,
+      "sha256": "be88a05f3580e3765d1190490f0479301275b604fbf787415d20479333cde4bc"
+    },
+    {
+      "path": "qa/data/pcbnew/variant_test/variant_test.kicad_pcb",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/qa/data/pcbnew/variant_test/variant_test.kicad_pcb",
+      "bytes": 23322,
+      "sha256": "d5b8c10e6b76bd93cef75ba05fda720e1339f7ebd7b5d9a116e51a1045ccb73c"
+    },
+    {
+      "path": "pcbnew/pcb_io/kicad_sexpr/pcb_io_kicad_sexpr.h",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/pcbnew/pcb_io/kicad_sexpr/pcb_io_kicad_sexpr.h",
+      "bytes": 26254,
+      "sha256": "dadd8f8c3e9f7a43fff09ff377e8f7004d750a0d79655ddcdd0550c5d9614233"
+    },
+    {
+      "path": "eeschema/sch_io/kicad_sexpr/sch_io_kicad_sexpr.h",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/eeschema/sch_io/kicad_sexpr/sch_io_kicad_sexpr.h",
+      "bytes": 8855,
+      "sha256": "24f6d21f67833acd2d7b24723071b23a225f266e607d068aee9bddc0aba530c9"
+    },
+    {
+      "path": "eeschema/sch_file_versions.h",
+      "url": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0.6/eeschema/sch_file_versions.h",
+      "bytes": 9378,
+      "sha256": "34bb69b1c191a855ecb03494e320e48dbbe084d4a36e784f62c01e2de3ac3008"
+    }
+  ],
+  "portableCliLicense": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/tools/kicad-10.0.6-LICENSE.GPLv3",
+  "portableCliProvenance": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/tools/kicad-validation-provenance.json"
+}

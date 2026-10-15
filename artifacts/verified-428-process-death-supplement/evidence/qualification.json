@@ -1,0 +1,354 @@
+{
+  "status": "TWO_ACTUAL_PROCESS_DEATHS_AND_TWO_NATIVE_COLD_VERIFICATIONS_PASS",
+  "startedUtc": "2026-10-13T22:52:25.706531+00:00",
+  "serial": "emulator-5560",
+  "nonce": "7ff5b9cbf0274a10",
+  "leaseNote": "Root exclusive private emulator5560; production428 source frozen; repaired selector2 test c8fa575c; no other device, settings, app-data clearing, or concurrent instrumentation",
+  "sourceManifestSha256": "82164b6f34c964b3350874c36bb7653f975dbbe69dc465e47d22daa8ddf1e79e",
+  "frozenQa": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/PCBCreator-minified-428-qa.apk",
+    "bytes": 443809,
+    "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+  },
+  "frozenTest": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/selector-repair2/app-debug-androidTest.apk",
+    "bytes": 1727770,
+    "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+  },
+  "phases": [
+    {
+      "phase": "saved-seed",
+      "status": "POSITIVE_READY_THEN_HOST_CONFIRMED_PROCESS_DEATH",
+      "killedPid": 2040
+    },
+    {
+      "phase": "saved-verify",
+      "status": "ONE_NATIVE_COLD_VERIFICATION_PASS",
+      "newPid": 2217
+    },
+    {
+      "phase": "export-seed",
+      "status": "POSITIVE_READY_THEN_HOST_CONFIRMED_PROCESS_DEATH",
+      "killedPid": 2301
+    },
+    {
+      "phase": "export-verify",
+      "status": "ONE_NATIVE_COLD_VERIFICATION_PASS",
+      "newPid": 2440
+    }
+  ],
+  "scope": "Two Android force-stop deaths; saved public document and committed export spool/restarted picker; no power-loss, LMK or provider-write claim",
+  "installedBefore": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-app.apk",
+      "bytes": 443809,
+      "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-test.apk",
+      "bytes": 1727770,
+      "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+    }
+  ],
+  "installedAfter": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-app.apk",
+      "bytes": 443809,
+      "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-test.apk",
+      "bytes": 1727770,
+      "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+    }
+  ],
+  "sourceUnchanged": true,
+  "finishedUtc": "2026-10-13T22:53:52.478633+00:00",
+  "evidenceFiles": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/NativeProcessDeathProbe.java",
+      "bytes": 17313,
+      "sha256": "4617af46f87961d27973919d225cfb29da77d0b113de80e060296255b6f1c902"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-app-path.log",
+      "bytes": 98,
+      "sha256": "3766faa588de15cdedf72a297a1b615f0ce58780d73a905e1699f59ebe11219d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-app-pull.log",
+      "bytes": 152,
+      "sha256": "fb927047956fe51b5afa937f5d6ac4973702808e6c33aa53381c1eb4a76628ed"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-app.apk",
+      "bytes": 443809,
+      "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-test-path.log",
+      "bytes": 103,
+      "sha256": "7b245b03f14a4014384422249ba3ff150d1c351b2d77f2e5d5f4d5a7a5b0ed41"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-test-pull.log",
+      "bytes": 158,
+      "sha256": "96615cdfcd87c5de0e7a5b05bb035b7d5c31881a93d872e9f05f6e0da8063bdd"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/after-test.apk",
+      "bytes": 1727770,
+      "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-app-path.log",
+      "bytes": 98,
+      "sha256": "3766faa588de15cdedf72a297a1b615f0ce58780d73a905e1699f59ebe11219d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-app-pull.log",
+      "bytes": 153,
+      "sha256": "a950ba0950ed94f63c9120799cc0affb8474a0b01f1fbbf867d237b792b44af2"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-app.apk",
+      "bytes": 443809,
+      "sha256": "d225e4d1ff5c2e43df302ef38c70da9f72f345e0055b224b5b35b45b515ab287"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-test-path.log",
+      "bytes": 103,
+      "sha256": "7b245b03f14a4014384422249ba3ff150d1c351b2d77f2e5d5f4d5a7a5b0ed41"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-test-pull.log",
+      "bytes": 159,
+      "sha256": "a9240a270a3508d621ce8bb681368050b97617209db75ff16c09744cb9eb040d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/before-test.apk",
+      "bytes": 1727770,
+      "sha256": "c8fa575c64d1caf0febbeefadda301ef2d3cb8aba489fc4ef67c558fd399f04f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/clear-owned-device-log.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/commands.json",
+      "bytes": 29256,
+      "sha256": "9bc72a16af7c03aae8b901d9c53d933525cb7ec0c46a4488ff720650667f086d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/device-sdk.log",
+      "bytes": 3,
+      "sha256": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/device-state.log",
+      "bytes": 7,
+      "sha256": "c98373c1abef78070f6beef6b4ae4fbf3de348dac280195c7f93441920584af9"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-capture-before.log",
+      "bytes": 141,
+      "sha256": "86b584b89348b24362774acb3dabe8c0740ab917c0d895b46b22e84d7acb7ce3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/export-seed.json",
+      "bytes": 422,
+      "sha256": "d9d6c4a477cddecdc14a8786a7451b8c45cbf44f93a8950e987d35b3f2925276"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/export-seed.png",
+      "bytes": 76569,
+      "sha256": "706140536ca5732e919228b70e644fc709fcbe94663decc8e863972553d76cb5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/saved-seed.json",
+      "bytes": 211,
+      "sha256": "a42ea759a25fddfb85f469b6ebb3a2a7eb753c7002c8321940543993e0099bbc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/saved-seed.png",
+      "bytes": 115297,
+      "sha256": "118ade55a4a63a2d7a75502ba2ce0b3a02a012aef884dd702d9a08a89b0e478e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/saved-verify.json",
+      "bytes": 213,
+      "sha256": "732d0c7a005b1eea672f63e469e7f8584ae72e73e96f0cd9d30beb11f36ea835"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-evidence/saved-verify.png",
+      "bytes": 128255,
+      "sha256": "0571f84a028287aaa3233e3c676539cdfffac9cfa101b0f13643bda8dbbe33c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-force-stop.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-pid-after.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-pid-before.log",
+      "bytes": 5,
+      "sha256": "259294317f7c2bfd8880917634383f40379328084a54a4415f1f5652e874a18c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed-ready-log.log",
+      "bytes": 217,
+      "sha256": "1fc3763d0c73de35319ac6ec5ed3717ac53dffce4d5831ca7080674383bb493e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-seed.log",
+      "bytes": 128,
+      "sha256": "95a7906433b372b2cd16df1cc80c587211e018fee4d9db5f440c5fcefa38cb79"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-capture-after.log",
+      "bytes": 141,
+      "sha256": "ce2fadfbdc444085dd3028d27ab55c489e51f257796d69f74b80b65b8396297b"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/export-seed.json",
+      "bytes": 422,
+      "sha256": "d9d6c4a477cddecdc14a8786a7451b8c45cbf44f93a8950e987d35b3f2925276"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/export-seed.png",
+      "bytes": 76569,
+      "sha256": "706140536ca5732e919228b70e644fc709fcbe94663decc8e863972553d76cb5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/export-verify.json",
+      "bytes": 425,
+      "sha256": "819678dd0868a1061d286adf74d2f39c7812aab853612e9b08b8db3697ac2f0d"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/export-verify.png",
+      "bytes": 76569,
+      "sha256": "706140536ca5732e919228b70e644fc709fcbe94663decc8e863972553d76cb5"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/saved-seed.json",
+      "bytes": 211,
+      "sha256": "a42ea759a25fddfb85f469b6ebb3a2a7eb753c7002c8321940543993e0099bbc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/saved-seed.png",
+      "bytes": 115297,
+      "sha256": "118ade55a4a63a2d7a75502ba2ce0b3a02a012aef884dd702d9a08a89b0e478e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/saved-verify.json",
+      "bytes": 213,
+      "sha256": "732d0c7a005b1eea672f63e469e7f8584ae72e73e96f0cd9d30beb11f36ea835"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify-evidence/saved-verify.png",
+      "bytes": 128255,
+      "sha256": "0571f84a028287aaa3233e3c676539cdfffac9cfa101b0f13643bda8dbbe33c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/export-verify.log",
+      "bytes": 85,
+      "sha256": "bd3b148638e2a504caa2f3a62e16d66f0dc99da03385adb22b0a057494e886b1"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/final-logcat.log",
+      "bytes": 646408,
+      "sha256": "0a103dc50d90fad41ab4cfc99cd93b1585a96fe039f6f14db20d88bf3a2fc91c"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/install-frozen-minified.log",
+      "bytes": 36,
+      "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/install-frozen-test.log",
+      "bytes": 36,
+      "sha256": "781a31c82430c97897af612ece5e0ca2205e301cb5ff121ce2660541ea5182c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/runner-source.py",
+      "bytes": 10058,
+      "sha256": "5095a775e35e8066152ce163b2c511dde5f2d40fe087178c9d15814c07c26c24"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-capture-before.log",
+      "bytes": 141,
+      "sha256": "f1c02bac6de8d588a67a35f8134f27b2b9e5a11e58c5c676298ab23e41373574"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-evidence/saved-seed.json",
+      "bytes": 211,
+      "sha256": "a42ea759a25fddfb85f469b6ebb3a2a7eb753c7002c8321940543993e0099bbc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-evidence/saved-seed.png",
+      "bytes": 115297,
+      "sha256": "118ade55a4a63a2d7a75502ba2ce0b3a02a012aef884dd702d9a08a89b0e478e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-force-stop.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-pid-after.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-pid-before.log",
+      "bytes": 5,
+      "sha256": "1633715e5907ba95a1e67918b4489b361fa5fb7b106b988731b5e06deec248ce"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed-ready-log.log",
+      "bytes": 122,
+      "sha256": "6af0128720583812d25948c83114a771fb18ea32de56fa2f864d426308e70551"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-seed.log",
+      "bytes": 128,
+      "sha256": "95a7906433b372b2cd16df1cc80c587211e018fee4d9db5f440c5fcefa38cb79"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-capture-after.log",
+      "bytes": 140,
+      "sha256": "01f31cb3dbe0f16b4e431ddb46841b39279eabe34c1e58472673fbc2e9f0c51a"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-evidence/saved-seed.json",
+      "bytes": 211,
+      "sha256": "a42ea759a25fddfb85f469b6ebb3a2a7eb753c7002c8321940543993e0099bbc"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-evidence/saved-seed.png",
+      "bytes": 115297,
+      "sha256": "118ade55a4a63a2d7a75502ba2ce0b3a02a012aef884dd702d9a08a89b0e478e"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-evidence/saved-verify.json",
+      "bytes": 213,
+      "sha256": "732d0c7a005b1eea672f63e469e7f8584ae72e73e96f0cd9d30beb11f36ea835"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify-evidence/saved-verify.png",
+      "bytes": 128255,
+      "sha256": "0571f84a028287aaa3233e3c676539cdfffac9cfa101b0f13643bda8dbbe33c7"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-428-qualification/process-death-attempt-20261013T225225Z-7ff5b9cbf0274a10/saved-verify.log",
+      "bytes": 84,
+      "sha256": "878dca122cf1147652c3fc20706d08154a5ca29ce583416afe5a8eae5f750ea3"
+    }
+  ]
+}

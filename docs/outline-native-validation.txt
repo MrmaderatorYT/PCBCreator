@@ -1,0 +1,8 @@
+Checked UTC: 2026-10-02T12:31:42.152937+00:00
+PASS: official KiCad 10.0.6 parsed the PCB and independently refilled its zone; all 13 exterior/rectangle/triangle milling edges equal the authored coordinates exactly to 1 micrometre; concave exterior, both polygon voids, NPTH and common copper samples preserve topology. Core Gerber uses (x, height-y), native Gerber uses (x, -y). Native default 0.5 mm and authored core 0.3 mm board-edge rules are explicitly distinct; matching copper areas are not claimed. Three native Gerber layers parsed without syntax warnings.
+
+Native manifest: /Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/outline-expansion/build/native-kicad/checked-6q90khqh/manifest.json
+
+Накреслити в '/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/outline-expansion/build/native-kicad/checked-6q90khqh/gerbers/design-F_Cu.gtl'.
+Накреслити в '/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/outline-expansion/build/native-kicad/checked-6q90khqh/gerbers/design-B_Cu.gbl'.
+Накреслити в '/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/outline-expansion/build/native-kicad/checked-6q90khqh/gerbers/design-Edge_Cuts.gm1'.

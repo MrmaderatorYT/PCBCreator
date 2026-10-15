@@ -1,0 +1,62 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    // This module is Java-only. Disable AGP's automatic Kotlin tasks and stdlib packaging.
+    enableKotlin = false
+    namespace 'com.ccs.pcbcreator'
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId "com.ccs.pcbcreator"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "0.1.0-dev"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    // Supply real upload credentials locally or through CI; no key is generated for publishing.
+    def uploadStore = providers.gradleProperty('pcbStoreFile').orElse(providers.environmentVariable('PCB_UPLOAD_STORE'))
+    if (uploadStore.isPresent()) {
+        signingConfigs {
+            release {
+                storeFile file(uploadStore.get())
+                storePassword providers.gradleProperty('pcbStorePassword').orElse(providers.environmentVariable('PCB_UPLOAD_STORE_PASSWORD')).get()
+                keyAlias providers.gradleProperty('pcbKeyAlias').orElse(providers.environmentVariable('PCB_UPLOAD_KEY_ALIAS')).get()
+                keyPassword providers.gradleProperty('pcbKeyPassword').orElse(providers.environmentVariable('PCB_UPLOAD_KEY_PASSWORD')).get()
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            if (uploadStore.isPresent()) signingConfig signingConfigs.release
+            optimization {
+                enable true
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    // Both supported UI languages stay available offline after installation from an AAB.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+}
+
+dependencies {
+    implementation project(':core')
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+    // Espresso uses Kotlin internally; this is confined to the separate instrumentation APK.
+    androidTestImplementation 'org.jetbrains.kotlin:kotlin-stdlib:2.2.10'
+}

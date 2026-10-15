@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-13T22:33:59.561901+00:00",
+  "status": "VERIFIED_DEVELOPMENT_CHECKPOINT_NOT_PLAY_RELEASE",
+  "coreTests": 428,
+  "nativeDebugTests": 159,
+  "minifiedReleaseTests": 9,
+  "separateDebugSeedTests": 1,
+  "productionInputs": 134,
+  "nativeDebugProofSha256": "7165ac6867f5f3214f5c81e02086c9d0f5cd977b836e0b9534a8321dc345f7a0",
+  "minifiedProofSha256": "9b83714e4ced2befecd4c01a43f38d0fbf02ccf2dc595ffdd4cfcaae7b05b8eb",
+  "knownReleaseBlockers": [
+    "prepared-export lifecycle repair pending integration/runtime",
+    "actual process-death/minimumAPI/new artwork/multiunit UI-export qualification",
+    "remaining Altium-level engineering parity and fabrication/hardware gates",
+    "owner signing/identity/privacy/Play account gates"
+  ],
+  "excludedTranches": [
+    "advanced symbol graphics",
+    "multi-unit model/UI",
+    "provider process coordinator/picker ledger",
+    "renderer batching prototype"
+  ],
+  "testArtifactsScope": "Passing159 uses repaired locale APK7a5ce; passingR8nine uses original7ba07; new selector repairc8fa57 staged process probe compiled only"
+}

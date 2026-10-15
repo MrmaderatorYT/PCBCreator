@@ -1,0 +1,4 @@
+<resources>
+    <item name="pcb_canvas" type="id" />
+    <item name="workspace_title" type="id" />
+</resources>

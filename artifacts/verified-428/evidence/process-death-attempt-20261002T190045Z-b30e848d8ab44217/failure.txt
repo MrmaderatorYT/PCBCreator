@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/process-death-qualification/run-process-death.py", line 127, in main
+    raise AssertionError("Seed ended before READY: " + phase)
+AssertionError: Seed ended before READY: saved-seed

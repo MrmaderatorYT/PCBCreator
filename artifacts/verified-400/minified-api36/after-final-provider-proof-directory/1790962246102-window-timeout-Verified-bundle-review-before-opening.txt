@@ -1,0 +1,18 @@
+Evidence: timeout-Verified-bundle-review-before-opening
+com.ccs.pcbcreator android.widget.FrameLayout text=null desc=null id=null visible=true enabled=true clickable=false scrollable=false bounds=Rect(28, 629 - 1052, 1227)
+  com.ccs.pcbcreator android.widget.FrameLayout text=null desc=null id=null visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 671 - 1010, 1185)
+    com.ccs.pcbcreator android.widget.FrameLayout text=null desc=null id=android:id/content visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 671 - 1010, 1185)
+      com.ccs.pcbcreator android.widget.LinearLayout text=null desc=null id=android:id/parentPanel visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 671 - 1010, 1185)
+        com.ccs.pcbcreator android.widget.LinearLayout text=null desc=null id=android:id/topPanel visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 671 - 1010, 810)
+          com.ccs.pcbcreator android.widget.LinearLayout text=null desc=null id=android:id/title_template visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 671 - 1010, 789)
+            com.ccs.pcbcreator android.widget.TextView text=Restore KiCad project desc=null id=android:id/alertTitle visible=true enabled=true clickable=false scrollable=false bounds=Rect(133, 718 - 947, 789)
+          com.ccs.pcbcreator android.view.View text=null desc=null id=android:id/titleDividerNoCustom visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 789 - 1010, 810)
+        com.ccs.pcbcreator android.widget.FrameLayout text=null desc=null id=android:id/contentPanel visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 810 - 1010, 965)
+          com.ccs.pcbcreator android.widget.ScrollView text=null desc=null id=android:id/scrollView visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 810 - 1010, 965)
+            com.ccs.pcbcreator android.widget.LinearLayout text=null desc=null id=null visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 810 - 1010, 965)
+              com.ccs.pcbcreator android.widget.TextView text=LED current limiter
+3 components · 1 assembly variants. Complete unchanged bundle verified. desc=null id=android:id/message visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 810 - 1010, 965)
+        com.ccs.pcbcreator android.widget.ScrollView text=null desc=null id=android:id/buttonPanel visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 965 - 1010, 1185)
+          com.ccs.pcbcreator android.widget.LinearLayout text=null desc=null id=null visible=true enabled=true clickable=false scrollable=false bounds=Rect(70, 965 - 1010, 1185)
+            com.ccs.pcbcreator android.widget.Button text=CANCEL desc=null id=android:id/button2 visible=true enabled=true clickable=true scrollable=false bounds=Rect(264, 1032 - 465, 1174)
+            com.ccs.pcbcreator android.widget.Button text=OPEN RESTORED PROJECT desc=null id=android:id/button1 visible=true enabled=true clickable=true scrollable=false bounds=Rect(465, 1032 - 978, 1174)

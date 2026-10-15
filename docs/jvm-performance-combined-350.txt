@@ -1,0 +1,11 @@
+Editor snapshot benchmark / OpenJDK 64-Bit Server VM 23.0.1
+Warmup=12, measured=60; median/p95 milliseconds; same structural validation/connectivity/copy semantics.
+100 components: snapshot estimate=91120 bytes
+  no-op: old JSON median=1.041 p95=2.403 | structural median=0.350 p95=1.201 | median speedup=2.97x | retained=95328 bytes, history=0 states
+  content edit: old JSON median=0.851 p95=2.023 | structural median=0.305 p95=0.957 | median speedup=2.79x | retained=6665760 bytes, history=72 states
+1000 components + 10000 track points: snapshot estimate=1377864 bytes
+  no-op: old JSON median=6.868 p95=10.188 | structural median=1.514 p95=7.788 | median speedup=4.54x | retained=1382072 bytes, history=0 states
+  content edit: old JSON median=6.643 p95=9.965 | structural median=1.686 p95=3.694 | median speedup=3.94x | retained=33076096 bytes, history=23 states
+1000 components + 10000 track points + 8 layers + 64 bus/class policies + 4000 assembly overrides: snapshot estimate=3435248 bytes
+  no-op: old JSON median=16.457 p95=34.564 | structural median=2.879 p95=4.762 | median speedup=5.72x | retained=3439456 bytes, history=0 states
+  content edit: old JSON median=12.342 p95=21.054 | structural median=3.260 p95=6.109 | median speedup=3.79x | retained=30922552 bytes, history=8 states

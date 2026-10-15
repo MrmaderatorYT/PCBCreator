@@ -1,0 +1,249 @@
+{
+  "status": "QUALIFIED_NINE_RELEASE_PASS_SEPARATE_SEED_ONE_PASS",
+  "serial": "emulator-5560",
+  "startedUtc": "2026-10-02T17:48:34.936899+00:00",
+  "finishedUtc": "2026-10-02T17:52:22.752187+00:00",
+  "frozenInputs": {
+    "aab": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/PCBCreator-unsigned-release.aab",
+      "bytes": 912969,
+      "sha256": "946a4256e9922b2260705da26d856c78245a9fa1920dab37952d9ec530afae45"
+    },
+    "qaApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/PCBCreator-minified-400-qa.apk",
+      "bytes": 419233,
+      "sha256": "949c7ddde2295db2b6a3ec99a7c5f2882c913fee253dfe520cc249eb645d3e6b"
+    },
+    "testApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug-androidTest-fixture-repair4.apk",
+      "bytes": 1719791,
+      "sha256": "895c74365bf91f399bfd062e884824920bd9af37bd00d36a4118a78dd4f27f97"
+    },
+    "seedDebugApk": {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/combined-400-qualification/app-debug.apk",
+      "bytes": 1281637,
+      "sha256": "e1876e869ca274d29adb9963ad1d6fadc7a9c5b140d73804012869a195ebd711"
+    }
+  },
+  "runner": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/minified-advanced-expansion/tools/qualify-minified-ui.py",
+    "bytes": 20975,
+    "sha256": "b15568c7769e52ee9114359e93c3530293af2d0d4591fa29b49bab6147bfcd77"
+  },
+  "phases": [
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.DebugReleaseFixtureSeed",
+      "tests": 1,
+      "status": "PASS",
+      "seconds": 0.023,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-debug-seed.log"
+    },
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.MinifiedAdvancedWorkflowTest",
+      "tests": 5,
+      "status": "PASS",
+      "seconds": 146.732,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-advanced-five.log"
+    },
+    {
+      "class": "com.ccs.pcbcreator.releaseqa.MinifiedReleaseWorkflowTest",
+      "tests": 4,
+      "status": "PASS",
+      "seconds": 77.246,
+      "runnerLog": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/native-historical-four.log"
+    }
+  ],
+  "providerPair": {
+    "status": "HOST_PROVIDER_PAIR_PASS",
+    "comparisonExclusions": [
+      "id",
+      "modified"
+    ],
+    "scope": "Independent saved bytes/coherence/source identity comparison; no native KiCad graph claim",
+    "before": {
+      "artifact": {
+        "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-before.zip",
+        "bytes": 7623,
+        "sha256": "9df8c83f9f526c16427673b7a71e51932dd24c5850fb16bbafe387aa127eaf07"
+      },
+      "documents": [
+        {
+          "name": "README.txt",
+          "bytes": 630,
+          "sha256": "ea129dc275bc588329e96e91344d9bb8eb96ef96fa09c170d1b5d28d6ef11148"
+        },
+        {
+          "name": "pcbcreator-manifest.json",
+          "bytes": 597,
+          "sha256": "f96f05cf1d0e9a847025318729f0bc6384729ff4b96a4388bdd0ada7b596827a"
+        },
+        {
+          "name": "project.kicad_dru",
+          "bytes": 980,
+          "sha256": "16f9752c55c49670e49e3e2044aea2e4a2d239300cd780759b4e14fd7fd8756e"
+        },
+        {
+          "name": "project.kicad_pcb",
+          "bytes": 7360,
+          "sha256": "a294c7ea2ca3e2fb93c886be003de96ccfe458f60bf1d5d7dcc5cfdfb6e38f75"
+        },
+        {
+          "name": "project.kicad_pro",
+          "bytes": 1551,
+          "sha256": "f1fd4a0c008aa2e944d3cc0530802e47348b1f8dd519f415739c14117dc8775c"
+        },
+        {
+          "name": "project.kicad_sch",
+          "bytes": 6678,
+          "sha256": "98a15094d4188dbd70b44a23123d25f7e90ba408bcc5be4c26df697c89d29dac"
+        },
+        {
+          "name": "project.pcbcreator",
+          "bytes": 3169,
+          "sha256": "90e379c2fc16da529e1dddfa0a2c7ad96515e69b1d1fd5391797ade30887348c"
+        }
+      ]
+    },
+    "after": {
+      "artifact": {
+        "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/after-advanced-PCBCreator-minified-advanced-after.zip",
+        "bytes": 7626,
+        "sha256": "b82f1d598779757fa0bc03f2cc2e66ac932225bbe34c85d6d19a35aad86b8799"
+      },
+      "documents": [
+        {
+          "name": "README.txt",
+          "bytes": 630,
+          "sha256": "ea129dc275bc588329e96e91344d9bb8eb96ef96fa09c170d1b5d28d6ef11148"
+        },
+        {
+          "name": "pcbcreator-manifest.json",
+          "bytes": 597,
+          "sha256": "d237fd87aecc48f5c05e35e77c39ae9b88bb15a2bc00922f30d97296ae9e91d8"
+        },
+        {
+          "name": "project.kicad_dru",
+          "bytes": 980,
+          "sha256": "16f9752c55c49670e49e3e2044aea2e4a2d239300cd780759b4e14fd7fd8756e"
+        },
+        {
+          "name": "project.kicad_pcb",
+          "bytes": 7360,
+          "sha256": "28a8feed20958fadb980e317ca74a5fabc8c2c3204dc305fd9152d6f793368f6"
+        },
+        {
+          "name": "project.kicad_pro",
+          "bytes": 1551,
+          "sha256": "f1fd4a0c008aa2e944d3cc0530802e47348b1f8dd519f415739c14117dc8775c"
+        },
+        {
+          "name": "project.kicad_sch",
+          "bytes": 6678,
+          "sha256": "e2bbd09ebf9a3236999e8c78a7de652d8ece053fe28d5bb69ff2b49bd04f0ab6"
+        },
+        {
+          "name": "project.pcbcreator",
+          "bytes": 3169,
+          "sha256": "8f2c33d3daa561ef83b4a215869d7449a0d8d867384747613e346b9611f82e5c"
+        }
+      ]
+    }
+  },
+  "productionSourceArchive": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/production-source-snapshot.zip",
+    "bytes": 342386,
+    "sha256": "1b628b871e10d13679936b97feccd4c35c2c9962aad4cf567527ebbfbbc9a681"
+  },
+  "aabToQaCodeAssets": {
+    "status": "PASS",
+    "dexFiles": [
+      {
+        "name": "classes.dex",
+        "bytes": 791140,
+        "sha256": "e676f98a2f4051c51cca7a7cbc0b55b6325f0bbe36a96a75f20c16b5c6ba404b"
+      }
+    ]
+  },
+  "testSourcesUnchanged": true,
+  "productionBuildSourceUnchanged": true,
+  "installedReleaseUnchanged": true,
+  "installedTestUnchanged": true,
+  "qualificationManifest": {
+    "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/qualification.json",
+    "bytes": 56376,
+    "sha256": "01d045aa08fa3d47ad81ad085fe1ef77c1f57f022c144405626703719e6f50f8"
+  },
+  "hostFinalEvidenceAudit": {
+    "status": "PASS",
+    "hashedRetainedFiles": 122,
+    "providerPairIndependentlyRechecked": true,
+    "finalProviderCopiesMatchAdvancedCopies": true
+  },
+  "platformScope": {
+    "sdk": 36,
+    "abi": "arm64-v8a",
+    "model": "Android SDK built for arm64",
+    "size": "1080x1920",
+    "density": 420,
+    "fontScale": 1.0,
+    "locale": "English UI with authored Ukrainian/\u00b5\u03a9 source fields",
+    "notQualifiedByThisProof": [
+      "API24 final400",
+      "physical device final400 minified",
+      "tablet final400 minified",
+      "process death durability",
+      "independent native KiCad graph equivalence"
+    ]
+  },
+  "productionSourceCount": 131,
+  "sourceProofFiles": [
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/MinifiedAdvancedWorkflowTest.java",
+      "bytes": 44126,
+      "sha256": "e3817b9f9c4fdff881080fd62ec0dea649425a714e6b46ac77c2db2630d2b718"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/SavedKiCadZipEvidence.java",
+      "bytes": 11936,
+      "sha256": "fd2ed6eb576f719aeca42efc0fc0fd1134fb9b064568568ddcbf8583138087e3"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/MinifiedReleaseWorkflowTest.java",
+      "bytes": 33778,
+      "sha256": "54da4d14851a9db84d21e4d0843a9d4bbd117cb7b50a61d3bfcfe1b0ebe58177"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/DebugReleaseFixtureSeed.java",
+      "bytes": 3360,
+      "sha256": "15b8332766de11765457b9aba42b56cb21effa4cc348a6600bdbc9c75c7da71f"
+    },
+    {
+      "file": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174834Z-e4a52731/source-before.json",
+      "bytes": 39960,
+      "sha256": "fe149e559749dc36bbf965658ec4ee925cd78f644b59f16284a58c2a1126ca1f"
+    }
+  ],
+  "retainedFailedAttempts": [
+    {
+      "attempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T165308Z-61cd569f",
+      "diagnosis": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T165308Z-61cd569f/diagnosis.json",
+      "scope": "Fixture-only diagnosis; no complete release9 qualification"
+    },
+    {
+      "attempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T171334Z-c515dfa4",
+      "diagnosis": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T171334Z-c515dfa4/diagnosis.json",
+      "scope": "Fixture-only diagnosis; no complete release9 qualification"
+    },
+    {
+      "attempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T172439Z-4d2ccbb2",
+      "diagnosis": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T172439Z-4d2ccbb2/diagnosis.json",
+      "scope": "Fixture-only diagnosis; no complete release9 qualification"
+    },
+    {
+      "attempt": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174040Z-87070f41",
+      "diagnosis": "/Users/dmitroparhomenko/AndroidStudioProjects/CyberCraft/JavaDroid/.pcbcreator-recovery/integrated-next/build/native-minified-qualification/attempt-20261002T174040Z-87070f41/diagnosis.json",
+      "scope": "Fixture-only diagnosis; no complete release9 qualification"
+    }
+  ],
+  "deviceLease": "Returned to Root; emulator5560 left running; no more device access by this agent"
+}
