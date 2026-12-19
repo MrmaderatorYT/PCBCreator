@@ -7,11 +7,13 @@ public final class KiCadFixtures {
     public static void main(String[] args) throws Exception {
         Path directory = Paths.get(args.length == 0 ? "/private/tmp/pcbcreator-kicad-fixtures" : args[0]);
         write(directory.resolve("demo"), Project.demo());
-        Project library = Project.blank("All built-in footprints"); library.boardWidth = 420; library.boardHeight = 250;
+        Project library = Project.blank("All built-in footprints");
+        library.boardWidth = 12 * 120;
+        library.boardHeight = (Library.all().size() + 11) / 12 * 120;
         int i = 0;
         for (Part part : Library.all()) {
             Component c = new Component(); c.libraryId = part.id; c.reference = "P" + (++i); c.value = part.defaultValue;
-            c.x = c.sx = 30 + i % 7 * 50; c.y = c.sy = 30 + i / 7 * 50;
+            c.x = c.sx = 60 + (i - 1) % 12 * 120; c.y = c.sy = 60 + (i - 1) / 12 * 120;
             c.rotation = 37.5; c.bottom = i % 2 == 1; c.schematicRotation = i % 4 * 90;
             library.components.add(c);
         }

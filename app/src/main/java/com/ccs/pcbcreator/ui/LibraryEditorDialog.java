@@ -28,6 +28,7 @@ import android.widget.ScrollView;
 import android.widget.Spinner;
 import android.widget.TextView;
 
+import com.ccs.pcbcreator.R;
 import com.ccs.pcbcreator.core.Pad;
 import com.ccs.pcbcreator.core.Part;
 import com.ccs.pcbcreator.core.PartValidator;
@@ -126,7 +127,7 @@ public final class LibraryEditorDialog {
 
         AlertDialog show() {
             LinearLayout content = Ui.column(owner);
-            content.setBackgroundColor(Ui.BACKGROUND);
+            content.setBackgroundColor(owner.getColor(R.color.dialog));
             LinearLayout tabs = Ui.row(owner);
             Button metadataTab =
                     Ui.button(owner, t("Definition & preview", "Опис і перегляд"), () -> {});
@@ -245,13 +246,18 @@ public final class LibraryEditorDialog {
                             Ui.MUTED));
             pages.addView(pinPage, new FrameLayout.LayoutParams(-1, -1));
             pinPage.setVisibility(View.GONE);
+            metadataTab.setSelected(true);
             metadataTab.setOnClickListener(
                     v -> {
+                        metadataTab.setSelected(true);
+                        pinsTab.setSelected(false);
                         definition.setVisibility(View.VISIBLE);
                         pinPage.setVisibility(View.GONE);
                     });
             pinsTab.setOnClickListener(
                     v -> {
+                        pinsTab.setSelected(true);
+                        metadataTab.setSelected(false);
                         definition.setVisibility(View.GONE);
                         pinPage.setVisibility(View.VISIBLE);
                     });
@@ -378,7 +384,7 @@ public final class LibraryEditorDialog {
             Terminal source = index < 0 ? nextTerminal() : terminals.get(index);
             Map<String, EditText> fields = new LinkedHashMap<>();
             LinearLayout form = Ui.column(owner);
-            form.setBackgroundColor(Ui.BACKGROUND);
+            form.setBackgroundColor(owner.getColor(R.color.dialog));
             form.setPadding(Ui.dp(owner, 8), 0, Ui.dp(owner, 8), Ui.dp(owner, 12));
             LinearLayout identity = Ui.row(owner);
             halfField(
@@ -410,12 +416,12 @@ public final class LibraryEditorDialog {
                                 int position, View convertView, ViewGroup parent) {
                             View item =
                                     styleType(super.getDropDownView(position, convertView, parent));
-                            item.setBackgroundColor(Ui.PANEL);
+                            item.setBackgroundColor(owner.getColor(R.color.container));
                             return item;
                         }
 
                         private View styleType(View item) {
-                            ((TextView) item).setTextColor(Ui.TEXT);
+                            ((TextView) item).setTextColor(owner.getColor(Ui.TEXT));
                             item.setMinimumHeight(Ui.dp(owner, 48));
                             return item;
                         }
@@ -462,7 +468,7 @@ public final class LibraryEditorDialog {
             CheckBox rounded = new CheckBox(owner);
             rounded.setTag("pin.pad.round");
             rounded.setText(t("Round / obround copper pad", "Круглий / овальний майданчик"));
-            rounded.setTextColor(Ui.TEXT);
+            rounded.setTextColor(owner.getColor(Ui.TEXT));
             rounded.setChecked(source.pad.round);
             rounded.setMinHeight(Ui.dp(owner, 48));
             form.addView(rounded);
@@ -471,7 +477,7 @@ public final class LibraryEditorDialog {
             ScrollView scroll = new ScrollView(owner);
             scroll.addView(form);
             LinearLayout pinContent = Ui.column(owner);
-            pinContent.setBackgroundColor(Ui.BACKGROUND);
+            pinContent.setBackgroundColor(owner.getColor(R.color.dialog));
             pinContent.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
             pinContent.addView(pinError);
             pinDialog =
@@ -648,7 +654,7 @@ public final class LibraryEditorDialog {
         }
 
         private TextView errorText() {
-            TextView label = Ui.text(owner, "", 13, Color.rgb(255, 127, 121));
+            TextView label = Ui.text(owner, "", 13, R.color.error);
             label.setPadding(Ui.dp(owner, 8), Ui.dp(owner, 4), Ui.dp(owner, 8), Ui.dp(owner, 4));
             label.setVisibility(View.GONE);
             label.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
@@ -862,11 +868,11 @@ public final class LibraryEditorDialog {
         @Override
         protected void onDraw(Canvas canvas) {
             super.onDraw(canvas);
-            canvas.drawColor(Ui.BACKGROUND);
+            canvas.drawColor(getContext().getColor(R.color.sheet));
             if (part == null) return;
             float density = getResources().getDisplayMetrics().density;
             float half = getWidth() / 2f, cy = getHeight() / 2f + 8 * density;
-            fill.setColor(Ui.MUTED);
+            fill.setColor(getContext().getColor(Ui.MUTED));
             fill.setTextSize(12 * density);
             canvas.drawText(ukrainian ? "Символ" : "Symbol", 8 * density, 16 * density, fill);
             canvas.drawText(
@@ -874,7 +880,7 @@ public final class LibraryEditorDialog {
                     half + 8 * density,
                     16 * density,
                     fill);
-            stroke.setColor(Ui.MUTED);
+            stroke.setColor(getContext().getColor(Ui.MUTED));
             stroke.setStrokeWidth(density);
             canvas.drawLine(half, 0, half, getHeight(), stroke);
             float usableHeight = Math.max(1, getHeight() - 48 * density);
@@ -892,7 +898,7 @@ public final class LibraryEditorDialog {
             int save = canvas.save();
             canvas.translate(half / 2, cy);
             canvas.scale(symbolScale, symbolScale);
-            stroke.setColor(Ui.TEXT);
+            stroke.setColor(getContext().getColor(Ui.TEXT));
             stroke.setStrokeWidth(density / symbolScale);
             bounds.set(
                     (float) -part.width / 2,
@@ -900,7 +906,7 @@ public final class LibraryEditorDialog {
                     (float) part.width / 2,
                     (float) part.height / 2);
             canvas.drawRect(bounds, stroke);
-            fill.setColor(Ui.ACCENT);
+            fill.setColor(getContext().getColor(R.color.primary));
             for (Pin pin : part.pins) {
                 float edgeX = (float) Math.max(-part.width / 2, Math.min(part.width / 2, pin.x));
                 float edgeY = (float) Math.max(-part.height / 2, Math.min(part.height / 2, pin.y));
@@ -911,7 +917,7 @@ public final class LibraryEditorDialog {
             save = canvas.save();
             canvas.translate(half * 1.5f, cy);
             canvas.scale(copperScale, copperScale);
-            stroke.setColor(Ui.MUTED);
+            stroke.setColor(getContext().getColor(Ui.MUTED));
             stroke.setStrokeWidth(density / copperScale);
             bounds.set(
                     (float) -part.width / 2,
@@ -931,7 +937,7 @@ public final class LibraryEditorDialog {
                     canvas.drawRoundRect(bounds, radius, radius, fill);
                 } else canvas.drawRect(bounds, fill);
                 if (pad.drill > 0) {
-                    fill.setColor(Ui.BACKGROUND);
+                    fill.setColor(getContext().getColor(R.color.sheet));
                     canvas.drawCircle((float) pad.x, (float) pad.y, (float) pad.drill / 2, fill);
                 }
             }

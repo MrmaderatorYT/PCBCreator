@@ -4,7 +4,7 @@ Status: **active development; release gate is not passed**. An APK/AAB that comp
 
 ## Implemented and under validation
 
-Native editing, 28 built-in symbols/footprints, embedded user libraries and native pin/pad editing, global/sheet-local named net ports, explicit junctions and hierarchical pages with parent/child interfaces are implemented. Explicit schematic buses retain stable tap identities, page scope and member net classes; visual crossings do not join buses.
+Native editing, 132 built-in symbols/footprints, embedded user libraries and native pin/pad editing, global/sheet-local named net ports, explicit junctions and hierarchical pages with parent/child interfaces are implemented. Explicit schematic buses retain stable tap identities, page scope and member net classes; visual crossings do not join buses.
 
 The physical model supports 2–32 ordered copper layers with explicit dielectric/copper thicknesses and materials, complete per-net rule classes, layer-aware pads/vias, PTH/NPTH holes, solid/thermal copper pours and exact logical/physical connectivity. Interactive routing supports 45/90-degree paths, obstacle walk-around and atomic shove of supported simple chains. Detached proposals preserve existing physical terminal partitions, respect board/cutout material and the effective net rules, and commit as one undo action. Arbitrary branched shove, pair shove and impedance/delay certification remain separate expansion work. Joint differential routing and physical centreline length measurement/tuning are implemented in the core. The dedicated pair/length native controller is integrated in the 428-test source after 24 isolated physical API30 scenarios passed; the combined binary and minimum-API paths are being qualified.
 

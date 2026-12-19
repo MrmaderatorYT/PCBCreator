@@ -2,11 +2,11 @@
 
 Native Android PCB CAD written in Java. The project started as an empty Android template; its domain, geometry and fabrication code live in a Java 11 `core` module, independently testable from Android. Robust copper polygon operations use JTS1.20.0 under its EDL license option; the remaining domain and analysis code uses the Java standard library. The `app` module contains the native canvas, workspace, atomic project repository and Storage Access Framework import/export.
 
-Current development version: **0.1.0-dev**. The project is under active implementation. It is not yet an Altium feature-parity implementation or a qualified Google Play release.
+Current preview version: **0.1.0-preview**. The project is under active implementation. It is not yet an Altium feature-parity implementation or a qualified Google Play release.
 
 ## Working workflows
 
-- Native schematic and PCB editors with independent symbol/footprint positions, 28 built-in parts, project-embedded custom symbols/footprints, a native pin/pad editor, component values, references, rotation, bottom-side mirroring and position locking.
+- Native schematic and PCB editors with independent symbol/footprint positions, 132 built-in parts organized into 16 sections with component and footprint previews, project-embedded custom symbols/footprints, a native pin/pad editor, component values, references, rotation, bottom-side mirroring and position locking.
 - Explicit pin/junction identities, global and sheet-local named ports, hierarchical schematic pages with explicit parent/child interfaces, buses with authored members/taps and preserved rule assignments, orthogonal wire vertices, shared schematic/PCB components, physical layer-aware connectivity and missing-connection display.
 - Physical 2–32-layer copper stacks with explicit materials/thicknesses, full net classes, plated through vias, non-plated mounting holes, board outlines/milling cutouts, separate outer silkscreen roles and measurements.
 - Interactive 45/90-degree copper routing with obstacle walk-around and atomic shove of supported simple chains. Real previews stay detached until Apply, retain exact existing terminal identities/connected groups and commit as one undo action. Manual waypoints and atomic layer transitions remain available.

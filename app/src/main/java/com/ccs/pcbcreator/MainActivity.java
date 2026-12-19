@@ -15,8 +15,11 @@ import com.ccs.pcbcreator.data.ProjectStore;
 import com.ccs.pcbcreator.ui.BoardCanvas;
 import com.ccs.pcbcreator.ui.BoardPreview3D;
 import com.ccs.pcbcreator.ui.LibraryEditorDialog;
+import com.ccs.pcbcreator.ui.PartBrowser;
+import com.ccs.pcbcreator.ui.SearchPanel;
 import com.ccs.pcbcreator.ui.Ui;
 import com.ccs.pcbcreator.ui.WaveformView;
+import com.ccs.pcbcreator.ui.WorkspaceView;
 import com.ccs.pcbcreator.workspace.AssemblyController;
 import com.ccs.pcbcreator.workspace.BoardContourController;
 import com.ccs.pcbcreator.workspace.BoardPolicyController;
@@ -66,6 +69,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     private ZoneFiller.FillResult latestFill;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final List<Action> actions = new ArrayList<>();
+    private final Map<String, Integer> groups = new LinkedHashMap<>();
     private final List<Point> draft = new ArrayList<>();
     private EditorSession session;
     private ProjectRepository repository;
@@ -73,9 +77,9 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     private NavigationRequest pendingNavigation;
     private BoardCanvas canvas;
     private BoardPreview3D preview;
-    private FrameLayout document;
-    private TextView title, status, assemblyStatus, hint;
-    private Button undo, redo, sheetButton;
+    private WorkspaceView workspace;
+    private TextView hint;
+    private Runnable unregisterToolBack;
     private SchematicController schematicController;
     private BusController busController;
     private AssemblyController assemblyController;
@@ -118,7 +122,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
      */
     private static final class WorkspaceState {
         EditorSession session;
-        boolean schematic;
+        boolean schematic, previewing, bottom;
         String selected;
         int layer;
         String sheetId;
@@ -465,6 +469,10 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
             canvas.setRatsnest(preferences.getBoolean("ratsnest", true));
             refresh();
             queueFill(session.project());
+            if (retained.previewing) {
+                show3D();
+                if (retained.bottom) preview.setBottom(true);
+            }
             if (pendingNavigation != null) observeNavigation();
         }
         boolean restoring = retained != null;
@@ -496,159 +504,188 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void buildWorkspace() {
-        boolean compact = getResources().getConfiguration().screenHeightDp < 500;
-        LinearLayout root = Ui.column(this);
-        root.setBackgroundColor(Ui.BACKGROUND);
-        if (Build.VERSION.SDK_INT >= 30)
-            root.setOnApplyWindowInsetsListener(
-                    (v, insets) -> {
-                        android.graphics.Insets bars =
-                                insets.getInsets(
-                                        WindowInsets.Type.systemBars()
-                                                | WindowInsets.Type.displayCutout());
-                        v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
-                        return insets;
-                    });
-        // API 24 supports the legacy inset values; API 30+ uses typed system insets.
-        if (Build.VERSION.SDK_INT < 30)
-            root.setOnApplyWindowInsetsListener(
-                    (v, insets) -> {
-                        v.setPadding(
-                                insets.getSystemWindowInsetLeft(),
-                                insets.getSystemWindowInsetTop(),
-                                insets.getSystemWindowInsetRight(),
-                                insets.getSystemWindowInsetBottom());
-                        return insets;
-                    });
-        LinearLayout header = Ui.row(this);
-        header.setBackgroundColor(Ui.PANEL);
-        title = Ui.text(this, "PCBCreator", 18, Ui.TEXT);
-        title.setId(R.id.workspace_title);
-        title.setTypeface(null, android.graphics.Typeface.BOLD);
-        title.setSingleLine(true);
-        title.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        header.addView(title, new LinearLayout.LayoutParams(0, Ui.dp(this, compact ? 48 : 56), 1));
-        Ui.addButton(header, t("Commands", "Команди"), this::palette);
-        root.addView(header);
-        LinearLayout menus = Ui.row(this);
-        for (String group :
-                new String[] {
-                    t("File", "Файл"),
-                    t("Edit", "Редагування"),
-                    t("Place", "Розмістити"),
-                    t("Design", "Проєкт"),
-                    t("View", "Вигляд"),
-                    t("Export", "Експорт"),
-                    t("Help", "Довідка")
-                }) Ui.addButton(menus, group, () -> showGroup(group));
-        if (!compact) root.addView(scrollRow(menus));
-        LinearLayout tabs = Ui.row(this);
-        Ui.addButton(tabs, t("Schematic", "Схема"), () -> mode(true));
-        Ui.addButton(tabs, "PCB", () -> mode(false));
-        Ui.addButton(tabs, "3D", this::show3D);
-        Ui.addButton(tabs, t("Components", "Компоненти"), this::components);
-        Ui.addButton(tabs, t("Nets", "Мережі"), this::nets);
-        Ui.addButton(tabs, "ERC / DRC", this::check);
-        if (!compact) root.addView(scrollRow(tabs));
-        LinearLayout toolbar = Ui.row(this);
-        if (compact) {
-            Ui.addButton(toolbar, t("SCH", "Схема"), () -> mode(true));
-            Ui.addButton(toolbar, "PCB", () -> mode(false));
-            Ui.addButton(toolbar, "3D", this::show3D);
-        }
-        undo =
-                Ui.button(
-                        this,
-                        t("Undo", "Скасувати"),
-                        () -> {
-                            if (history(false)) changed();
-                        });
-        toolbar.addView(undo);
-        redo =
-                Ui.button(
-                        this,
-                        t("Redo", "Повторити"),
-                        () -> {
-                            if (history(true)) changed();
-                        });
-        toolbar.addView(redo);
-        Ui.addButton(toolbar, t("Select", "Вибір"), () -> changeTool("select"));
-        Ui.addButton(toolbar, t("Pan", "Панорама"), () -> changeTool("pan"));
-        Ui.addButton(toolbar, t("Library +", "Бібліотека +"), this::library);
-        Ui.addButton(
-                toolbar,
-                t("Wire", "Провід"),
-                () -> {
-                    mode(true);
-                    changeTool("wire");
-                });
-        Ui.addButton(
-                toolbar,
-                t("Route", "Трасування"),
-                () -> {
-                    mode(false);
-                    changeTool("interactive-route");
-                });
-        Ui.addButton(toolbar, t("Finish", "Завершити"), this::finishRoute);
-        Ui.addButton(toolbar, t("Properties", "Властивості"), () -> inspect(selected));
-        Ui.addButton(toolbar, t("Fit", "Вписати"), () -> canvas.fit());
-        sheetButton =
-                Ui.button(
-                        this,
-                        t("Sheets", "Сторінки"),
-                        () -> {
-                            if (ready()) schematicController.showSheets();
-                        });
-        toolbar.addView(sheetButton);
-        root.addView(scrollRow(toolbar));
-        hint =
-                Ui.text(
-                        this,
-                        t("Opening workspace…", "Відкриття робочого простору…"),
-                        12,
-                        Ui.ACCENT);
-        if (compact) {
-            hint.setSingleLine(true);
-            hint.setEllipsize(android.text.TextUtils.TruncateAt.END);
-            hint.setPadding(Ui.dp(this, 12), Ui.dp(this, 4), Ui.dp(this, 12), Ui.dp(this, 4));
-        }
-        root.addView(hint);
-        document = new FrameLayout(this);
+        workspace = new WorkspaceView(this, this::onControl);
+        hint = workspace.hint;
         canvas = new BoardCanvas(this);
         canvas.setId(R.id.pcb_canvas);
         canvas.setListener(this);
         canvas.setGrid(grid);
-        document.addView(canvas, new FrameLayout.LayoutParams(-1, -1));
-        root.addView(document, new LinearLayout.LayoutParams(-1, 0, 1));
-        LinearLayout footer = Ui.row(this);
-        footer.setBackgroundColor(Ui.PANEL);
-        LinearLayout footerText = new LinearLayout(this);
-        footerText.setOrientation(LinearLayout.VERTICAL);
-        footerText.setGravity(Gravity.CENTER_VERTICAL);
-        footerText.setMinimumHeight(Ui.dp(this, 48));
-        status = Ui.text(this, "", 12, Ui.MUTED);
-        status.setSingleLine(true);
-        status.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        status.setPadding(Ui.dp(this, 12), Ui.dp(this, 4), Ui.dp(this, 12), 0);
-        assemblyStatus = Ui.text(this, "", 12, Ui.MUTED);
-        assemblyStatus.setSingleLine(true);
-        assemblyStatus.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        assemblyStatus.setPadding(Ui.dp(this, 12), 0, Ui.dp(this, 12), Ui.dp(this, 4));
-        footerText.addView(status);
-        footerText.addView(assemblyStatus);
-        footer.addView(footerText, new LinearLayout.LayoutParams(0, -2, 1));
-        Ui.addButton(footer, "−", () -> canvas.zoomBy(.8f));
-        Ui.addButton(footer, "+", () -> canvas.zoomBy(1.25f));
-        Ui.addButton(footer, t("Layers", "Шари"), this::layers);
-        root.addView(footer);
-        setContentView(root);
+        workspace.document.addView(canvas, new FrameLayout.LayoutParams(-1, -1));
+        setContentView(workspace);
+        if (Build.VERSION.SDK_INT >= 26 && getResources().getBoolean(R.bool.light_bars)) {
+            View decor = getWindow().getDecorView();
+            decor.setSystemUiVisibility(
+                    decor.getSystemUiVisibility() | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+        }
     }
 
-    private HorizontalScrollView scrollRow(LinearLayout row) {
-        HorizontalScrollView s = new HorizontalScrollView(this);
-        s.setHorizontalScrollBarEnabled(false);
-        s.addView(row);
-        return s;
+    private void onControl(WorkspaceView.Control id) {
+        if (!ready()) return;
+        switch (id) {
+            case MENU:
+                menu();
+                break;
+            case COMMANDS:
+                palette();
+                break;
+            case LIBRARY:
+                library();
+                break;
+            case SCHEMATIC:
+                mode(true);
+                break;
+            case BOARD:
+                mode(false);
+                break;
+            case PREVIEW:
+                show3D();
+                break;
+            case COMPONENTS:
+                components();
+                break;
+            case NETS:
+                nets();
+                break;
+            case CHECK:
+                check();
+                break;
+            case SELECT:
+                changeTool("select");
+                break;
+            case PAN:
+                changeTool("pan");
+                break;
+            case WIRE:
+                changeTool("wire");
+                break;
+            case ROUTE:
+                changeTool("interactive-route");
+                break;
+            case FINISH:
+                finishRoute();
+                break;
+            case MEASURE:
+                changeTool("measure");
+                break;
+            case PROPERTIES:
+                inspect(selected);
+                break;
+            case UNDO:
+            case REDO:
+                if (history(id == WorkspaceView.Control.REDO)) changed();
+                break;
+            case FLIP:
+                preview.setBottom(!preview.isBottom());
+                break;
+            case RESET:
+                preview.resetView();
+                break;
+            case SHEETS:
+                schematicController.showSheets();
+                break;
+            case GRID:
+                editorSettings();
+                break;
+            case ASSEMBLY:
+                assemblyController.showVariants();
+                break;
+            case LAYERS:
+                layers();
+                break;
+            case ZOOM_OUT:
+                zoom(.8f);
+                break;
+            case ZOOM_IN:
+                zoom(1.25f);
+                break;
+            case FIT:
+                fitView();
+                break;
+            case CANCEL:
+                exitTool();
+                break;
+            case ROTATE:
+                rotate();
+                break;
+            case DUPLICATE:
+                duplicate();
+                break;
+            case CLEAR_SELECTION:
+                onSelect(null);
+                break;
+        }
+    }
+
+    private void zoom(float factor) {
+        if (previewing) preview.zoomBy(factor);
+        else canvas.zoomBy(factor);
+    }
+
+    private void fitView() {
+        if (previewing) preview.resetView();
+        else canvas.fit();
+    }
+
+    private void exitTool() {
+        if (previewing) mode(schematic);
+        else changeTool("select");
+    }
+
+    // Android 24–32 and the legacy hardware Back path. Gestures on 33+ use updateBack().
+    @Override
+    @android.annotation.SuppressLint("GestureBackNavigation")
+    public void onBackPressed() {
+        if (previewing || !tool.equals("select")) exitTool();
+        else super.onBackPressed();
+    }
+
+    private void updateBack() {
+        if (Build.VERSION.SDK_INT < 33) return;
+        boolean intercept = previewing || !tool.equals("select");
+        if (intercept == (unregisterToolBack != null)) return;
+        if (intercept) {
+            android.window.OnBackInvokedCallback callback = this::exitTool;
+            getOnBackInvokedDispatcher()
+                    .registerOnBackInvokedCallback(
+                            android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, callback);
+            unregisterToolBack =
+                    () -> getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(callback);
+        } else {
+            unregisterToolBack.run();
+            unregisterToolBack = null;
+        }
+    }
+
+    private void menu() {
+        String[] names = groups.keySet().toArray(new String[0]);
+        ArrayAdapter<String> items =
+                new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, names) {
+                    @Override
+                    public View getView(int position, View view, ViewGroup parent) {
+                        TextView row = (TextView) super.getView(position, view, parent);
+                        row.setTextColor(getColor(Ui.TEXT));
+                        row.setCompoundDrawablesRelative(
+                                Ui.icon(
+                                                MainActivity.this,
+                                                groups.get(names[position]),
+                                                24,
+                                                row.getTextColors()),
+                                        null,
+                                Ui.icon(
+                                                MainActivity.this,
+                                                R.drawable.ic_arrow,
+                                                20,
+                                                row.getTextColors()),
+                                        null);
+                        row.setCompoundDrawablePadding(Ui.dp(MainActivity.this, 16));
+                        return row;
+                    }
+                };
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.app_name)
+                .setAdapter(items, (d, i) -> showGroup(names[i]))
+                .setNegativeButton(t("Close", "Закрити"), null)
+                .show();
     }
 
     private void action(String group, String name, Runnable run) {
@@ -663,6 +700,13 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                 view = t("View", "Вигляд"),
                 export = t("Export", "Експорт"),
                 help = t("Help", "Довідка");
+        groups.put(file, R.drawable.ic_folder);
+        groups.put(edit, R.drawable.ic_edit);
+        groups.put(place, R.drawable.ic_add);
+        groups.put(design, R.drawable.ic_pcb);
+        groups.put(view, R.drawable.ic_view);
+        groups.put(export, R.drawable.ic_export);
+        groups.put(help, R.drawable.ic_help);
         action(file, t("New project", "Новий проєкт"), this::newProject);
         action(file, t("Open local project", "Відкрити локальний проєкт"), this::openLocal);
         action(
@@ -954,7 +998,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                     if (ready())
                         textDocument("BOM", AssemblyExporter.bom(session.project(), activeVariant));
                 });
-        action(view, t("Fit board / sheet", "Вписати плату / аркуш"), () -> canvas.fit());
+        action(view, t("Fit board / sheet", "Вписати плату / аркуш"), this::fitView);
         action(view, t("Schematic document", "Документ схеми"), () -> mode(true));
         action(view, t("PCB document", "Документ PCB"), () -> mode(false));
         action(view, t("3D board preview", "3D-перегляд плати"), this::show3D);
@@ -1050,46 +1094,34 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void palette() {
-        LinearLayout layout = Ui.column(this);
-        EditText query = Ui.input(this, "", t("Search commands", "Пошук команд"));
-        layout.addView(query);
-        ListView list = new ListView(this);
-        layout.addView(list, new LinearLayout.LayoutParams(-1, Ui.dp(this, 380)));
-        List<Action> filtered = new ArrayList<>(actions);
-        List<String> names = new ArrayList<>();
-        for (Action a : filtered) names.add(a.group + " · " + a.label);
-        ArrayAdapter<String> adapter =
-                new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, names);
-        list.setAdapter(adapter);
+        if (!ready()) return;
+        SearchPanel<Action> panel =
+                new SearchPanel<>(
+                        this,
+                        t("Search commands", "Пошук команд"),
+                        query -> {
+                            String term = query.toLowerCase(Locale.ROOT);
+                            List<Action> filtered = new ArrayList<>();
+                            for (Action a : actions)
+                                if ((a.group + " " + a.label)
+                                        .toLowerCase(Locale.ROOT)
+                                        .contains(term)) filtered.add(a);
+                            return filtered;
+                        },
+                        a -> a.label,
+                        a -> a.group,
+                        a -> a.group + " · " + a.label,
+                        a -> groups.get(a.group));
         AlertDialog dialog =
                 new AlertDialog.Builder(this)
                         .setTitle(t("Command palette", "Палітра команд"))
-                        .setView(layout)
+                        .setView(panel)
                         .setNegativeButton(t("Close", "Закрити"), null)
                         .create();
-        query.addTextChangedListener(
-                new android.text.TextWatcher() {
-                    public void beforeTextChanged(
-                            CharSequence s, int start, int count, int after) {}
-
-                    public void onTextChanged(CharSequence s, int start, int before, int count) {
-                        filtered.clear();
-                        adapter.clear();
-                        String q = s.toString().toLowerCase(Locale.ROOT);
-                        for (Action a : actions)
-                            if ((a.group + " " + a.label).toLowerCase(Locale.ROOT).contains(q)) {
-                                filtered.add(a);
-                                adapter.add(a.group + " · " + a.label);
-                            }
-                        adapter.notifyDataSetChanged();
-                    }
-
-                    public void afterTextChanged(android.text.Editable e) {}
-                });
-        list.setOnItemClickListener(
-                (p, v, i, id) -> {
+        panel.onChoose(
+                action -> {
                     dialog.dismiss();
-                    filtered.get(i).run.run();
+                    action.run.run();
                 });
         dialog.show();
     }
@@ -1099,6 +1131,10 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void load(Project p) {
+        if (preview != null) {
+            workspace.document.removeView(preview);
+            preview = null;
+        }
         session = new EditorSession(p);
         storage.register(session);
         revision++;
@@ -1392,7 +1428,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
         ensureActiveSheet(snapshot);
         canvas.setProject(snapshot);
         canvas.setSheet(activeSheet);
-        if (preview != null) preview.setProject(snapshot);
+        if (previewing) preview.setProject(snapshot);
         queueFill(snapshot);
         refresh(snapshot);
         scheduleSave();
@@ -1422,7 +1458,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                                         canvas.setZoneFill(result);
                                         if (preview != null) preview.setZoneFill(result);
                                         if (!result.valid())
-                                            hint.setText(
+                                            showProgress(
                                                     t(
                                                                     "Copper fill needs attention: ",
                                                                     "Потрібно виправити заливку"
@@ -1440,26 +1476,30 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     /** Reuse an existing detached revision when updating every workspace label after an edit. */
     private void refresh(Project p) {
         if (!ready()) return;
-        if (sheetButton != null)
-            sheetButton.setText(
-                    t("Sheet: ", "Сторінка: ") + schematicController.sheetName(p, activeSheet));
         ensureActiveVariant(p);
         Assembly.Snapshot assembly = Assembly.resolve(p, activeVariant);
         canvas.setAssembly(assembly);
-        if (preview != null) preview.setAssembly(assembly);
+        if (previewing) preview.setAssembly(assembly);
         if (!Layers.of(p).active(activeLayer)) {
             activeLayer = 0;
             canvas.setLayer(activeLayer);
         }
-        title.setText(p.name + (session.isDirty() ? " •" : ""));
-        undo.setEnabled(pendingNavigation == null && session.canUndo());
-        redo.setEnabled(pendingNavigation == null && session.canRedo());
-        status.setText(
+        workspace.title.setText(p.name + (session.isDirty() ? " •" : ""));
+        workspace.update(
+                schematic,
+                previewing,
+                tool,
+                pendingNavigation == null && session.canUndo(),
+                pendingNavigation == null && session.canRedo(),
+                schematicController.sheetName(p, activeSheet),
+                grid);
+        updateBack();
+        workspace.status.setText(
                 String.format(
                         Locale.getDefault(),
                         "%s · %d %s · %.1f × %.1f mm · %s",
-                        schematic ? t("SCH", "Схема") : "PCB",
-                        schematic
+                        previewing ? "3D" : schematic ? t("SCH", "Схема") : "PCB",
+                        schematic && !previewing
                                 ? p.components.stream()
                                         .filter(c -> c.sheetId.equals(activeSheet))
                                         .count()
@@ -1468,15 +1508,32 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                         p.boardWidth,
                         p.boardHeight,
                         Layers.nativeName(activeLayer)));
-        assemblyStatus.setText(
-                t("Assembly: ", "Складання: ")
-                        + (activeVariant.isEmpty()
-                                ? t("Base assembly", "Базове складання")
-                                : assembly.variantName));
+        workspace.assemblyStatus.setText(
+                activeVariant.isEmpty()
+                        ? t("Base assembly", "Базове складання")
+                        : t("Assembly: ", "Складання: ") + assembly.variantName);
         hint.setText(toolHint());
+        updateSelection();
+    }
+
+    private void showProgress(String message) {
+        workspace.showSelection(null, false);
+        hint.setText(message);
+    }
+
+    private void updateSelection() {
+        workspace.showSelection(
+                !previewing && tool.equals("select") && pendingNavigation == null
+                        ? canvas.selectedPartLabel()
+                        : null,
+                canvas.canRotateSelection());
     }
 
     private String toolHint() {
+        if (previewing)
+            return t(
+                    "Drag to orbit · Pinch to zoom · Simplified component bodies",
+                    "Перетягуйте для обертання · Масштабуйте двома пальцями · Корпуси спрощено");
         switch (tool) {
             case "place":
                 return t("Tap to place ", "Торкніться для розміщення ")
@@ -1524,6 +1581,8 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                                 + " copper layer.",
                         "Заливка міді: задайте вершини полігона й натисніть «Завершити»."
                                 + " Використовується вибрана мережа та активний шар міді.");
+            case "bus-tap":
+                return t("Tap a bus to choose a signal", "Торкніться шини, щоб вибрати сигнал");
             case "junction":
                 return t(
                         "Tap a wire or crossing to create an explicit electrical junction. Empty"
@@ -1548,17 +1607,13 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                         "Перетягуйте для панорамування; зводьте пальці для масштабу");
             default:
                 return t(
-                        "Tap to select · drag to move · double tap for properties · pinch to zoom",
-                        "Торкніться для вибору · перетягуйте для переміщення · подвійний дотик"
-                                + " відкриває властивості");
+                        "Tap to select · Drag to move · Double-tap for properties",
+                        "Дотик — вибір · Перетягування — рух · Подвійний дотик — властивості");
         }
     }
 
     private void mode(boolean s) {
         schematic = s;
-        previewing = false;
-        canvas.setVisibility(View.VISIBLE);
-        if (preview != null) preview.setVisibility(View.GONE);
         canvas.setSchematic(s);
         changeTool("select");
     }
@@ -1573,6 +1628,11 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void changeToolKeepNet(String next) {
+        if (previewing) {
+            previewing = false;
+            if (preview != null) preview.setVisibility(View.GONE);
+            canvas.setVisibility(View.VISIBLE);
+        }
         tool = next;
         canvas.setTool(next);
         canvas.clearPreview();
@@ -1705,6 +1765,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     public void onSelect(String id) {
         selected = id;
         canvas.setSelected(id);
+        updateSelection();
     }
 
     @Override
@@ -2152,7 +2213,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
         for (Track track : tracks) candidate.tracks.add(track.copy());
         for (Via via : vias) candidate.vias.add(via.copy());
         validatingCopper = true;
-        hint.setText(t("Checking copper clearance…", "Перевірка зазорів міді…"));
+        showProgress(t("Checking copper clearance…", "Перевірка зазорів міді…"));
         executeAnalysis(
                 () -> {
                     try {
@@ -2321,86 +2382,33 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
 
     @Override
     public void onStatus(String text) {
-        if (status != null) status.setText(text);
+        workspace.status.setText(text);
     }
 
     private void library() {
         if (!ready()) return;
-        LinearLayout panel = Ui.column(this);
-        EditText search =
-                Ui.input(
-                        this,
-                        "",
-                        t("Search components or footprints", "Пошук компонентів або корпусів"));
-        panel.addView(search);
-        ListView list = new ListView(this);
-        panel.addView(list, new LinearLayout.LayoutParams(-1, Ui.dp(this, 400)));
-        List<Part> parts = new ArrayList<>(session.project().allParts());
-        ArrayAdapter<String> adapter =
-                new ArrayAdapter<>(this, android.R.layout.simple_list_item_1);
-        for (Part p : parts) adapter.add(p.name + " · " + p.category);
-        list.setAdapter(adapter);
-        AlertDialog dialog =
-                new AlertDialog.Builder(this)
-                        .setTitle(t("Component library", "Бібліотека компонентів"))
-                        .setView(panel)
-                        .setNegativeButton(t("Close", "Закрити"), null)
-                        .create();
-        search.addTextChangedListener(
-                new android.text.TextWatcher() {
-                    public void beforeTextChanged(CharSequence s, int a, int c, int n) {}
-
-                    public void afterTextChanged(android.text.Editable e) {}
-
-                    public void onTextChanged(CharSequence s, int a, int b, int c) {
-                        parts.clear();
-                        parts.addAll(session.project().searchParts(s.toString()));
-                        adapter.clear();
-                        for (Part p : parts) adapter.add(p.name + " · " + p.category);
-                    }
-                });
-        list.setOnItemClickListener(
-                (p, v, i, id) -> {
-                    placingPart = parts.get(i).id;
-                    dialog.dismiss();
+        PartBrowser.library(
+                this,
+                session.project(),
+                part -> {
+                    placingPart = part.id;
                     changeTool("place");
-                });
-        list.setOnItemLongClickListener(
-                (p, v, i, id) -> {
-                    Part part = parts.get(i);
-                    dialog.dismiss();
-                    partActions(part);
-                    return true;
-                });
-        dialog.show();
+                },
+                this::partActions);
     }
 
     private void components() {
         if (!ready()) return;
-        Project snapshot = session.project();
-        List<Component> parts = snapshot.components;
-        String[] names = new String[parts.size()];
-        for (int i = 0; i < names.length; i++) {
-            Component c = parts.get(i);
-            names[i] = c.reference + " · " + c.value + " · " + snapshot.part(c.libraryId).name;
-        }
-        new AlertDialog.Builder(this)
-                .setTitle(
-                        t(
-                                "Components · select to inspect",
-                                "Компоненти · виберіть для редагування"))
-                .setItems(
-                        names,
-                        (d, i) -> {
-                            Component c = parts.get(i);
-                            selected = c.id;
-                            canvas.setSelected(selected);
-                            if (schematic && !activeSheet.equals(c.sheetId))
-                                activateSheet(c.sheetId);
-                            canvas.focus(schematic ? c.sx : c.x, schematic ? c.sy : c.y);
-                            inspect(c.id);
-                        })
-                .show();
+        PartBrowser.placed(
+                this,
+                session.project(),
+                c -> {
+                    if (previewing) mode(false);
+                    if (schematic && !activeSheet.equals(c.sheetId)) activateSheet(c.sheetId);
+                    onSelect(c.id);
+                    canvas.focus(schematic ? c.sx : c.x, schematic ? c.sy : c.y);
+                    inspect(c.id);
+                });
     }
 
     /**
@@ -3180,9 +3188,16 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
 
     private void field(LinearLayout form, Map<String, EditText> fields, String name, String value) {
         String caption = fieldCaption(name);
-        form.addView(Ui.text(this, caption, 12, Ui.MUTED));
+        form.addView(Ui.text(this, caption, 14, Ui.MUTED));
         EditText e = Ui.input(this, value, caption);
         e.setContentDescription(caption);
+        if (name.endsWith("(mm)") || name.endsWith("(°)")) {
+            e.setRawInputType(
+                    android.text.InputType.TYPE_CLASS_NUMBER
+                            | android.text.InputType.TYPE_NUMBER_FLAG_DECIMAL
+                            | android.text.InputType.TYPE_NUMBER_FLAG_SIGNED);
+            e.setSelectAllOnFocus(true);
+        }
         fields.put(name, e);
         form.addView(e);
     }
@@ -3310,10 +3325,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                                                     || h.childJunction.equals(id));
                             p.zones.removeIf(z -> z.id.equals(id));
                         });
-        if (accepted) {
-            selected = null;
-            canvas.setSelected(null);
-        }
+        if (accepted) onSelect(null);
     }
 
     private void rotate() {
@@ -3348,7 +3360,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                     Assembly.duplicateComponent(p, source.id, c.id);
                     selected = c.id;
                 });
-        canvas.setSelected(selected);
+        onSelect(selected);
     }
 
     /**
@@ -3488,14 +3500,16 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     private void editorSettings() {
         LinearLayout form = Ui.column(this);
         Map<String, EditText> f = new LinkedHashMap<>();
-        field(form, f, "Grid (mm)", "" + grid);
-        field(form, f, "Track width (mm)", "" + trackWidth);
-        field(form, f, "Via diameter (mm)", "" + viaDiameter);
-        field(form, f, "Via drill (mm)", "" + viaDrill);
+        field(form, f, "Grid (mm)", Float.toString((float) grid));
+        field(form, f, "Track width (mm)", Float.toString((float) trackWidth));
+        field(form, f, "Via diameter (mm)", Float.toString((float) viaDiameter));
+        field(form, f, "Via drill (mm)", Float.toString((float) viaDrill));
+        ScrollView scroll = new ScrollView(this);
+        scroll.addView(form);
         AlertDialog d =
                 new AlertDialog.Builder(this)
                         .setTitle(t("Editor settings", "Налаштування редактора"))
-                        .setView(form)
+                        .setView(scroll)
                         .setPositiveButton(t("Apply", "Застосувати"), null)
                         .setNegativeButton(t("Cancel", "Скасувати"), null)
                         .create();
@@ -3584,28 +3598,26 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void show3D() {
-        if (!ready()) return;
+        if (!ready() || previewing) return;
+        if (!tool.equals("select")) changeTool("select");
         if (preview == null) {
             preview = new BoardPreview3D(this);
-            document.addView(preview, new FrameLayout.LayoutParams(-1, -1));
+            workspace.document.addView(preview, new FrameLayout.LayoutParams(-1, -1));
         }
-        preview.setProject(session.project());
-        preview.setAssembly(Assembly.resolve(session.project(), activeVariant));
+        Project snapshot = session.project();
+        preview.setProject(snapshot);
         preview.setZoneFill(latestFill);
         preview.setVisibility(View.VISIBLE);
         canvas.setVisibility(View.GONE);
         previewing = true;
-        hint.setText(
-                t(
-                        "3D · drag to orbit · pinch to zoom",
-                        "3D · перетягуйте для обертання · зводьте пальці для масштабу"));
+        refresh(snapshot);
     }
 
     private void check() {
         if (!ready()) return;
         Project snapshot = session.project();
         long checkedRevision = revision;
-        hint.setText(t("Checking design…", "Перевірка проєкту…"));
+        showProgress(t("Checking design…", "Перевірка проєкту…"));
         executeAnalysis(
                 () -> {
                     try {
@@ -3661,7 +3673,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
         long basedOn = revision;
         int layer = activeLayer;
         double width = trackWidth;
-        hint.setText(t("Finding clearance-safe routes…", "Пошук трас із потрібними зазорами…"));
+        showProgress(t("Finding clearance-safe routes…", "Пошук трас із потрібними зазорами…"));
         executeAnalysis(
                 () -> {
                     try {
@@ -3777,7 +3789,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                                                         Assembly.simulationProject(
                                                                 session.project(), activeVariant);
                                                 dialog.dismiss();
-                                                hint.setText(
+                                                showProgress(
                                                         t("Analyzing circuit…", "Аналіз кола…"));
                                                 executeAnalysis(
                                                         () -> {
@@ -4061,7 +4073,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
         }
         if (preparingExport) return;
         preparingExport = true;
-        hint.setText(t("Preparing export…", "Підготовка експорту…"));
+        showProgress(t("Preparing export…", "Підготовка експорту…"));
         io.execute(
                 () -> {
                     try {
@@ -4333,9 +4345,17 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void textDocument(String title, String text) {
-        TextView content = Ui.text(this, text, 14, Ui.TEXT);
+        showText(title, text, true);
+    }
+
+    private void showText(String title, String text, boolean fixedWidth) {
+        TextView content = Ui.text(this, text, fixedWidth ? 14 : 16, Ui.TEXT);
         content.setTextIsSelectable(true);
-        content.setTypeface(android.graphics.Typeface.MONOSPACE);
+        if (fixedWidth) content.setTypeface(android.graphics.Typeface.MONOSPACE);
+        else {
+            content.setLineSpacing(0, 1.15f);
+            content.setPadding(Ui.dp(this, 24), Ui.dp(this, 12), Ui.dp(this, 24), Ui.dp(this, 12));
+        }
         ScrollView scroll = new ScrollView(this);
         scroll.addView(content);
         new AlertDialog.Builder(this)
@@ -4346,19 +4366,20 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
     }
 
     private void help() {
-        textDocument(
+        showText(
                 t("Getting started", "Початок роботи"),
                 t(
-                        "1. Create a project from File. Set board dimensions and fabrication rules"
-                            + " in Design.\n\n"
-                            + "2. Open Library, select a component and tap the schematic. Double"
-                            + " tap it to edit its reference, value and position.\n\n"
+                        "1. Open Menu → File → New project. Set the board size and rules in Design."
+                            + " Use Commands to find any action. Swipe the tool strip for more"
+                            + " tools.\n\n"
+                            + "2. Tap + to open the library. Choose a part and tap the schematic to"
+                            + " place it. Back exits the tool. Double-tap a part to edit it.\n\n"
                             + "3. Choose Wire, then tap two terminal pins. Pin connections generate"
                             + " the PCB nets. The schematic and PCB share component identities.\n\n"
-                            + "4. Switch to PCB. Move footprints inside the board. Choose Route,"
-                            + " tap a connected pad and add corners. Tap another pad on the same"
-                            + " net or press Finish. Use Layers for F.Cu/B.Cu. Place through vias"
-                            + " to change layers.\n\n"
+                            + "4. In PCB, position the footprints and choose Route. Tap two pads on"
+                            + " the same net, preview the route and apply it. For manual corners,"
+                            + " choose Copper track in Commands, tap the corners and select Finish."
+                            + " Use Layers to change the active copper layer.\n\n"
                             + "5. Run ERC/DRC. Select an issue to locate it. Resolve errors and"
                             + " unrouted connections before manufacturing export.\n\n"
                             + "6. Export Project to back up the editable document. Manufacturing"
@@ -4370,18 +4391,20 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                             + "The bundled footprints and fabrication output need verification"
                             + " against your actual component datasheets and board manufacturer's"
                             + " process.",
-                        "1. Створіть проєкт через «Файл». У «Проєкт» задайте розміри плати та"
-                            + " виробничі правила.\n\n"
-                            + "2. Відкрийте бібліотеку, виберіть компонент і торкніться схеми."
-                            + " Подвійний дотик відкриває його позначення, значення та позицію.\n\n"
+                        "1. Відкрийте «Меню» → «Файл» → «Новий проєкт». Розміри плати та правила"
+                            + " задайте в меню «Проєкт». Для пошуку дій відкрийте «Команди»."
+                            + " Гортайте панель інструментів, щоб побачити всі кнопки.\n\n"
+                            + "2. Натисніть «+», виберіть компонент із бібліотеки та торкніться"
+                            + " схеми. Кнопка «Назад» завершує розміщення. Подвійний дотик до"
+                            + " компонента відкриває його властивості.\n\n"
                             + "3. Виберіть «Провід», потім торкніться двох кінцевих виводів. Ці"
                             + " з'єднання створюють мережі PCB. Схема та плата використовують"
                             + " спільні ідентифікатори компонентів.\n\n"
-                            + "4. Перейдіть у PCB. Розмістіть корпуси в межах плати. Виберіть"
-                            + " трасування, торкніться з'єднаного майданчика та додавайте кути."
-                            + " Завершіть дотиком іншого майданчика цієї мережі або кнопкою"
-                            + " «Завершити». Шари перемикають F.Cu/B.Cu; наскрізні переходи"
-                            + " з'єднують шари.\n\n"
+                            + "4. У PCB розмістіть корпуси на платі. Натисніть «Трасування»,"
+                            + " торкніться двох майданчиків однієї мережі, перегляньте й застосуйте"
+                            + " трасу. Для ручного трасування знайдіть «Мідна доріжка» в командах,"
+                            + " додайте кути й натисніть «Завершити». Активний шар змінюйте через"
+                            + " «Шари».\n\n"
                             + "5. Запустіть ERC/DRC. Виберіть проблему для переходу до неї. Перед"
                             + " виробничим експортом виправте помилки та непроведені зв'язки.\n\n"
                             + "6. Експортуйте проєкт для резервної копії. Виробничий ZIP містить"
@@ -4391,11 +4414,12 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                             + " автоматично зберігаються після редагування. Зовнішні документи"
                             + " записуються лише через експорт.\n\n"
                             + "Перед виготовленням перевірте корпуси за специфікаціями реальних"
-                            + " компонентів та файлами вимог виробника."));
+                            + " компонентів та файлами вимог виробника."),
+                false);
     }
 
     private void privacy() {
-        textDocument(
+        showText(
                 t("Privacy and licenses", "Приватність та ліцензії"),
                 t(
                         "PCBCreator processes projects locally. It has no network, advertising,"
@@ -4426,7 +4450,8 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
                             + "Версія для розробки 0.1.0. Виробничий експорт: жорсткі двошарові"
                             + " плати з багатокутним контуром і неметалізованими фрезерованими"
                             + " вирізами, прямі доріжки, наскрізні переходи та бібліотечні"
-                            + " майданчики. Незавершені перевірки релізу описані в репозиторії."));
+                            + " майданчики. Незавершені перевірки релізу описані в репозиторії."),
+                false);
     }
 
     private void language() {
@@ -4551,7 +4576,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
             return true;
         }
         if (key == KeyEvent.KEYCODE_ESCAPE) {
-            changeTool("select");
+            exitTool();
             return true;
         }
         return super.onKeyDown(key, event);
@@ -4569,6 +4594,8 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
         WorkspaceState state = new WorkspaceState();
         state.session = session;
         state.schematic = schematic;
+        state.previewing = previewing;
+        state.bottom = preview != null && preview.isBottom();
         state.selected = selected;
         state.layer = activeLayer;
         state.sheetId = activeSheet;
@@ -4580,6 +4607,7 @@ public final class MainActivity extends Activity implements BoardCanvas.Listener
 
     @Override
     protected void onDestroy() {
+        if (unregisterToolBack != null) unregisterToolBack.run();
         handler.removeCallbacks(checkpoint);
         destroyed = true;
         io.shutdown();

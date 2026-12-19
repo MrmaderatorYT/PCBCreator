@@ -127,8 +127,7 @@ public final class BoardPreview3D extends View {
                         new ScaleGestureDetector.SimpleOnScaleGestureListener() {
                             @Override
                             public boolean onScale(ScaleGestureDetector d) {
-                                scale = Math.max(.2, Math.min(6, scale * d.getScaleFactor()));
-                                invalidate();
+                                zoomBy(d.getScaleFactor());
                                 return true;
                             }
                         });
@@ -258,6 +257,11 @@ public final class BoardPreview3D extends View {
 
     public void setZoneFill(ZoneFiller.FillResult result) {
         zoneFill = result != null && result.valid() ? result : null;
+        invalidate();
+    }
+
+    public void zoomBy(float factor) {
+        scale = Math.max(.2, Math.min(6, scale * factor));
         invalidate();
     }
 
@@ -468,7 +472,7 @@ public final class BoardPreview3D extends View {
                         Color.rgb(55, 60, 67));
                 if (Math.max(part.width, part.height) * base * scale >= Ui.dp(getContext(), 22)) {
                     paint.setStyle(Paint.Style.FILL);
-                    paint.setColor(Ui.TEXT);
+                    paint.setColor(0xffe5efee);
                     paint.setTextSize(Ui.dp(getContext(), 10));
                     double labelZ = bottom ? z - .2 : z + height + .2;
                     canvas.drawText(
@@ -480,19 +484,20 @@ public final class BoardPreview3D extends View {
             }
         }
         paint.setStyle(Paint.Style.FILL);
-        paint.setColor(Ui.MUTED);
+        paint.setColor(0xffb7c9c9);
         paint.setTextSize(Ui.dp(getContext(), 12));
-        canvas.drawText(
+        boolean uk =
+                "uk".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());
+        String side = bottom ? (uk ? "Низ" : "Bottom") : (uk ? "Верх" : "Top");
+        String caption =
                 String.format(
-                                Locale.ROOT,
-                                "%.3f mm · %d copper layers · ",
-                                thickness,
-                                layers.physicalOrder.size())
-                        + (bottom ? "Bottom" : "Top")
-                        + " view · footprint envelope bodies",
-                Ui.dp(getContext(), 16),
-                getHeight() - Ui.dp(getContext(), 18),
-                paint);
+                        Locale.getDefault(),
+                        uk ? "%s · %.3f мм · Мідні шари: %d" : "%s · %.3f mm · Copper layers: %d",
+                        side,
+                        thickness,
+                        layers.physicalOrder.size());
+        canvas.drawText(
+                caption, Ui.dp(getContext(), 16), getHeight() - Ui.dp(getContext(), 18), paint);
     }
 
     /**

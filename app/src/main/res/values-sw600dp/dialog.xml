@@ -1,0 +1,7 @@
+<resources>
+    <!-- A 560dp content surface plus the transparent inset on each side. -->
+    <style name="DialogSize" parent="DialogBase">
+        <item name="android:windowMinWidthMajor">584dp</item>
+        <item name="android:windowMinWidthMinor">584dp</item>
+    </style>
+</resources>

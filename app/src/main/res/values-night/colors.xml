@@ -1,0 +1,22 @@
+<resources>
+    <color name="surface">#131D20</color>
+    <color name="container">#253336</color>
+    <color name="dialog">#1F2C30</color>
+    <color name="on_surface">#E5EFEE</color>
+    <color name="on_surface_variant">#B7C9C9</color>
+    <color name="outline">#879998</color>
+    <color name="divider">#37484C</color>
+    <color name="primary">#71DFC4</color>
+    <color name="on_primary">#00382F</color>
+    <color name="primary_container">#105449</color>
+    <color name="on_primary_container">#A2F5DD</color>
+    <color name="error">#FFB4AB</color>
+    <color name="sheet">#0D151B</color>
+    <color name="sheet_grid">#36494F</color>
+    <color name="symbol">#D2E5FF</color>
+    <color name="wire">#60D5AD</color>
+    <color name="selected_object">#FFD083</color>
+    <color name="selected_wire">#93FA91</color>
+    <color name="bus">#86B6FF</color>
+    <color name="port">#E8ABEF</color>
+</resources>

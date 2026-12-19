@@ -62,23 +62,28 @@ public final class ManufacturingFixtures {
         poured.zones.add(ground);
         poured.holes.add(mounting.copy());
         write(destination.resolve("zone"), poured);
-        Project library = Project.blank("All nominal library footprints");
-        library.boardWidth = 380;
-        library.boardHeight = 180;
-        int i = 0;
-        for (Part part : Library.all()) {
-            Component item = new Component();
-            item.libraryId = part.id;
-            item.reference = library.nextReference(part.prefix);
-            item.value = part.defaultValue;
-            item.x = 30 + (i % 7) * 50;
-            item.y = 30 + (i / 7) * 40;
-            item.rotation = 37;
-            item.bottom = i % 2 == 1;
-            library.components.add(item);
-            i++;
+        // Limit each coupon to 24 parts so full-library validation stays within the
+        // silkscreen DRC comparison budget, even for the long dual-row headers.
+        List<Part> stock = Library.all();
+        for (int start = 0; start < stock.size(); start += 24) {
+            Project library = Project.blank("Nominal library footprints " + start);
+            library.boardWidth = 6 * 120;
+            library.boardHeight = 4 * 120;
+            int i = 0;
+            for (Part part : stock.subList(start, Math.min(start + 24, stock.size()))) {
+                Component item = new Component();
+                item.libraryId = part.id;
+                item.reference = library.nextReference(part.prefix);
+                item.value = part.defaultValue;
+                item.x = 60 + (i % 6) * 120;
+                item.y = 60 + (i / 6) * 120;
+                item.rotation = 37;
+                item.bottom = i % 2 == 1;
+                library.components.add(item);
+                i++;
+            }
+            write(destination.resolve(start == 0 ? "library" : "library-" + start), library);
         }
-        write(destination.resolve("library"), library);
         write(destination.resolve("zone-islands"), splitPour());
         Project outline = outlineBoard();
         write(destination.resolve("outline"), outline);

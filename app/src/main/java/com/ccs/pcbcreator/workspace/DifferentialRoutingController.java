@@ -808,7 +808,7 @@ public final class DifferentialRoutingController implements AutoCloseable {
         ScrollView scroll = new ScrollView(activity);
         scroll.addView(form);
         LinearLayout content = Ui.column(activity);
-        content.setBackgroundColor(Ui.BACKGROUND);
+        content.setBackgroundColor(activity.getColor(com.ccs.pcbcreator.R.color.dialog));
         content.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
         LinearLayout actions = Ui.column(activity);
         android.widget.Button preview = Ui.button(activity, previewLabel, () -> {});

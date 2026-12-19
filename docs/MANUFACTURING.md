@@ -12,7 +12,7 @@
 - Actual silkscreen stroke bounds against the board; 0.05 mm separation from expanded solder-mask openings is a warning. Text strokes thinner than 0.10 mm are a warning.
 - Copper zones without verified obstacle-aware fill and stackups other than two layers are critical unsupported features. They cannot be silently omitted from fabrication.
 
-The rule set does not model impedance, creepage, high-voltage isolation categories, calibrated thermal/current ratings, fabrication tolerances, curved/plated milling contours, routed drill slots, inner layers, blind/buried vias or calibrated component electrical ratings. The library currently contains 28 nominal footprints; dimensions must be checked against the exact vendor package before ordering.
+The rule set does not model impedance, creepage, high-voltage isolation categories, calibrated thermal/current ratings, fabrication tolerances, curved/plated milling contours, routed drill slots, inner layers, blind/buried vias or calibrated component electrical ratings. The library currently contains 132 nominal footprints; dimensions must be checked against the exact vendor package before ordering.
 
 Thermal source parameters and explicit supported limits are documented in `THERMAL-RELIEF.md`.
 
