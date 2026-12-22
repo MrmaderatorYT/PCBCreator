@@ -14,7 +14,7 @@ The output builder stops at a 16-million-character budget. Schematic contact che
 
 ## Verification
 
-JUnit tests independently read the emitted s-expressions and check all 28 built-in definitions on both board sides at rotations 0, 37.5, 90, 180 and 270 degrees; pad positions, dimensions, shape, drill and layer membership; paired net and UUID identity; text escaping; native tracks/vias/zones/outline; NPTHs; geometric-short rejection; and immutability during export. Custom-library tests cover an authored footprint containing bottom SMD, circular SMD and obround plated pads.
+JUnit tests independently read the emitted s-expressions and check all built-in definitions on both board sides at rotations 0, 37.5, 90, 180 and 270 degrees; pad positions, dimensions, shape, drill and layer membership; paired net and UUID identity; text escaping; native tracks/vias/zones/outline; NPTHs; geometric-short rejection; and immutability during export. Custom-library tests cover an authored footprint containing bottom SMD, circular SMD and obround plated pads.
 
 `tools/KiCadFixtures.java` generates fixture designs and expected pin/pad coordinates. `tools/validate-kicad.py` uses the independent Gerbonara KiCad parser, without importing the Java exporter implementation, to check absolute pad geometry, plated and nonplated drills, layer membership, symbol pin positions after rotation, names, types and named terminal labels. With the core classes compiled, run:
 

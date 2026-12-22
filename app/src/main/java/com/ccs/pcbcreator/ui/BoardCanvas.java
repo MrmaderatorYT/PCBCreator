@@ -17,6 +17,7 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.accessibility.AccessibilityNodeInfo;
 
+import com.ccs.pcbcreator.R;
 import com.ccs.pcbcreator.core.Assembly;
 import com.ccs.pcbcreator.core.BusMember;
 import com.ccs.pcbcreator.core.BusTap;
@@ -93,9 +94,18 @@ public final class BoardCanvas extends View {
 
     private static final int PCB_BACKGROUND = Color.rgb(14, 23, 34);
     private static final int BOARD_FILL = Color.rgb(20, 43, 43);
-    private static final int SCHEMATIC_BACKGROUND = Color.rgb(245, 247, 250);
+    private final int sheetColor,
+            sheetGrid,
+            symbolColor,
+            wireColor,
+            selectedWire,
+            selectedColor,
+            busColor,
+            portColor,
+            secondaryText,
+            errorColor;
+    private final boolean ukrainian;
     private static final int ACCENT = Color.rgb(56, 215, 190);
-    private static final int SYMBOL_COLOR = Color.rgb(34, 56, 83);
     private static final int[] COPPER_BASE = {
         Color.rgb(242, 113, 89), Color.rgb(86, 162, 250),
         Color.rgb(179, 132, 231), Color.rgb(214, 175, 76),
@@ -174,6 +184,18 @@ public final class BoardCanvas extends View {
     public BoardCanvas(Context context) {
         super(context);
         density = getResources().getDisplayMetrics().density;
+        ukrainian =
+                "uk".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());
+        sheetColor = context.getColor(R.color.sheet);
+        sheetGrid = context.getColor(R.color.sheet_grid);
+        symbolColor = context.getColor(R.color.symbol);
+        wireColor = context.getColor(R.color.wire);
+        selectedWire = context.getColor(R.color.selected_wire);
+        selectedColor = context.getColor(R.color.selected_object);
+        busColor = context.getColor(R.color.bus);
+        portColor = context.getColor(R.color.port);
+        secondaryText = context.getColor(Ui.MUTED);
+        errorColor = context.getColor(R.color.error);
         touchSlop = ViewConfiguration.get(context).getScaledTouchSlop();
         stroke.setStyle(Paint.Style.STROKE);
         stroke.setStrokeCap(Paint.Cap.ROUND);
@@ -475,6 +497,23 @@ public final class BoardCanvas extends View {
     public void setSelected(String value) {
         selected = value == null ? "" : value;
         invalidate();
+    }
+
+    /**
+     * Use the indexed snapshot and the active assembly without copying the project on every tap.
+     */
+    public String selectedPartLabel() {
+        Component component = componentIndex.get(selected);
+        if (component == null || (schematic && !sheetId.equals(component.sheetId))) return null;
+        String value = assemblyValue(component);
+        return component.reference
+                + (value == null || value.isEmpty() ? "" : " · " + value)
+                + (fitted(component) ? "" : " · DNP");
+    }
+
+    public boolean canRotateSelection() {
+        Component component = componentIndex.get(selected);
+        return component != null && !component.locked;
     }
 
     public void setLayer(int value) {
@@ -814,7 +853,7 @@ public final class BoardCanvas extends View {
     @Override
     protected void onDraw(Canvas canvas) {
         super.onDraw(canvas);
-        canvas.drawColor(schematic ? SCHEMATIC_BACKGROUND : PCB_BACKGROUND);
+        canvas.drawColor(schematic ? sheetColor : PCB_BACKGROUND);
         visibleLeft = worldX(-40 * density);
         visibleTop = worldY(-40 * density);
         visibleRight = worldX(getWidth() + 40 * density);
@@ -873,8 +912,8 @@ public final class BoardCanvas extends View {
         while (spacing * scale < 12 * density) spacing *= 2;
         double x0 = Math.ceil(worldX(0) / spacing) * spacing;
         double y0 = Math.ceil(worldY(0) / spacing) * spacing;
-        gridPaint.setColor(schematic ? Color.rgb(194, 204, 214) : Color.rgb(58, 80, 89));
-        gridPaint.setStrokeWidth(Math.max(1, density));
+        gridPaint.setColor(schematic ? sheetGrid : Color.rgb(58, 80, 89));
+        gridPaint.setStrokeWidth(Math.max(1, 1.4f * density));
         gridPaint.setStrokeCap(Paint.Cap.ROUND);
         int count = 0;
         for (double x = x0; x <= worldX(getWidth()); x += spacing) {
@@ -1047,11 +1086,14 @@ public final class BoardCanvas extends View {
                 canvas.drawCircle((float) pad.x, (float) pad.y, (float) pad.drill / 2, fill);
             }
             if (Math.min(pad.width, pad.height) * scale > 17 * density && pad.drill <= 0) {
-                text.setColor(PCB_BACKGROUND);
-                text.setTextAlign(Paint.Align.CENTER);
-                text.setTextSize(9 * density / scale);
-                canvas.drawText(
-                        pad.number, (float) pad.x, (float) pad.y + 3 * density / scale, text);
+                screenText(
+                        canvas,
+                        pad.number,
+                        pad.x,
+                        pad.y + 3 * density / scale,
+                        PCB_BACKGROUND,
+                        9,
+                        Paint.Align.CENTER);
             }
         }
         canvas.restoreToCount(save);
@@ -1070,7 +1112,7 @@ public final class BoardCanvas extends View {
                     x - part.width / 2,
                     y - labelExtent - 1,
                     isSelected ? ACCENT : Color.rgb(220, 232, 224),
-                    12);
+                    13);
         String value = assemblyValue(component);
         if (readableLabels
                 && (isSelected || scale > 8 * density)
@@ -1080,7 +1122,7 @@ public final class BoardCanvas extends View {
                     canvas,
                     value,
                     x - part.width / 2,
-                    y + labelExtent + 2,
+                    y + labelExtent + Math.max(2, 14 * density / scale),
                     Color.rgb(157, 182, 183),
                     10);
         }
@@ -1092,7 +1134,7 @@ public final class BoardCanvas extends View {
         if (!rectVisible(geometry.left, geometry.top - 4, geometry.right, geometry.bottom + 3))
             return;
         boolean focused = selected.equals(bus.id);
-        int color = focused ? Color.rgb(13, 143, 127) : Color.rgb(64, 105, 174);
+        int color = focused ? selectedColor : busColor;
         configureStroke(color, (focused ? 3.5f : 2.5f) * density / scale);
         makePath(bus.points, false);
         canvas.drawPath(path, stroke);
@@ -1117,7 +1159,7 @@ public final class BoardCanvas extends View {
                 ey = wireY(geometry.endpoint.y, geometry.endpointId);
         if (!segmentVisible(tap.x, tap.y, ex, ey, 3)) return;
         boolean focused = selected.equals(tap.id);
-        int color = focused ? Color.rgb(13, 143, 127) : Color.rgb(45, 138, 100);
+        int color = focused ? selectedWire : wireColor;
         configureStroke(color, (focused ? 2f : 1.2f) * density / scale);
         canvas.drawLine((float) tap.x, (float) tap.y, (float) ex, (float) ey, stroke);
         // A diamond distinguishes one explicit member from a scalar junction shorting all strokes.
@@ -1193,9 +1235,7 @@ public final class BoardCanvas extends View {
         }
         boolean populated = fitted(component);
         configureStroke(
-                isSelected
-                        ? Color.rgb(13, 143, 127)
-                        : populated ? SYMBOL_COLOR : Color.rgb(136, 143, 151),
+                isSelected ? selectedColor : populated ? symbolColor : Color.rgb(136, 143, 151),
                 Math.max(.17f, 1.2f * density / scale));
         if (symbol.kind == SymbolGeometry.RESISTOR) {
             drawTwoPinLeads(canvas, part, 2.5f);
@@ -1205,7 +1245,7 @@ public final class BoardCanvas extends View {
             canvas.drawLine(-.6f, -2, -.6f, 2, stroke);
             canvas.drawLine(.6f, -2, .6f, 2, stroke);
             if (symbol.polar) {
-                screenText(canvas, "+", -2, -2.5, SYMBOL_COLOR, 11);
+                screenText(canvas, "+", -2, -2.5, symbolColor, 11);
             }
         } else if (symbol.kind == SymbolGeometry.DIODE) {
             drawTwoPinLeads(canvas, part, 1.5f);
@@ -1261,16 +1301,20 @@ public final class BoardCanvas extends View {
             canvas.drawPath(path, stroke);
             drawGenericPins(canvas, part, halfWidth, halfHeight);
         } else {
-            fill.setColor(Color.WHITE);
+            fill.setColor(sheetColor);
             fill.setAlpha(240);
             canvas.drawRect(-halfWidth, -halfHeight, halfWidth, halfHeight, fill);
             canvas.drawRect(-halfWidth, -halfHeight, halfWidth, halfHeight, stroke);
             drawGenericPins(canvas, part, halfWidth, halfHeight);
             if (part.pins.size() > 3 && scale > 4 * density) {
-                text.setTextAlign(Paint.Align.CENTER);
-                text.setColor(SYMBOL_COLOR);
-                text.setTextSize(Math.min(1.1f, 11 * density / scale));
-                canvas.drawText(part.name, 0, .4f, text);
+                screenText(
+                        canvas,
+                        part.name,
+                        0,
+                        .4f,
+                        symbolColor,
+                        Math.min(1.1f * scale / density, 11),
+                        Paint.Align.CENTER);
             }
         }
         if (!populated) drawDnpMark(canvas, halfWidth, halfHeight);
@@ -1278,17 +1322,19 @@ public final class BoardCanvas extends View {
             boolean connected =
                     component.pinNets.get(pin.number) != null
                             && !component.pinNets.get(pin.number).isEmpty();
-            fill.setColor(connected ? Color.rgb(45, 138, 100) : Color.rgb(240, 246, 249));
+            fill.setColor(connected ? wireColor : sheetColor);
             fill.setAlpha(255);
             canvas.drawCircle(
                     (float) pin.x, (float) pin.y, Math.max(.24f, 2.3f * density / scale), fill);
-            configureStroke(
-                    connected ? Color.rgb(45, 138, 100) : Color.rgb(154, 80, 78), density / scale);
+            configureStroke(connected ? wireColor : errorColor, density / scale);
             canvas.drawCircle(
                     (float) pin.x, (float) pin.y, Math.max(.24f, 2.3f * density / scale), stroke);
             if (scale > 8 * density) {
-                screenText(
-                        canvas, pin.number, pin.x + .35, pin.y - .4, Color.rgb(116, 112, 116), 9);
+                int pinSave = canvas.save();
+                canvas.translate((float) pin.x, (float) pin.y);
+                canvas.rotate((float) -component.schematicRotation);
+                screenText(canvas, pin.number, .35, -.45, secondaryText, 10);
+                canvas.restoreToCount(pinSave);
             }
         }
         canvas.restoreToCount(save);
@@ -1306,16 +1352,16 @@ public final class BoardCanvas extends View {
                             + (component.locked ? " •" : ""),
                     x - halfWidth,
                     y - labelExtent - 1.3,
-                    isSelected ? Color.rgb(13, 143, 127) : SYMBOL_COLOR,
-                    12);
+                    isSelected ? selectedColor : symbolColor,
+                    14);
         if (readableLabels)
             screenText(
                     canvas,
                     assemblyValue(component) == null ? "" : assemblyValue(component),
                     x - halfWidth,
-                    y + labelExtent + 2.2,
-                    Color.rgb(85, 102, 120),
-                    11);
+                    y + labelExtent + Math.max(2.2, 15 * density / scale),
+                    secondaryText,
+                    12);
     }
 
     /** A constant-cost body cross identifies DNP without masking any physical terminal. */
@@ -1350,10 +1396,14 @@ public final class BoardCanvas extends View {
             float endY = (float) Math.max(-halfHeight, Math.min(halfHeight, pin.y));
             canvas.drawLine((float) pin.x, (float) pin.y, endX, endY, stroke);
             if (scale > 7 * density && part.pins.size() > 3) {
-                text.setTextSize(Math.min(1, 10 * density / scale));
-                text.setColor(SYMBOL_COLOR);
-                text.setTextAlign(pin.x < 0 ? Paint.Align.LEFT : Paint.Align.RIGHT);
-                canvas.drawText(pin.name, endX + (pin.x < 0 ? .35f : -.35f), endY + .35f, text);
+                screenText(
+                        canvas,
+                        pin.name,
+                        endX + (pin.x < 0 ? .35f : -.35f),
+                        endY + .35f,
+                        symbolColor,
+                        Math.min(scale / density, 10),
+                        pin.x < 0 ? Paint.Align.LEFT : Paint.Align.RIGHT);
             }
         }
     }
@@ -1374,11 +1424,11 @@ public final class BoardCanvas extends View {
                         geometry.right + 2,
                         geometry.bottom + 2)) return;
         configureStroke(
-                selected.equals(wire.id) ? Color.rgb(14, 153, 129) : Color.rgb(45, 138, 100),
+                selected.equals(wire.id) ? selectedWire : wireColor,
                 (selected.equals(wire.id) ? 2.5f : 1.5f) * density / scale);
         makeWirePath(wire, geometry);
         canvas.drawPath(path, stroke);
-        fill.setColor(Color.rgb(45, 138, 100));
+        fill.setColor(wireColor);
         fill.setAlpha(255);
         for (int i = 1; i < wire.points.size() - 1; i++) {
             Point point = wire.points.get(i);
@@ -1470,12 +1520,15 @@ public final class BoardCanvas extends View {
             int save = canvas.save();
             canvas.translate((float) label.x, (float) label.y);
             if (label.layer == 3) canvas.scale(-1, 1);
-            text.setColor(color);
-            text.setTextSize((float) label.size);
-            text.setTextAlign(Paint.Align.LEFT);
             String[] lines = label.text.split("\n", -1);
             for (int i = 0; i < lines.length; i++)
-                canvas.drawText(lines[i], 0, (float) (i * label.size * 1.3), text);
+                screenText(
+                        canvas,
+                        lines[i],
+                        0,
+                        i * label.size * 1.3,
+                        color,
+                        (float) (label.size * scale / density));
             canvas.restoreToCount(save);
         }
         if (selected.equals(label.id)) {
@@ -1538,11 +1591,11 @@ public final class BoardCanvas extends View {
         double radius = Math.max(.3, 2.5 * density / scale);
         if (!visible(x, y, radius + 1)) return;
         boolean focused = selected.equals(junction.id);
-        fill.setColor(focused ? Color.rgb(13, 143, 127) : Color.rgb(45, 138, 100));
+        fill.setColor(focused ? selectedWire : wireColor);
         fill.setAlpha(255);
         canvas.drawCircle((float) x, (float) y, (float) radius, fill);
         if (focused) {
-            configureStroke(Color.rgb(13, 143, 127), density / scale);
+            configureStroke(selectedColor, density / scale);
             canvas.drawCircle((float) x, (float) y, (float) (radius + 3 * density / scale), stroke);
         }
     }
@@ -1568,7 +1621,7 @@ public final class BoardCanvas extends View {
                                                 ? port.componentId
                                                 : port.junctionId));
         float direction = geometry.direction;
-        int color = selected.equals(port.id) ? Color.rgb(13, 143, 127) : Color.rgb(118, 66, 116);
+        int color = selected.equals(port.id) ? selectedColor : portColor;
         configureStroke(color, Math.max(.14f, 1.2f * density / scale));
         path.reset();
         path.moveTo(x, y);
@@ -1578,10 +1631,14 @@ public final class BoardCanvas extends View {
         path.lineTo(x + direction * 1.4f, y + .7f);
         path.close();
         canvas.drawPath(path, stroke);
-        text.setColor(color);
-        text.setTextSize(12 * density / scale);
-        text.setTextAlign(direction > 0 ? Paint.Align.LEFT : Paint.Align.RIGHT);
-        canvas.drawText(geometry.displayName, x + direction * 4, y - 1.2f, text);
+        screenText(
+                canvas,
+                geometry.displayName,
+                x + direction * 4,
+                y - 1.2f,
+                color,
+                12,
+                direction > 0 ? Paint.Align.LEFT : Paint.Align.RIGHT);
         if (selected.equals(port.id)) {
             configureStroke(color, density / scale);
             canvas.drawRect(
@@ -1599,11 +1656,11 @@ public final class BoardCanvas extends View {
                         wireY(
                                 geometry.y,
                                 (port.junctionId.isEmpty() ? port.componentId : port.junctionId));
-        text.setTextSize(12 * density / scale);
-        double end = x + geometry.direction * (4 + text.measureText(geometry.displayName));
+        text.setTextSize(12 * density);
+        double end = x + geometry.direction * (4 + text.measureText(geometry.displayName) / scale);
         rect.set(
                 (float) Math.min(x, end),
-                (float) (y - 1.2 - text.getTextSize()),
+                (float) (y - 1.2 - text.getTextSize() / scale),
                 (float) Math.max(x, end),
                 (float) y + .7f);
     }
@@ -1611,7 +1668,7 @@ public final class BoardCanvas extends View {
     private void drawPreview(Canvas canvas) {
         if (preview.isEmpty() && (!pointerVisible || "select".equals(tool) || "pan".equals(tool)))
             return;
-        int color = schematic ? Color.rgb(14, 151, 133) : ACCENT;
+        int color = schematic ? selectedColor : ACCENT;
         configureStroke(color, 1.7f * density / scale);
         stroke.setPathEffect(dash);
         if (!preview.isEmpty()) {
@@ -1665,7 +1722,7 @@ public final class BoardCanvas extends View {
         double power = Math.pow(10, Math.floor(Math.log10(Math.max(.001, millimetres))));
         double length = Math.floor(millimetres / power) * power;
         float pixels = (float) length * scale;
-        int color = schematic ? Color.rgb(100, 120, 138) : Color.rgb(150, 176, 186);
+        int color = schematic ? secondaryText : Color.rgb(150, 176, 186);
         configureStroke(color, density);
         float x = 16 * density, y = getHeight() - 18 * density;
         canvas.drawLine(x, y, x + pixels, y, stroke);
@@ -1673,12 +1730,13 @@ public final class BoardCanvas extends View {
         canvas.drawLine(x + pixels, y - 3 * density, x + pixels, y + 3 * density, stroke);
         text.setTextAlign(Paint.Align.LEFT);
         text.setColor(color);
-        text.setTextSize(10 * density);
+        text.setTextSize(12 * density);
         canvas.drawText(
                 String.format(Locale.US, "%s mm", formatDistance(length)),
                 x,
                 y - 7 * density,
                 text);
+        if (schematic) return;
         text.setTextAlign(Paint.Align.RIGHT);
         String layerName =
                 Layers.nativeName(activeLayer)
@@ -1688,11 +1746,7 @@ public final class BoardCanvas extends View {
                         + layers.physicalOrder.size()
                         + " · "
                         + String.format(Locale.ROOT, "%.3f mm", layers.thickness);
-        canvas.drawText(
-                schematic ? "Schematic · " + sheetNames.getOrDefault(sheetId, "Root") : layerName,
-                getWidth() - 16 * density,
-                y,
-                text);
+        canvas.drawText(layerName, getWidth() - 16 * density, y, text);
     }
 
     @Override
@@ -1962,16 +2016,18 @@ public final class BoardCanvas extends View {
         String status =
                 String.format(
                         Locale.US,
-                        "X %.3f   Y %.3f mm   Grid %s mm",
+                        ukrainian
+                                ? "X %.3f   Y %.3f мм   Сітка %s мм"
+                                : "X %.3f   Y %.3f mm   Grid %s mm",
                         pointerX,
                         pointerY,
                         formatDistance(grid));
-        if (terminal != null) status += "   Pin " + terminal.number;
+        if (terminal != null) status += (ukrainian ? "   Вивід " : "   Pin ") + terminal.number;
         if (dragging)
             status =
                     String.format(
                             Locale.US,
-                            "Move  X %.3f   Y %.3f mm",
+                            ukrainian ? "Рух  X %.3f   Y %.3f мм" : "Move  X %.3f   Y %.3f mm",
                             dragStartX + dragOffsetX,
                             dragStartY + dragOffsetY);
         if (!status.equals(lastStatus)) {
@@ -2231,10 +2287,28 @@ public final class BoardCanvas extends View {
 
     private void screenText(
             Canvas canvas, String value, double x, double y, int color, float size) {
-        text.setTextAlign(Paint.Align.LEFT);
+        screenText(canvas, value, x, y, color, size, Paint.Align.LEFT);
+    }
+
+    /**
+     * Shape glyphs at screen resolution. Sub-pixel text sizes round advances to zero on Android.
+     */
+    private void screenText(
+            Canvas canvas,
+            String value,
+            double x,
+            double y,
+            int color,
+            float size,
+            Paint.Align align) {
+        int save = canvas.save();
+        canvas.translate((float) x, (float) y);
+        canvas.scale(1f / scale, 1f / scale);
+        text.setTextAlign(align);
         text.setColor(color);
-        text.setTextSize(size * density / scale);
-        canvas.drawText(value, (float) x, (float) y, text);
+        text.setTextSize(size * density);
+        canvas.drawText(value, 0, 0, text);
+        canvas.restoreToCount(save);
     }
 
     private void polyline(Canvas canvas, List<Point> points, Paint paint, boolean close) {

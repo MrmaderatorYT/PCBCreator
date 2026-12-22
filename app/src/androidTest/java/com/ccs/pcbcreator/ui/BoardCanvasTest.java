@@ -299,7 +299,7 @@ public final class BoardCanvasTest {
                     Bitmap image = Bitmap.createBitmap(1000, 800, Bitmap.Config.ARGB_8888);
                     try {
                         canvas.draw(new Canvas(image));
-                        assertTrue(hasDarkPixel(image, canvas.screenPosition(30, 22)));
+                        assertTrue(hasSymbolPixel(image, canvas.screenPosition(30, 22)));
                     } finally {
                         image.recycle();
                     }
@@ -659,10 +659,10 @@ public final class BoardCanvasTest {
                                     canvas.screenPosition(21, 20 - 1.7 / 6);
                             assertTrue(
                                     "Cathode slope must converge toward pin 1",
-                                    hasDarkPixel(image, cathodeSlope));
+                                    hasSymbolPixel(image, cathodeSlope));
                             assertTrue(
                                     "Triangle must not point toward the anode",
-                                    !hasDarkPixel(image, oppositeSlope));
+                                    !hasSymbolPixel(image, oppositeSlope));
                         } finally {
                             image.recycle();
                         }
@@ -773,11 +773,17 @@ public final class BoardCanvasTest {
         InstrumentationRegistry.getInstrumentation().runOnMainSync(test);
     }
 
-    private static boolean hasDarkPixel(Bitmap image, android.graphics.PointF point) {
+    private static boolean hasSymbolPixel(Bitmap image, android.graphics.PointF point) {
         int x = Math.round(point.x), y = Math.round(point.y);
+        // A symbol is light on the night sheet and dark on the day sheet. Exclude grid dots.
+        Context context = InstrumentationRegistry.getInstrumentation().getTargetContext();
+        int symbol = context.getColor(com.ccs.pcbcreator.R.color.symbol);
         for (int dx = -1; dx <= 1; dx++)
             for (int dy = -1; dy <= 1; dy++) {
-                if (Color.red(image.getPixel(x + dx, y + dy)) < 100) return true;
+                int pixel = image.getPixel(x + dx, y + dy);
+                if (Math.abs(Color.red(pixel) - Color.red(symbol)) < 64
+                        && Math.abs(Color.green(pixel) - Color.green(symbol)) < 64
+                        && Math.abs(Color.blue(pixel) - Color.blue(symbol)) < 64) return true;
             }
         return false;
     }

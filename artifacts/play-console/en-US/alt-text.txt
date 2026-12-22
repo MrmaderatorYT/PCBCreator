@@ -1,0 +1,20 @@
+01-pcb.png
+Two-layer RC filter board with routed traces, mounting holes and component labels.
+
+02-3d.png
+3D view of the assembled board with four resistors, four capacitors and two connectors.
+
+03-schematic.png
+Schematic of four RC filter stages between the input and output connectors.
+
+04-library.png
+Component library search for 0805 showing a resistor, capacitor, inductor and LED.
+
+05-footprint.png
+NE555 timer in an SOIC-8 package with its footprint and all eight pin assignments.
+
+06-transient.png
+Graph of the filter's output voltage rising over the first 10 milliseconds.
+
+07-export.png
+Export options for manufacturing, assembly, KiCad, SVG, JSON and a CSV bill of materials.

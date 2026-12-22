@@ -257,5 +257,9 @@ expected_centre = (20+math.cos(math.radians(37)), 60-math.sin(math.radians(37)))
 assert any(math.dist(c,expected_centre) < 1e-6 for c in centres)
 assert len(rotated["plated-drill.drl"].objects) == 0
 assert len(rotated["bottom-silk.gbo"].objects) > 90
-assert len(parsed["library"]["plated-drill.drl"].objects) == 140
-print(f"PASS: {file_count} Gerber/Excellon files, X2 roles/polarities, exact exterior and milled-cutout profiles, concave material/cutout copper margins and SVG topology, PTH/NPTH coordinates/plating/diameters, NPTH mask and SVG geometry without copper annuli, solid-zone clear cutouts, independently sampled split islands/clearance gaps and foreign-copper restoration, four thermal spokes/gaps for rotated rect/circle/obround pads and vias, nominal spoke widths, cached KiCad thermal geometry, mirrored rotated SMD pad geometry, via alignment, all 28 nominal footprints, SVG/XML, netlist/JSON and CSV structure. No parser syntax warnings.")
+coupons = [name for name in parsed if name == "library" or name.startswith("library-")]
+stock = [c["libraryId"] for name in coupons
+         for c in json.loads((root / name / "source.pcbcreator").read_text())["components"]]
+assert len(set(stock)) == len(stock) == 132
+assert sum(len(parsed[name]["plated-drill.drl"].objects) for name in coupons) == 760
+print(f"PASS: {file_count} Gerber/Excellon files, X2 roles/polarities, exact exterior and milled-cutout profiles, concave material/cutout copper margins and SVG topology, PTH/NPTH coordinates/plating/diameters, NPTH mask and SVG geometry without copper annuli, solid-zone clear cutouts, independently sampled split islands/clearance gaps and foreign-copper restoration, four thermal spokes/gaps for rotated rect/circle/obround pads and vias, nominal spoke widths, cached KiCad thermal geometry, mirrored rotated SMD pad geometry, via alignment, all 132 nominal footprints, SVG/XML, netlist/JSON and CSV structure. No parser syntax warnings.")

@@ -54,9 +54,9 @@ public final class WaveformView extends View {
         paint.setStyle(Paint.Style.STROKE);
         for (int i = 0; i <= 4; i++) {
             float y = top + (bottom - top) * i / 4;
-            paint.setColor(Ui.PANEL);
+            paint.setColor(0xff37484c);
             canvas.drawLine(left, y, right, y, paint);
-            paint.setColor(Ui.MUTED);
+            paint.setColor(0xffb7c9c9);
             paint.setStyle(Paint.Style.FILL);
             canvas.drawText(
                     String.format(
@@ -66,7 +66,7 @@ public final class WaveformView extends View {
                     paint);
             paint.setStyle(Paint.Style.STROKE);
         }
-        paint.setColor(Ui.MUTED);
+        paint.setColor(0xffb7c9c9);
         canvas.drawLine(left, top, left, bottom, paint);
         canvas.drawLine(left, bottom, right, bottom, paint);
         paint.setStyle(Paint.Style.FILL);
@@ -87,7 +87,7 @@ public final class WaveformView extends View {
             else path.lineTo(x, y);
         }
         paint.setStyle(Paint.Style.STROKE);
-        paint.setColor(Ui.ACCENT);
+        paint.setColor(0xff71dfc4);
         paint.setStrokeWidth(Ui.dp(getContext(), 2));
         canvas.drawPath(path, paint);
     }
